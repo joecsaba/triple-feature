@@ -1,0 +1,251 @@
+{
+  "title": "Moana",
+  "recognizability": 5,
+  "genre": "Animated Family Movie",
+  "oscar_winner": false,
+  "details": [
+    {
+      "detail": "living tattoos",
+      "tag": "living tattoo",
+      "salience": 5,
+      "obliqueness": 4,
+      "accessibility": 4,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "reddit.com",
+        "tvtropes.org",
+        "screenrant.com",
+        "weliveentertainment.com"
+      ]
+    },
+    {
+      "detail": "stupid rooster",
+      "tag": "rooster",
+      "salience": 5,
+      "obliqueness": 2,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "reddit.com",
+        "tvtropes.org",
+        "youtube.com",
+        "collider.com"
+      ]
+    },
+    {
+      "detail": "living ocean",
+      "tag": "living ocean",
+      "salience": 5,
+      "obliqueness": 3,
+      "accessibility": 3,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "reddit.com",
+        "tvtropes.org",
+        "screenrant.com"
+      ]
+    },
+    {
+      "detail": "manta ray",
+      "tag": "manta ray",
+      "salience": 5,
+      "obliqueness": 4,
+      "accessibility": 4,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": true,
+      "sources": [
+        "reddit.com",
+        "tvtropes.org",
+        "funtrivia.com"
+      ]
+    },
+    {
+      "detail": "coconut pirates",
+      "tag": "coconut pirate",
+      "salience": 4,
+      "obliqueness": 3,
+      "accessibility": 4,
+      "is_film_specific": true,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "reddit.com",
+        "youtube.com",
+        "disney.fandom.com"
+      ]
+    },
+    {
+      "detail": "ancestor boats",
+      "tag": "ancestor boat",
+      "salience": 4,
+      "obliqueness": 4,
+      "accessibility": 4,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "reddit.com",
+        "tvtropes.org"
+      ]
+    },
+    {
+      "detail": "giant crab",
+      "tag": "giant crab",
+      "salience": 4,
+      "obliqueness": 3,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "reddit.com",
+        "tvtropes.org",
+        "disneyonice.com"
+      ]
+    },
+    {
+      "detail": "star navigation",
+      "tag": "star navigation",
+      "salience": 4,
+      "obliqueness": 3,
+      "accessibility": 3,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "tvtropes.org",
+        "reddit.com",
+        "looper.com"
+      ]
+    },
+    {
+      "detail": "pet pig",
+      "tag": "pet pig",
+      "salience": 4,
+      "obliqueness": 3,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "reddit.com",
+        "youtube.com",
+        "lemon8-app.com"
+      ]
+    },
+    {
+      "detail": "stone stack",
+      "tag": "stone stack",
+      "salience": 3,
+      "obliqueness": 5,
+      "accessibility": 3,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "reddit.com",
+        "disney.fandom.com",
+        "tvtropes.org"
+      ]
+    },
+    {
+      "detail": "glowing monsters",
+      "tag": "glowing monster",
+      "salience": 3,
+      "obliqueness": 4,
+      "accessibility": 4,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "tvtropes.org",
+        "reddit.com"
+      ]
+    },
+    {
+      "detail": "parted ocean",
+      "tag": "parted ocean",
+      "salience": 3,
+      "obliqueness": 4,
+      "accessibility": 4,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": true,
+      "sources": [
+        "reddit.com",
+        "tvtropes.org"
+      ]
+    },
+    {
+      "detail": "glowing stone",
+      "tag": "glowing stone",
+      "salience": 5,
+      "obliqueness": 2,
+      "accessibility": 5,
+      "is_film_specific": true,
+      "is_giveaway": true,
+      "is_spoiler": false,
+      "sources": [
+        "reddit.com",
+        "moana.fandom.com",
+        "tvtropes.org",
+        "youtube.com"
+      ]
+    },
+    {
+      "detail": "magical fish hook",
+      "tag": "magical fish hook",
+      "salience": 5,
+      "obliqueness": 2,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": true,
+      "is_spoiler": false,
+      "sources": [
+        "reddit.com",
+        "moana.fandom.com",
+        "etsy.com",
+        "aliexpress.com"
+      ]
+    },
+    {
+      "detail": "lava monster",
+      "tag": "lava monster",
+      "salience": 5,
+      "obliqueness": 1,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": true,
+      "is_spoiler": true,
+      "sources": [
+        "reddit.com",
+        "tvtropes.org",
+        "disneyonice.com",
+        "funtrivia.com"
+      ]
+    }
+  ],
+  "sources": [
+    "reddit.com",
+    "tvtropes.org",
+    "screenrant.com",
+    "weliveentertainment.com",
+    "funtrivia.com",
+    "youtube.com",
+    "disney.fandom.com",
+    "collider.com",
+    "looper.com",
+    "disneyonice.com",
+    "lemon8-app.com",
+    "moana.fandom.com",
+    "etsy.com",
+    "aliexpress.com"
+  ]
+}

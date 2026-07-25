@@ -1,0 +1,269 @@
+{
+  "title": "Alien",
+  "recognizability": 5,
+  "genre": "Horror Movie",
+  "oscar_winner": true,
+  "details": [
+    {
+      "detail": "ship's cat",
+      "tag": "cat",
+      "salience": 5,
+      "obliqueness": 4,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "reddit.com",
+        "davescorneroftheuniverse.com",
+        "ranker.com",
+        "youtube.com",
+        "avforums.com"
+      ]
+    },
+    {
+      "detail": "milky fluid",
+      "tag": "milky fluid",
+      "salience": 4,
+      "obliqueness": 5,
+      "accessibility": 4,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": true,
+      "sources": [
+        "screenrant.com",
+        "mentalfloss.com",
+        "reddit.com",
+        "avforums.com"
+      ]
+    },
+    {
+      "detail": "acidic blood",
+      "tag": "acidic blood",
+      "salience": 5,
+      "obliqueness": 2,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": true,
+      "is_spoiler": false,
+      "sources": [
+        "wikipedia.org",
+        "tvtropes.org",
+        "screenrant.com",
+        "denofgeek.com",
+        "reddit.com"
+      ]
+    },
+    {
+      "detail": "distress beacon",
+      "tag": "distress beacon",
+      "salience": 5,
+      "obliqueness": 3,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "tvtropes.org",
+        "movieweb.com",
+        "screenrant.com",
+        "wikipedia.org",
+        "reddit.com"
+      ]
+    },
+    {
+      "detail": "quarantine protocol",
+      "tag": "quarantine",
+      "salience": 4,
+      "obliqueness": 4,
+      "accessibility": 4,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "davescorneroftheuniverse.com",
+        "tvtropes.org",
+        "reddit.com",
+        "wikipedia.org"
+      ]
+    },
+    {
+      "detail": "face hugger",
+      "tag": "face hugger",
+      "salience": 5,
+      "obliqueness": 1,
+      "accessibility": 5,
+      "is_film_specific": true,
+      "is_giveaway": true,
+      "is_spoiler": false,
+      "sources": [
+        "tvtropes.org",
+        "mentalfloss.com",
+        "screenrant.com",
+        "reddit.com",
+        "alltherightmovies.com"
+      ]
+    },
+    {
+      "detail": "chest burster",
+      "tag": "chest burster",
+      "salience": 5,
+      "obliqueness": 1,
+      "accessibility": 5,
+      "is_film_specific": true,
+      "is_giveaway": true,
+      "is_spoiler": true,
+      "sources": [
+        "tvtropes.org",
+        "mentalfloss.com",
+        "reddit.com",
+        "alltherightmovies.com",
+        "davescorneroftheuniverse.com"
+      ]
+    },
+    {
+      "detail": "air ducts",
+      "tag": "air ducts",
+      "salience": 4,
+      "obliqueness": 4,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "reddit.com",
+        "tvtropes.org",
+        "avforums.com",
+        "movieweb.com"
+      ]
+    },
+    {
+      "detail": "motion tracker",
+      "tag": "motion tracker",
+      "salience": 3,
+      "obliqueness": 4,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "reddit.com",
+        "tvtropes.org",
+        "filmstories.co.uk"
+      ]
+    },
+    {
+      "detail": "secret android",
+      "tag": "android",
+      "salience": 5,
+      "obliqueness": 3,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": true,
+      "sources": [
+        "screenrant.com",
+        "mentalfloss.com",
+        "alltherightmovies.com",
+        "avforums.com",
+        "tvtropes.org"
+      ]
+    },
+    {
+      "detail": "derelict ship",
+      "tag": "derelict ship",
+      "salience": 5,
+      "obliqueness": 3,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "movieweb.com",
+        "reddit.com",
+        "tvtropes.org",
+        "wikipedia.org",
+        "alltherightmovies.com"
+      ]
+    },
+    {
+      "detail": "fossilized pilot",
+      "tag": "fossilized pilot",
+      "salience": 4,
+      "obliqueness": 5,
+      "accessibility": 4,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "reddit.com",
+        "movieweb.com",
+        "alltherightmovies.com",
+        "tvtropes.org"
+      ]
+    },
+    {
+      "detail": "egg chamber",
+      "tag": "egg chamber",
+      "salience": 5,
+      "obliqueness": 3,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "reddit.com",
+        "alltherightmovies.com",
+        "movieweb.com",
+        "tvtropes.org",
+        "mentalfloss.com"
+      ]
+    },
+    {
+      "detail": "flamethrower",
+      "tag": "flamethrower",
+      "salience": 4,
+      "obliqueness": 3,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "reddit.com",
+        "avforums.com",
+        "tvtropes.org",
+        "wikipedia.org"
+      ]
+    },
+    {
+      "detail": "unisex crew",
+      "tag": "unisex crew",
+      "salience": 3,
+      "obliqueness": 5,
+      "accessibility": 3,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "denofgeek.com",
+        "wikipedia.org",
+        "mentalfloss.com"
+      ]
+    }
+  ],
+  "sources": [
+    "reddit.com",
+    "davescorneroftheuniverse.com",
+    "ranker.com",
+    "youtube.com",
+    "avforums.com",
+    "screenrant.com",
+    "mentalfloss.com",
+    "wikipedia.org",
+    "tvtropes.org",
+    "denofgeek.com",
+    "movieweb.com",
+    "alltherightmovies.com",
+    "filmstories.co.uk"
+  ]
+}

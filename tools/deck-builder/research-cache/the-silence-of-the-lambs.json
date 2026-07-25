@@ -1,0 +1,256 @@
+{
+  "title": "The Silence of the Lambs",
+  "recognizability": 5,
+  "genre": "Thriller",
+  "oscar_winner": true,
+  "details": [
+    {
+      "detail": "a moth cocoon",
+      "tag": "moth cocoon",
+      "salience": 5,
+      "obliqueness": 4,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "cbr.com",
+        "looper.com",
+        "reddit.com/r/movies",
+        "screenrant.com"
+      ]
+    },
+    {
+      "detail": "a well",
+      "tag": "well",
+      "salience": 5,
+      "obliqueness": 4,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": true,
+      "sources": [
+        "reddit.com/r/FIlm",
+        "youtube.com",
+        "reddit.com/r/movies"
+      ]
+    },
+    {
+      "detail": "night vision goggles",
+      "tag": "night vision goggles",
+      "salience": 5,
+      "obliqueness": 3,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": true,
+      "sources": [
+        "reddit.com/r/SilenceOfTheLambs",
+        "reddit.com/r/movies",
+        "cbr.com"
+      ]
+    },
+    {
+      "detail": "a glass cell",
+      "tag": "glass cell",
+      "salience": 5,
+      "obliqueness": 2,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "reddit.com/r/movies",
+        "complex.com",
+        "youtube.com"
+      ]
+    },
+    {
+      "detail": "a skin suit",
+      "tag": "skin suit",
+      "salience": 5,
+      "obliqueness": 3,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": true,
+      "sources": [
+        "looper.com",
+        "cbr.com",
+        "reddit.com/r/movies"
+      ]
+    },
+    {
+      "detail": "fava beans",
+      "tag": "fava beans",
+      "salience": 5,
+      "obliqueness": 2,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "screenrant.com",
+        "reddit.com/r/SilenceOfTheLambs",
+        "complex.com"
+      ]
+    },
+    {
+      "detail": "a face mask",
+      "tag": "face mask",
+      "salience": 5,
+      "obliqueness": 1,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": true,
+      "is_spoiler": false,
+      "sources": [
+        "ebay.com",
+        "oscars.org",
+        "yourprops.com",
+        "screenrant.com"
+      ]
+    },
+    {
+      "detail": "screaming lambs",
+      "tag": "screaming lambs",
+      "salience": 5,
+      "obliqueness": 1,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": true,
+      "is_spoiler": false,
+      "sources": [
+        "reddit.com/r/movies",
+        "goodreads.com",
+        "screenrant.com"
+      ]
+    },
+    {
+      "detail": "a white poodle",
+      "tag": "poodle",
+      "salience": 4,
+      "obliqueness": 5,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "reddit.com/r/movies",
+        "reddit.com/r/SilenceOfTheLambs"
+      ]
+    },
+    {
+      "detail": "a storage unit",
+      "tag": "storage unit",
+      "salience": 4,
+      "obliqueness": 4,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "reddit.com/r/movies",
+        "medium.com"
+      ]
+    },
+    {
+      "detail": "a hand basket",
+      "tag": "hand basket",
+      "salience": 4,
+      "obliqueness": 5,
+      "accessibility": 4,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": true,
+      "sources": [
+        "reddit.com/r/FIlm",
+        "reddit.com/r/SilenceOfTheLambs"
+      ]
+    },
+    {
+      "detail": "an elevator",
+      "tag": "elevator",
+      "salience": 4,
+      "obliqueness": 5,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "reddit.com/r/movies",
+        "medium.com"
+      ]
+    },
+    {
+      "detail": "bartered secrets",
+      "tag": "bartered secrets",
+      "salience": 4,
+      "obliqueness": 4,
+      "accessibility": 4,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "medium.com",
+        "reddit.com/r/movies"
+      ]
+    },
+    {
+      "detail": "a graduation cake",
+      "tag": "graduation cake",
+      "salience": 3,
+      "obliqueness": 5,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": true,
+      "sources": [
+        "reddit.com/r/MovieDetails"
+      ]
+    },
+    {
+      "detail": "a business card",
+      "tag": "business card",
+      "salience": 3,
+      "obliqueness": 5,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "youtube.com",
+        "reddit.com/r/movies"
+      ]
+    },
+    {
+      "detail": "a town marshal's badge",
+      "tag": "marshal badge",
+      "salience": 3,
+      "obliqueness": 4,
+      "accessibility": 4,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "medium.com",
+        "reddit.com/r/movies"
+      ]
+    }
+  ],
+  "sources": [
+    "cbr.com",
+    "complex.com",
+    "ebay.com",
+    "filmaffinity.com",
+    "goodreads.com",
+    "looper.com",
+    "medium.com",
+    "oscars.org",
+    "reddit.com",
+    "screenrant.com",
+    "wikipedia.org",
+    "yourprops.com",
+    "youtube.com"
+  ]
+}

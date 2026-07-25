@@ -1,0 +1,568 @@
+[
+  {
+    "id": 1,
+    "title": "Toy Story"
+  },
+  {
+    "id": 2,
+    "title": "The Matrix",
+    "accepts": [
+      "matrix"
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Jurassic Park"
+  },
+  {
+    "id": 4,
+    "title": "Titanic",
+    "genre": "Drama"
+  },
+  {
+    "id": 5,
+    "title": "Jaws"
+  },
+  {
+    "id": 6,
+    "title": "Home Alone"
+  },
+  {
+    "id": 7,
+    "title": "Forrest Gump"
+  },
+  {
+    "id": 8,
+    "title": "The Shining"
+  },
+  {
+    "id": 9,
+    "title": "E.T.",
+    "accepts": [
+      "et",
+      "extra terrestrial"
+    ]
+  },
+  {
+    "id": 10,
+    "title": "Finding Nemo"
+  },
+  {
+    "id": 11,
+    "title": "Back to the Future"
+  },
+  {
+    "id": 12,
+    "title": "Star Wars",
+    "accepts": [
+      "a new hope"
+    ]
+  },
+  {
+    "id": 13,
+    "title": "The Lion King"
+  },
+  {
+    "id": 14,
+    "title": "The Wizard of Oz",
+    "accepts": [
+      "wizard of oz"
+    ]
+  },
+  {
+    "id": 15,
+    "title": "Frozen"
+  },
+  {
+    "id": 16,
+    "title": "The Goonies",
+    "accepts": [
+      "goonies"
+    ]
+  },
+  {
+    "id": 17,
+    "title": "Ghostbusters"
+  },
+  {
+    "id": 18,
+    "title": "The Princess Bride",
+    "accepts": [
+      "princess bride"
+    ]
+  },
+  {
+    "id": 19,
+    "title": "Groundhog Day"
+  },
+  {
+    "id": 20,
+    "title": "Raiders of the Lost Ark",
+    "accepts": [
+      "indiana jones",
+      "raiders"
+    ]
+  },
+  {
+    "id": 21,
+    "title": "Shrek"
+  },
+  {
+    "id": 22,
+    "title": "Harry Potter"
+  },
+  {
+    "id": 23,
+    "title": "The Lord of the Rings",
+    "accepts": [
+      "lotr",
+      "fellowship of the ring"
+    ]
+  },
+  {
+    "id": 24,
+    "title": "Willy Wonka",
+    "accepts": [
+      "charlie and the chocolate factory"
+    ]
+  },
+  {
+    "id": 25,
+    "title": "Ferris Bueller's Day Off",
+    "accepts": [
+      "ferris bueller"
+    ]
+  },
+  {
+    "id": 26,
+    "title": "Jumanji"
+  },
+  {
+    "id": 27,
+    "title": "Up"
+  },
+  {
+    "id": 28,
+    "title": "Elf"
+  },
+  {
+    "id": 29,
+    "title": "Pulp Fiction"
+  },
+  {
+    "id": 30,
+    "title": "The Godfather"
+  },
+  {
+    "id": 31,
+    "title": "Rocky"
+  },
+  {
+    "id": 32,
+    "title": "The Terminator",
+    "accepts": [
+      "terminator"
+    ]
+  },
+  {
+    "id": 33,
+    "title": "Alien"
+  },
+  {
+    "id": 34,
+    "title": "The Silence of the Lambs",
+    "accepts": [
+      "silence of the lambs"
+    ]
+  },
+  {
+    "id": 35,
+    "title": "Gladiator"
+  },
+  {
+    "id": 36,
+    "title": "The Dark Knight",
+    "accepts": [
+      "dark knight",
+      "batman"
+    ]
+  },
+  {
+    "id": 37,
+    "title": "Inception"
+  },
+  {
+    "id": 38,
+    "title": "The Sixth Sense",
+    "accepts": [
+      "sixth sense"
+    ]
+  },
+  {
+    "id": 39,
+    "title": "Spider-Man",
+    "accepts": [
+      "spiderman"
+    ]
+  },
+  {
+    "id": 40,
+    "title": "Casablanca"
+  },
+  {
+    "id": 41,
+    "title": "Psycho"
+  },
+  {
+    "id": 42,
+    "title": "The Breakfast Club",
+    "accepts": [
+      "breakfast club"
+    ]
+  },
+  {
+    "id": 43,
+    "title": "Grease"
+  },
+  {
+    "id": 44,
+    "title": "Mrs. Doubtfire",
+    "accepts": [
+      "mrs doubtfire"
+    ]
+  },
+  {
+    "id": 45,
+    "title": "The Truman Show",
+    "accepts": [
+      "truman show"
+    ]
+  },
+  {
+    "id": 46,
+    "title": "Cast Away",
+    "accepts": [
+      "castaway"
+    ]
+  },
+  {
+    "id": 47,
+    "title": "Dirty Dancing"
+  },
+  {
+    "id": 48,
+    "title": "Ghost"
+  },
+  {
+    "id": 49,
+    "title": "Top Gun"
+  },
+  {
+    "id": 50,
+    "title": "Men in Black",
+    "accepts": [
+      "mib"
+    ]
+  },
+  {
+    "id": 51,
+    "title": "Napoleon Dynamite"
+  },
+  {
+    "id": 52,
+    "title": "The Lego Movie",
+    "accepts": [
+      "lego movie"
+    ]
+  },
+  {
+    "id": 53,
+    "title": "Coco"
+  },
+  {
+    "id": 54,
+    "title": "Ratatouille"
+  },
+  {
+    "id": 55,
+    "title": "Monsters, Inc.",
+    "accepts": [
+      "monsters inc"
+    ]
+  },
+  {
+    "id": 56,
+    "title": "WALL-E",
+    "accepts": [
+      "walle",
+      "wall e"
+    ]
+  },
+  {
+    "id": 57,
+    "title": "The Incredibles",
+    "accepts": [
+      "incredibles"
+    ]
+  },
+  {
+    "id": 58,
+    "title": "Aladdin"
+  },
+  {
+    "id": 59,
+    "title": "Beauty and the Beast"
+  },
+  {
+    "id": 60,
+    "title": "The Little Mermaid",
+    "accepts": [
+      "little mermaid"
+    ]
+  },
+  {
+    "id": 61,
+    "title": "Mary Poppins"
+  },
+  {
+    "id": 62,
+    "title": "The Sound of Music",
+    "accepts": [
+      "sound of music"
+    ]
+  },
+  {
+    "id": 63,
+    "title": "Die Hard"
+  },
+  {
+    "id": 64,
+    "title": "Edward Scissorhands"
+  },
+  {
+    "id": 65,
+    "title": "Big"
+  },
+  {
+    "id": 66,
+    "title": "Field of Dreams",
+    "accepts": [
+      "field of dreams"
+    ]
+  },
+  {
+    "id": 67,
+    "title": "The Karate Kid",
+    "accepts": [
+      "karate kid"
+    ]
+  },
+  {
+    "id": 68,
+    "title": "A Christmas Story",
+    "accepts": [
+      "christmas story"
+    ]
+  },
+  {
+    "id": 69,
+    "title": "It's a Wonderful Life",
+    "accepts": [
+      "wonderful life"
+    ],
+    "oscar_winner": false
+  },
+  {
+    "id": 70,
+    "title": "Saving Private Ryan",
+    "accepts": [
+      "saving private ryan"
+    ]
+  },
+  {
+    "id": 71,
+    "title": "Schindler's List",
+    "accepts": [
+      "schindlers list"
+    ]
+  },
+  {
+    "id": 72,
+    "title": "The Shawshank Redemption",
+    "accepts": [
+      "shawshank"
+    ]
+  },
+  {
+    "id": 73,
+    "title": "The Green Mile",
+    "accepts": [
+      "green mile"
+    ]
+  },
+  {
+    "id": 74,
+    "title": "Braveheart"
+  },
+  {
+    "id": 75,
+    "title": "The Notebook",
+    "accepts": [
+      "notebook"
+    ]
+  },
+  {
+    "id": 76,
+    "title": "La La Land",
+    "accepts": [
+      "lala land"
+    ]
+  },
+  {
+    "id": 77,
+    "title": "The Hangover",
+    "accepts": [
+      "hangover"
+    ]
+  },
+  {
+    "id": 78,
+    "title": "Mean Girls",
+    "accepts": [
+      "mean girls"
+    ]
+  },
+  {
+    "id": 79,
+    "title": "Clueless"
+  },
+  {
+    "id": 80,
+    "title": "Legally Blonde",
+    "accepts": [
+      "legally blonde"
+    ]
+  },
+  {
+    "id": 81,
+    "title": "Moana"
+  },
+  {
+    "id": 82,
+    "title": "Tangled"
+  },
+  {
+    "id": 83,
+    "title": "Despicable Me",
+    "accepts": [
+      "despicable me"
+    ]
+  },
+  {
+    "id": 84,
+    "title": "Kung Fu Panda",
+    "accepts": [
+      "kung fu panda"
+    ]
+  },
+  {
+    "id": 85,
+    "title": "How to Train Your Dragon",
+    "accepts": [
+      "train your dragon"
+    ]
+  },
+  {
+    "id": 86,
+    "title": "Spirited Away",
+    "accepts": [
+      "spirited away"
+    ]
+  },
+  {
+    "id": 87,
+    "title": "My Neighbor Totoro",
+    "accepts": [
+      "totoro"
+    ]
+  },
+  {
+    "id": 88,
+    "title": "The Sandlot",
+    "accepts": [
+      "sandlot"
+    ]
+  },
+  {
+    "id": 89,
+    "title": "Stand By Me",
+    "accepts": [
+      "stand by me"
+    ]
+  },
+  {
+    "id": 90,
+    "title": "Gremlins"
+  },
+  {
+    "id": 91,
+    "title": "Beetlejuice"
+  },
+  {
+    "id": 92,
+    "title": "Hocus Pocus",
+    "accepts": [
+      "hocus pocus"
+    ]
+  },
+  {
+    "id": 93,
+    "title": "The Nightmare Before Christmas",
+    "accepts": [
+      "nightmare before christmas"
+    ]
+  },
+  {
+    "id": 94,
+    "title": "Babe"
+  },
+  {
+    "id": 95,
+    "title": "Free Willy",
+    "accepts": [
+      "free willy"
+    ]
+  },
+  {
+    "id": 96,
+    "title": "Honey I Shrunk the Kids",
+    "accepts": [
+      "honey i shrunk the kids"
+    ]
+  },
+  {
+    "id": 97,
+    "title": "Apollo 13",
+    "accepts": [
+      "apollo 13"
+    ]
+  },
+  {
+    "id": 98,
+    "title": "The Martian",
+    "accepts": [
+      "martian"
+    ]
+  },
+  {
+    "id": 99,
+    "title": "Interstellar"
+  },
+  {
+    "id": 100,
+    "title": "The Avengers",
+    "accepts": [
+      "avengers"
+    ]
+  }
+]

@@ -1,0 +1,268 @@
+{
+  "title": "It's a Wonderful Life",
+  "recognizability": 5,
+  "genre": "Family Movie",
+  "oscar_winner": true,
+  "details": [
+    {
+      "detail": "flower petals",
+      "tag": "flower petals",
+      "salience": 5,
+      "obliqueness": 4,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": true,
+      "sources": [
+        "reddit.com/r/classicfilms",
+        "reddit.com/r/movies",
+        "parade.com",
+        "tvtropes.org",
+        "screenrant.com"
+      ]
+    },
+    {
+      "detail": "guardian angel",
+      "tag": "guardian angel",
+      "salience": 5,
+      "obliqueness": 2,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "tvtropes.org",
+        "parade.com",
+        "reddit.com/r/movies",
+        "screenrant.com",
+        "sfpl.bibliocommons.com"
+      ]
+    },
+    {
+      "detail": "a ringing bell",
+      "tag": "ringing bell",
+      "salience": 5,
+      "obliqueness": 3,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": true,
+      "sources": [
+        "screenrant.com",
+        "parade.com",
+        "tvtropes.org",
+        "sfpl.bibliocommons.com",
+        "reddit.com/r/classicfilms"
+      ]
+    },
+    {
+      "detail": "alternate reality",
+      "tag": "alternate reality",
+      "salience": 5,
+      "obliqueness": 2,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": true,
+      "sources": [
+        "tvtropes.org",
+        "reddit.com/r/movies",
+        "screenrant.com",
+        "filmsite.org",
+        "wikipedia.org"
+      ]
+    },
+    {
+      "detail": "retractable floor",
+      "tag": "retractable floor",
+      "salience": 4,
+      "obliqueness": 5,
+      "accessibility": 4,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "reddit.com/r/movies",
+        "tvtropes.org",
+        "medium.com",
+        "filmsite.org"
+      ]
+    },
+    {
+      "detail": "bank run",
+      "tag": "bank run",
+      "salience": 4,
+      "obliqueness": 4,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "reddit.com/r/classicfilms",
+        "tvtropes.org",
+        "filmsite.org",
+        "medium.com"
+      ]
+    },
+    {
+      "detail": "honeymoon fund",
+      "tag": "honeymoon fund",
+      "salience": 4,
+      "obliqueness": 5,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "reddit.com/r/classicfilms",
+        "screenrant.com",
+        "tvtropes.org",
+        "classicmoviehub.com"
+      ]
+    },
+    {
+      "detail": "bridge",
+      "tag": "bridge",
+      "salience": 5,
+      "obliqueness": 3,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "reddit.com/r/movies",
+        "tvtropes.org",
+        "filmsite.org",
+        "screenrant.com",
+        "reddit.com/r/classicfilms"
+      ]
+    },
+    {
+      "detail": "lost money",
+      "tag": "lost money",
+      "salience": 5,
+      "obliqueness": 2,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "tvtropes.org",
+        "reddit.com/r/movies",
+        "filmsite.org",
+        "screenrant.com",
+        "classicmoviehub.com"
+      ]
+    },
+    {
+      "detail": "deaf ear",
+      "tag": "deaf ear",
+      "salience": 4,
+      "obliqueness": 4,
+      "accessibility": 4,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "tvtropes.org",
+        "reddit.com/r/Longreads",
+        "medium.com",
+        "filmsite.org"
+      ]
+    },
+    {
+      "detail": "lassoing the moon",
+      "tag": "lassoing moon",
+      "salience": 4,
+      "obliqueness": 5,
+      "accessibility": 4,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "screenrant.com",
+        "parade.com",
+        "classicmoviehub.com",
+        "godtube.com"
+      ]
+    },
+    {
+      "detail": "drafty house",
+      "tag": "drafty house",
+      "salience": 3,
+      "obliqueness": 5,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "reddit.com/r/movies",
+        "sfpl.bibliocommons.com",
+        "tvtropes.org"
+      ]
+    },
+    {
+      "detail": "savings and loan",
+      "tag": "savings and loan",
+      "salience": 5,
+      "obliqueness": 3,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "tvtropes.org",
+        "filmsite.org",
+        "reddit.com/r/movies",
+        "wikipedia.org",
+        "classicmoviehub.com"
+      ]
+    },
+    {
+      "detail": "Bedford Falls",
+      "tag": "bedford falls",
+      "salience": 5,
+      "obliqueness": 5,
+      "accessibility": 5,
+      "is_film_specific": true,
+      "is_giveaway": true,
+      "is_spoiler": false,
+      "sources": [
+        "wikipedia.org",
+        "tvtropes.org",
+        "reddit.com/r/movies",
+        "filmsite.org",
+        "screenrant.com"
+      ]
+    },
+    {
+      "detail": "Pottersville",
+      "tag": "pottersville",
+      "salience": 5,
+      "obliqueness": 5,
+      "accessibility": 4,
+      "is_film_specific": true,
+      "is_giveaway": true,
+      "is_spoiler": true,
+      "sources": [
+        "tvtropes.org",
+        "reddit.com/r/Longreads",
+        "filmsite.org",
+        "wikipedia.org",
+        "screenrant.com"
+      ]
+    }
+  ],
+  "sources": [
+    "reddit.com",
+    "parade.com",
+    "tvtropes.org",
+    "screenrant.com",
+    "sfpl.bibliocommons.com",
+    "medium.com",
+    "filmsite.org",
+    "wikipedia.org",
+    "classicmoviehub.com",
+    "godtube.com"
+  ]
+}

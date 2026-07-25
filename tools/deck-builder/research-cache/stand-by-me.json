@@ -1,0 +1,256 @@
+{
+  "title": "Stand By Me",
+  "recognizability": 4,
+  "genre": "Drama",
+  "oscar_winner": false,
+  "details": [
+    {
+      "detail": "leeches",
+      "tag": "leeches",
+      "salience": 5,
+      "obliqueness": 4,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "reddit.com",
+        "tvtropes.org",
+        "geektyrant.com",
+        "moviefone.com",
+        "tcm.com",
+        "mentalfloss.com"
+      ]
+    },
+    {
+      "detail": "train tracks",
+      "tag": "train tracks",
+      "salience": 5,
+      "obliqueness": 2,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "reddit.com",
+        "tvtropes.org",
+        "wikipedia.org",
+        "moviefone.com",
+        "geektyrant.com"
+      ]
+    },
+    {
+      "detail": "railroad bridge",
+      "tag": "railroad bridge",
+      "salience": 5,
+      "obliqueness": 3,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "reddit.com",
+        "tvtropes.org",
+        "moviefone.com",
+        "geektyrant.com",
+        "mentalfloss.com"
+      ]
+    },
+    {
+      "detail": "pie-eating contest",
+      "tag": "pie eating contest",
+      "salience": 4,
+      "obliqueness": 5,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "reddit.com",
+        "tvtropes.org",
+        "geektyrant.com",
+        "youtube.com"
+      ]
+    },
+    {
+      "detail": "junkyard dog",
+      "tag": "junkyard dog",
+      "salience": 4,
+      "obliqueness": 4,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "tvtropes.org",
+        "reddit.com",
+        "geektyrant.com",
+        "imdb.com"
+      ]
+    },
+    {
+      "detail": "baseball cap",
+      "tag": "baseball cap",
+      "salience": 4,
+      "obliqueness": 4,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "tvtropes.org",
+        "reddit.com",
+        "imdb.com",
+        "mentalfloss.com"
+      ]
+    },
+    {
+      "detail": "buried pennies",
+      "tag": "buried pennies",
+      "salience": 3,
+      "obliqueness": 5,
+      "accessibility": 4,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "reddit.com",
+        "tvtropes.org",
+        "imdb.com"
+      ]
+    },
+    {
+      "detail": "loaded gun",
+      "tag": "loaded gun",
+      "salience": 3,
+      "obliqueness": 3,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": true,
+      "sources": [
+        "tvtropes.org",
+        "reddit.com",
+        "wikipedia.org"
+      ]
+    },
+    {
+      "detail": "milk money",
+      "tag": "milk money",
+      "salience": 3,
+      "obliqueness": 5,
+      "accessibility": 4,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "tvtropes.org",
+        "reddit.com",
+        "imdb.com"
+      ]
+    },
+    {
+      "detail": "deer",
+      "tag": "deer",
+      "salience": 3,
+      "obliqueness": 4,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "reddit.com",
+        "tvtropes.org",
+        "imdb.com"
+      ]
+    },
+    {
+      "detail": "comb",
+      "tag": "comb",
+      "salience": 3,
+      "obliqueness": 5,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "reddit.com",
+        "imdb.com",
+        "tvtropes.org"
+      ]
+    },
+    {
+      "detail": "switchblade",
+      "tag": "switchblade",
+      "salience": 3,
+      "obliqueness": 3,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": true,
+      "sources": [
+        "tvtropes.org",
+        "reddit.com",
+        "imdb.com"
+      ]
+    },
+    {
+      "detail": "cherry pez",
+      "tag": "cherry pez",
+      "salience": 2,
+      "obliqueness": 5,
+      "accessibility": 4,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "reddit.com",
+        "imdb.com"
+      ]
+    },
+    {
+      "detail": "dead body",
+      "tag": "dead body",
+      "salience": 5,
+      "obliqueness": 1,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": true,
+      "is_spoiler": false,
+      "sources": [
+        "wikipedia.org",
+        "reddit.com",
+        "tvtropes.org",
+        "geektyrant.com",
+        "moviefone.com"
+      ]
+    },
+    {
+      "detail": "Castle Rock",
+      "tag": "castle rock",
+      "salience": 5,
+      "obliqueness": 1,
+      "accessibility": 5,
+      "is_film_specific": true,
+      "is_giveaway": true,
+      "is_spoiler": false,
+      "sources": [
+        "wikipedia.org",
+        "tvtropes.org",
+        "mentalfloss.com",
+        "moviefone.com"
+      ]
+    }
+  ],
+  "sources": [
+    "reddit.com",
+    "tvtropes.org",
+    "mentalfloss.com",
+    "imdb.com",
+    "geektyrant.com",
+    "moviefone.com",
+    "tcm.com",
+    "wikipedia.org",
+    "youtube.com"
+  ]
+}

@@ -1,0 +1,266 @@
+{
+  "title": "Elf",
+  "recognizability": 5,
+  "genre": "Comedy",
+  "oscar_winner": false,
+  "details": [
+    {
+      "detail": "sugary spaghetti",
+      "tag": "sugary spaghetti",
+      "salience": 5,
+      "obliqueness": 4,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "reddit.com",
+        "tvtropes.org",
+        "businessinsider.com",
+        "cbr.com",
+        "youtube.com"
+      ]
+    },
+    {
+      "detail": "snowball fight",
+      "tag": "snowball fight",
+      "salience": 5,
+      "obliqueness": 3,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "tvtropes.org",
+        "reddit.com",
+        "youtube.com",
+        "jonsrennie.com"
+      ]
+    },
+    {
+      "detail": "angry author",
+      "tag": "angry author",
+      "salience": 5,
+      "obliqueness": 4,
+      "accessibility": 4,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "tvtropes.org",
+        "cbr.com",
+        "looper.com",
+        "reddit.com"
+      ]
+    },
+    {
+      "detail": "fake santa",
+      "tag": "fake santa",
+      "salience": 5,
+      "obliqueness": 2,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "tvtropes.org",
+        "reddit.com",
+        "cbr.com",
+        "jonsrennie.com"
+      ]
+    },
+    {
+      "detail": "revolving door",
+      "tag": "revolving door",
+      "salience": 4,
+      "obliqueness": 4,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "reddit.com",
+        "tvtropes.org",
+        "screenrant.com",
+        "cbr.com"
+      ]
+    },
+    {
+      "detail": "mailroom dance",
+      "tag": "mailroom dance",
+      "salience": 4,
+      "obliqueness": 4,
+      "accessibility": 4,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "cbr.com",
+        "tvtropes.org",
+        "reddit.com"
+      ]
+    },
+    {
+      "detail": "shower duet",
+      "tag": "shower duet",
+      "salience": 4,
+      "obliqueness": 5,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "reddit.com",
+        "youtube.com",
+        "tvtropes.org"
+      ]
+    },
+    {
+      "detail": "long burp",
+      "tag": "long burp",
+      "salience": 4,
+      "obliqueness": 4,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "businessinsider.com",
+        "tvtropes.org",
+        "huffpost.com"
+      ]
+    },
+    {
+      "detail": "toy store display",
+      "tag": "toy store",
+      "salience": 4,
+      "obliqueness": 3,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "tvtropes.org",
+        "reddit.com",
+        "jonsrennie.com"
+      ]
+    },
+    {
+      "detail": "narwhal",
+      "tag": "narwhal",
+      "salience": 4,
+      "obliqueness": 4,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "huffpost.com",
+        "reddit.com",
+        "tvtropes.org"
+      ]
+    },
+    {
+      "detail": "best coffee",
+      "tag": "coffee",
+      "salience": 4,
+      "obliqueness": 5,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "reddit.com",
+        "tvtropes.org",
+        "cbr.com"
+      ]
+    },
+    {
+      "detail": "escalator splits",
+      "tag": "escalator",
+      "salience": 3,
+      "obliqueness": 5,
+      "accessibility": 4,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "reddit.com",
+        "cbr.com",
+        "screenrant.com"
+      ]
+    },
+    {
+      "detail": "jack-in-the-box",
+      "tag": "jack in the box",
+      "salience": 3,
+      "obliqueness": 3,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "mentalfloss.com",
+        "youtube.com",
+        "tvtropes.org"
+      ]
+    },
+    {
+      "detail": "raccoon hug",
+      "tag": "raccoon hug",
+      "salience": 3,
+      "obliqueness": 5,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "reddit.com",
+        "tvtropes.org",
+        "cbr.com"
+      ]
+    },
+    {
+      "detail": "sleigh engine",
+      "tag": "sleigh engine",
+      "salience": 3,
+      "obliqueness": 3,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": true,
+      "sources": [
+        "tvtropes.org",
+        "reddit.com",
+        "youtube.com"
+      ]
+    },
+    {
+      "detail": "Etch A Sketch",
+      "tag": "etch a sketch",
+      "salience": 3,
+      "obliqueness": 4,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "jonsrennie.com",
+        "reddit.com",
+        "mentalfloss.com"
+      ]
+    }
+  ],
+  "sources": [
+    "reddit.com",
+    "tvtropes.org",
+    "cbr.com",
+    "businessinsider.com",
+    "youtube.com",
+    "mentalfloss.com",
+    "huffpost.com",
+    "screenrant.com",
+    "looper.com",
+    "jonsrennie.com"
+  ]
+}

@@ -1,0 +1,22 @@
+[
+  { "title": "Shrek 2", "genre": "Animated Family Movie", "accepts": ["shrek"] },
+  { "title": "Spider-Man: Into the Spider-Verse", "genre": "Animated Superhero Movie", "accepts": ["spider-verse", "into the spider-verse", "spiderverse"] },
+  { "title": "Megamind", "genre": "Animated Family Movie" },
+  { "title": "Sing", "genre": "Animated Family Movie" },
+  { "title": "Trolls", "genre": "Animated Family Movie" },
+  { "title": "The Croods", "genre": "Animated Family Movie" },
+  { "title": "Rio", "genre": "Animated Family Movie" },
+  { "title": "Turning Red", "genre": "Animated Family Movie" },
+  { "title": "The Mask", "genre": "Comedy" },
+  { "title": "Dumb and Dumber", "genre": "Comedy" },
+  { "title": "Bridesmaids", "genre": "Comedy" },
+  { "title": "Anchorman", "genre": "Comedy", "accepts": ["anchorman the legend of ron burgundy"] },
+  { "title": "The Conjuring", "genre": "Horror" },
+  { "title": "A Quiet Place", "genre": "Horror", "accepts": ["quiet place"] },
+  { "title": "Get Out", "genre": "Horror" },
+  { "title": "The Pursuit of Happyness", "genre": "Drama", "accepts": ["pursuit of happyness"] },
+  { "title": "Slumdog Millionaire", "genre": "Drama" },
+  { "title": "The Revenant", "genre": "Drama" },
+  { "title": "Top Gun: Maverick", "genre": "Action Movie", "accepts": ["top gun maverick", "maverick"] },
+  { "title": "John Wick", "genre": "Action Movie" }
+]

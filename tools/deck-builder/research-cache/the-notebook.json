@@ -1,0 +1,269 @@
+{
+  "title": "The Notebook",
+  "recognizability": 5,
+  "genre": "Drama",
+  "oscar_winner": false,
+  "details": [
+    {
+      "detail": "kiss in the rain",
+      "tag": "rain kiss",
+      "salience": 5,
+      "obliqueness": 2,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": true,
+      "is_spoiler": false,
+      "sources": [
+        "time.com",
+        "bustle.com",
+        "tvtropes.org",
+        "reddit.com",
+        "movieweb.com"
+      ]
+    },
+    {
+      "detail": "a white house",
+      "tag": "white house",
+      "salience": 5,
+      "obliqueness": 4,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "movieweb.com",
+        "tvtropes.org",
+        "youtube.com",
+        "all-the-tropes.org",
+        "insider.com"
+      ]
+    },
+    {
+      "detail": "a rowboat",
+      "tag": "rowboat",
+      "salience": 5,
+      "obliqueness": 4,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "movieweb.com",
+        "tvtropes.org",
+        "reddit.com",
+        "neonunfiltered.com",
+        "lemon8-app.com"
+      ]
+    },
+    {
+      "detail": "hidden letters",
+      "tag": "hidden letters",
+      "salience": 5,
+      "obliqueness": 3,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "time.com",
+        "movieweb.com",
+        "all-the-tropes.org",
+        "scarymommy.com",
+        "parade.com"
+      ]
+    },
+    {
+      "detail": "a ferris wheel",
+      "tag": "ferris wheel",
+      "salience": 5,
+      "obliqueness": 4,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "movieweb.com",
+        "bustle.com",
+        "tvtropes.org",
+        "all-the-tropes.org",
+        "neonunfiltered.com"
+      ]
+    },
+    {
+      "detail": "a journal",
+      "tag": "journal",
+      "salience": 5,
+      "obliqueness": 1,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": true,
+      "is_spoiler": false,
+      "sources": [
+        "wikipedia.org",
+        "time.com",
+        "reddit.com",
+        "tvtropes.org",
+        "insider.com"
+      ]
+    },
+    {
+      "detail": "a flock of swans",
+      "tag": "swans",
+      "salience": 4,
+      "obliqueness": 4,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "movieweb.com",
+        "tvtropes.org",
+        "neonunfiltered.com",
+        "reddit.com",
+        "always-the-notebook.proboards.com"
+      ]
+    },
+    {
+      "detail": "a traffic light",
+      "tag": "traffic light",
+      "salience": 4,
+      "obliqueness": 5,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "movieweb.com",
+        "bustle.com",
+        "parade.com",
+        "all-the-tropes.org"
+      ]
+    },
+    {
+      "detail": "a nursing home",
+      "tag": "nursing home",
+      "salience": 4,
+      "obliqueness": 3,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": true,
+      "sources": [
+        "wikipedia.org",
+        "tvtropes.org",
+        "homework.study.com",
+        "reddit.com"
+      ]
+    },
+    {
+      "detail": "dancing in the street",
+      "tag": "street dancing",
+      "salience": 4,
+      "obliqueness": 4,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "movieweb.com",
+        "neonunfiltered.com",
+        "bustle.com",
+        "parade.com"
+      ]
+    },
+    {
+      "detail": "dying together",
+      "tag": "dying together",
+      "salience": 4,
+      "obliqueness": 2,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": true,
+      "sources": [
+        "stellar.ie",
+        "time.com",
+        "all-the-tropes.org",
+        "tvtropes.org"
+      ]
+    },
+    {
+      "detail": "a blue dress",
+      "tag": "blue dress",
+      "salience": 3,
+      "obliqueness": 4,
+      "accessibility": 4,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "insider.com",
+        "reddit.com",
+        "youtube.com"
+      ]
+    },
+    {
+      "detail": "a handmade table",
+      "tag": "handmade table",
+      "salience": 3,
+      "obliqueness": 5,
+      "accessibility": 4,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "insider.com",
+        "stellar.ie",
+        "entertainment.ie"
+      ]
+    },
+    {
+      "detail": "brown contacts",
+      "tag": "contact lenses",
+      "salience": 3,
+      "obliqueness": 5,
+      "accessibility": 3,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "entertainment.ie",
+        "insider.com",
+        "youtube.com"
+      ]
+    },
+    {
+      "detail": "a pearl necklace",
+      "tag": "pearl necklace",
+      "salience": 2,
+      "obliqueness": 5,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "always-the-notebook.proboards.com",
+        "reddit.com"
+      ]
+    }
+  ],
+  "sources": [
+    "time.com",
+    "bustle.com",
+    "tvtropes.org",
+    "reddit.com",
+    "movieweb.com",
+    "youtube.com",
+    "all-the-tropes.org",
+    "insider.com",
+    "neonunfiltered.com",
+    "lemon8-app.com",
+    "scarymommy.com",
+    "parade.com",
+    "wikipedia.org",
+    "homework.study.com",
+    "always-the-notebook.proboards.com",
+    "stellar.ie",
+    "entertainment.ie"
+  ]
+}

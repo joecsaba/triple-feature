@@ -1,0 +1,280 @@
+{
+  "title": "Back to the Future",
+  "recognizability": 5,
+  "genre": "Sci-Fi Movie",
+  "oscar_winner": true,
+  "details": [
+    {
+      "detail": "clock tower",
+      "tag": "clock tower",
+      "salience": 5,
+      "obliqueness": 2,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "denofgeek.com",
+        "reddit.com",
+        "watchmojo.com",
+        "screenrant.com"
+      ]
+    },
+    {
+      "detail": "manure truck",
+      "tag": "manure truck",
+      "salience": 5,
+      "obliqueness": 4,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "tvtropes.org",
+        "watchmojo.com",
+        "reddit.com",
+        "whatculture.com"
+      ]
+    },
+    {
+      "detail": "school dance",
+      "tag": "school dance",
+      "salience": 5,
+      "obliqueness": 3,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "reddit.com",
+        "tvtropes.org",
+        "watchmojo.com",
+        "screenrant.com",
+        "everything80s.com"
+      ]
+    },
+    {
+      "detail": "plutonium",
+      "tag": "plutonium",
+      "salience": 5,
+      "obliqueness": 2,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "tvtropes.org",
+        "reddit.com",
+        "imdb.com"
+      ]
+    },
+    {
+      "detail": "guitar performance",
+      "tag": "guitar",
+      "salience": 5,
+      "obliqueness": 3,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "denofgeek.com",
+        "reddit.com",
+        "watchmojo.com",
+        "collider.com"
+      ]
+    },
+    {
+      "detail": "mall sign",
+      "tag": "mall sign",
+      "salience": 4,
+      "obliqueness": 5,
+      "accessibility": 4,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "denofgeek.com",
+        "screenrant.com",
+        "gamespot.com",
+        "everything80s.com"
+      ]
+    },
+    {
+      "detail": "puffer vest",
+      "tag": "vest",
+      "salience": 4,
+      "obliqueness": 4,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "reddit.com",
+        "tvtropes.org",
+        "denofgeek.com"
+      ]
+    },
+    {
+      "detail": "hazmat suit",
+      "tag": "hazmat suit",
+      "salience": 4,
+      "obliqueness": 4,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "screenrant.com",
+        "reddit.com",
+        "tvtropes.org"
+      ]
+    },
+    {
+      "detail": "pickup truck",
+      "tag": "pickup truck",
+      "salience": 4,
+      "obliqueness": 4,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": true,
+      "sources": [
+        "reddit.com",
+        "gamespot.com",
+        "denofgeek.com"
+      ]
+    },
+    {
+      "detail": "skateboard",
+      "tag": "skateboard",
+      "salience": 4,
+      "obliqueness": 2,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "reddit.com",
+        "gamespot.com",
+        "whatculture.com"
+      ]
+    },
+    {
+      "detail": "fading photograph",
+      "tag": "photograph",
+      "salience": 3,
+      "obliqueness": 3,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "reddit.com",
+        "tvtropes.org",
+        "imdb.com"
+      ]
+    },
+    {
+      "detail": "libyan terrorists",
+      "tag": "terrorists",
+      "salience": 3,
+      "obliqueness": 4,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "tvtropes.org",
+        "imdb.com"
+      ]
+    },
+    {
+      "detail": "video camera",
+      "tag": "video camera",
+      "salience": 3,
+      "obliqueness": 5,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "gamespot.com",
+        "reddit.com"
+      ]
+    },
+    {
+      "detail": "fundraising flyer",
+      "tag": "flyer",
+      "salience": 4,
+      "obliqueness": 3,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "reddit.com",
+        "tvtropes.org",
+        "denofgeek.com"
+      ]
+    },
+    {
+      "detail": "pepsi",
+      "tag": "soda",
+      "salience": 3,
+      "obliqueness": 5,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "reddit.com",
+        "screenrant.com"
+      ]
+    },
+    {
+      "detail": "flux capacitor",
+      "tag": "flux capacitor",
+      "salience": 5,
+      "obliqueness": 1,
+      "accessibility": 5,
+      "is_film_specific": true,
+      "is_giveaway": true,
+      "is_spoiler": false,
+      "sources": [
+        "tvtropes.org",
+        "reddit.com",
+        "denofgeek.com",
+        "screenrant.com"
+      ]
+    },
+    {
+      "detail": "delorean",
+      "tag": "sports car",
+      "salience": 5,
+      "obliqueness": 1,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": true,
+      "is_spoiler": false,
+      "sources": [
+        "reddit.com",
+        "tvtropes.org",
+        "watchmojo.com",
+        "collider.com"
+      ]
+    }
+  ],
+  "sources": [
+    "reddit.com",
+    "denofgeek.com",
+    "tvtropes.org",
+    "gamespot.com",
+    "screenrant.com",
+    "watchmojo.com",
+    "collider.com",
+    "whatculture.com",
+    "imdb.com",
+    "everything80s.com"
+  ]
+}

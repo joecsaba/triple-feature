@@ -1,0 +1,29 @@
+{
+  "name": "triple-feature-deck-builder",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Offline clue-generation pipeline for Triple Feature. Researches films with the Claude API (web search) and emits a validated movies.json.",
+  "bin": {
+    "deck-builder": "src/deck-builder.ts"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "deck": "tsx src/deck-builder.ts",
+    "collide": "tsx src/check-collisions.ts",
+    "test:filters": "tsx src/filters.test.ts",
+    "test:format": "tsx src/format.test.ts",
+    "test:solver": "tsx src/solver.test.ts",
+    "test": "tsx src/filters.test.ts && tsx src/format.test.ts && tsx src/solver.test.ts"
+  },
+  "dependencies": {
+    "@google/genai": "^2.7.0",
+    "dotenv": "^17.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0"
+  }
+}

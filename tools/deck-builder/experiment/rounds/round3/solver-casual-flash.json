@@ -1,0 +1,451 @@
+{
+  "model": "gemini-2.5-flash",
+  "persona": "casual",
+  "results": {
+    "p010": {
+      "outcome": "solved_2",
+      "stages": [
+        {
+          "cluesShown": [
+            "Rich Mahogany",
+            "Glass Case"
+          ],
+          "guess": "Anchorman: The Legend of Ron Burgundy",
+          "alternates": [],
+          "confidence": 95,
+          "correct": true
+        }
+      ]
+    },
+    "p007": {
+      "outcome": "missed",
+      "stages": [
+        {
+          "cluesShown": [
+            "Dehydrated Cubes",
+            "Dehydration Gun"
+          ],
+          "guess": "Cloudy with a Chance of Meatballs 2",
+          "alternates": [],
+          "confidence": 95,
+          "correct": false
+        },
+        {
+          "cluesShown": [
+            "Dehydrated Cubes",
+            "Dehydration Gun",
+            "Mispronounced Words"
+          ],
+          "guess": "WALL-E",
+          "alternates": [],
+          "confidence": 95,
+          "correct": false
+        }
+      ]
+    },
+    "p005": {
+      "outcome": "solved_2",
+      "stages": [
+        {
+          "cluesShown": [
+            "Mirrored Musicbox",
+            "Boarded Cellar"
+          ],
+          "guess": "The Conjuring",
+          "alternates": [
+            "Mama",
+            "Annabelle"
+          ],
+          "confidence": 65,
+          "correct": true
+        }
+      ]
+    },
+    "p020": {
+      "outcome": "solved_3",
+      "stages": [
+        {
+          "cluesShown": [
+            "Getaway Driver",
+            "Porcupine Quills"
+          ],
+          "guess": "Over the Hedge",
+          "alternates": [
+            "Baby Driver",
+            "Sonic the Hedgehog"
+          ],
+          "confidence": 85,
+          "correct": false
+        },
+        {
+          "cluesShown": [
+            "Getaway Driver",
+            "Porcupine Quills",
+            "Piggy Power"
+          ],
+          "guess": "Sing",
+          "alternates": [],
+          "confidence": 90,
+          "correct": true
+        }
+      ]
+    },
+    "p006": {
+      "outcome": "solved_3",
+      "stages": [
+        {
+          "cluesShown": [
+            "Awooga",
+            "Chicky Boom"
+          ],
+          "guess": "Who Framed Roger Rabbit",
+          "alternates": [
+            "The Mask",
+            "Space Jam"
+          ],
+          "confidence": 60,
+          "correct": false
+        },
+        {
+          "cluesShown": [
+            "Awooga",
+            "Chicky Boom",
+            "Smokin'"
+          ],
+          "guess": "The Mask",
+          "alternates": [],
+          "confidence": 95,
+          "correct": true
+        }
+      ]
+    },
+    "p019": {
+      "outcome": "solved_2",
+      "stages": [
+        {
+          "cluesShown": [
+            "Gold Coins",
+            "The Continental"
+          ],
+          "guess": "John Wick",
+          "alternates": [],
+          "confidence": 90,
+          "correct": true
+        }
+      ]
+    },
+    "p003": {
+      "outcome": "solved_2",
+      "stages": [
+        {
+          "cluesShown": [
+            "Flower Watches",
+            "Hourly Hugs"
+          ],
+          "guess": "Trolls",
+          "alternates": [],
+          "confidence": 90,
+          "correct": true
+        }
+      ]
+    },
+    "p014": {
+      "outcome": "missed",
+      "stages": [
+        {
+          "cluesShown": [
+            "Panda Hustle",
+            "Secret Drawings"
+          ],
+          "guess": "Kung Fu Panda",
+          "alternates": [],
+          "confidence": 90,
+          "correct": false
+        },
+        {
+          "cluesShown": [
+            "Panda Hustle",
+            "Secret Drawings",
+            "Awooga"
+          ],
+          "guess": "Who Framed Roger Rabbit",
+          "alternates": [],
+          "confidence": 90,
+          "correct": false
+        }
+      ]
+    },
+    "p011": {
+      "outcome": "solved_3",
+      "stages": [
+        {
+          "cluesShown": [
+            "The Spiral",
+            "Engraved Canteen"
+          ],
+          "guess": "Indiana Jones and the Last Crusade",
+          "alternates": [
+            "Dune"
+          ],
+          "confidence": 35,
+          "correct": false
+        },
+        {
+          "cluesShown": [
+            "The Spiral",
+            "Engraved Canteen",
+            "Grizzly Mauling"
+          ],
+          "guess": "The Revenant",
+          "alternates": [
+            "The Edge"
+          ],
+          "confidence": 85,
+          "correct": true
+        }
+      ]
+    },
+    "p002": {
+      "outcome": "solved_2",
+      "stages": [
+        {
+          "cluesShown": [
+            "Tea Boy",
+            "Wrong Answer"
+          ],
+          "guess": "Slumdog Millionaire",
+          "alternates": [],
+          "confidence": 70,
+          "correct": true
+        }
+      ]
+    },
+    "p015": {
+      "outcome": "solved_3",
+      "stages": [
+        {
+          "cluesShown": [
+            "Giant Egg",
+            "Piranha Birds"
+          ],
+          "guess": "Jumanji",
+          "alternates": [
+            "Jurassic Park",
+            "King Kong"
+          ],
+          "confidence": 30,
+          "correct": false
+        },
+        {
+          "cluesShown": [
+            "Giant Egg",
+            "Piranha Birds",
+            "Sloth Belt"
+          ],
+          "guess": "The Croods",
+          "alternates": [],
+          "confidence": 95,
+          "correct": true
+        }
+      ]
+    },
+    "p004": {
+      "outcome": "solved_2",
+      "stages": [
+        {
+          "cluesShown": [
+            "Big Gulps",
+            "Extra Gloves"
+          ],
+          "guess": "Dumb and Dumber",
+          "alternates": [],
+          "confidence": 90,
+          "correct": true
+        }
+      ]
+    },
+    "p013": {
+      "outcome": "missed",
+      "stages": [
+        {
+          "cluesShown": [
+            "Sand Paths",
+            "Red Lights"
+          ],
+          "guess": "Mad Max: Fury Road",
+          "alternates": [
+            "Dune",
+            "Star Wars: A New Hope",
+            "The Mummy"
+          ],
+          "confidence": 60,
+          "correct": false
+        },
+        {
+          "cluesShown": [
+            "Sand Paths",
+            "Red Lights",
+            "Whiteboard Clues"
+          ],
+          "guess": "The Martian",
+          "alternates": [],
+          "confidence": 95,
+          "correct": false
+        }
+      ]
+    },
+    "p017": {
+      "outcome": "missed",
+      "stages": [
+        {
+          "cluesShown": [
+            "Broken Taillights",
+            "State Patrol"
+          ],
+          "guess": "Super Troopers",
+          "alternates": [
+            "Smokey and the Bandit",
+            "The Blues Brothers"
+          ],
+          "confidence": 70,
+          "correct": false
+        },
+        {
+          "cluesShown": [
+            "Broken Taillights",
+            "State Patrol",
+            "Cake Baby"
+          ],
+          "guess": "Dumb and Dumber",
+          "alternates": [],
+          "confidence": 5,
+          "correct": false
+        }
+      ]
+    },
+    "p008": {
+      "outcome": "solved_2",
+      "stages": [
+        {
+          "cluesShown": [
+            "Not Today",
+            "Don't Think"
+          ],
+          "guess": "Top Gun",
+          "alternates": [
+            "Enter the Dragon",
+            "Star Wars: A New Hope"
+          ],
+          "confidence": 65,
+          "correct": true
+        }
+      ]
+    },
+    "p009": {
+      "outcome": "solved_3",
+      "stages": [
+        {
+          "cluesShown": [
+            "No Refunds",
+            "Untied Sneakers"
+          ],
+          "guess": "Ferris Bueller's Day Off",
+          "alternates": [
+            "The Breakfast Club",
+            "The Goonies",
+            "Home Alone"
+          ],
+          "confidence": 25,
+          "correct": false
+        },
+        {
+          "cluesShown": [
+            "No Refunds",
+            "Untied Sneakers",
+            "Leap Of Faith"
+          ],
+          "guess": "Spider-Man: Into the Spider-Verse",
+          "alternates": [],
+          "confidence": 95,
+          "correct": true
+        }
+      ]
+    },
+    "p012": {
+      "outcome": "missed",
+      "stages": [
+        {
+          "cluesShown": [
+            "Time Machine",
+            "Nice Pants"
+          ],
+          "guess": "Back to the Future",
+          "alternates": [
+            "Hot Tub Time Machine",
+            "Bill & Ted's Excellent Adventure"
+          ],
+          "confidence": 70,
+          "correct": false
+        },
+        {
+          "cluesShown": [
+            "Time Machine",
+            "Nice Pants",
+            "Protect It"
+          ],
+          "guess": "Austin Powers: The Spy Who Shagged Me",
+          "alternates": [
+            "Hot Tub Time Machine",
+            "Bill & Ted's Excellent Adventure"
+          ],
+          "confidence": 65,
+          "correct": false
+        }
+      ]
+    },
+    "p001": {
+      "outcome": "solved_2",
+      "stages": [
+        {
+          "cluesShown": [
+            "Onion Carriage",
+            "Awkward Dinner"
+          ],
+          "guess": "Shrek 2",
+          "alternates": [],
+          "confidence": 90,
+          "correct": true
+        }
+      ]
+    },
+    "p018": {
+      "outcome": "missed",
+      "stages": [
+        {
+          "cluesShown": [
+            "Almost Won",
+            "Unplugged Phone"
+          ],
+          "guess": "The Matrix",
+          "alternates": [],
+          "confidence": 65,
+          "correct": false
+        },
+        {
+          "cluesShown": [
+            "Almost Won",
+            "Unplugged Phone",
+            "Your Eye"
+          ],
+          "guess": "Wait Until Dark",
+          "alternates": [
+            "A Christmas Story",
+            "Minority Report"
+          ],
+          "confidence": 90,
+          "correct": false
+        }
+      ]
+    }
+  }
+}

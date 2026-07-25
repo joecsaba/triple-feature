@@ -1,0 +1,255 @@
+{
+  "title": "E.T. the Extra-Terrestrial",
+  "recognizability": 5,
+  "genre": "Family Movie",
+  "oscar_winner": true,
+  "details": [
+    {
+      "detail": "candy pieces",
+      "tag": "candy",
+      "salience": 5,
+      "obliqueness": 3,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "vanillaunderground.com",
+        "allthetropes.org",
+        "greatestprops.com",
+        "youtube.com",
+        "reddit.com"
+      ]
+    },
+    {
+      "detail": "flying bicycle",
+      "tag": "bicycle",
+      "salience": 5,
+      "obliqueness": 2,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": true,
+      "is_spoiler": false,
+      "sources": [
+        "tvtropes.org",
+        "vanillaunderground.com",
+        "reddit.com",
+        "allthetropes.org",
+        "moviepedia.fandom.com"
+      ]
+    },
+    {
+      "detail": "glowing finger",
+      "tag": "glowing finger",
+      "salience": 5,
+      "obliqueness": 2,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": true,
+      "is_spoiler": false,
+      "sources": [
+        "reddit.com",
+        "tvtropes.org",
+        "themoviebrat.wordpress.com",
+        "youtube.com",
+        "wikipedia.org"
+      ]
+    },
+    {
+      "detail": "hazmat suits",
+      "tag": "hazmat suit",
+      "salience": 4,
+      "obliqueness": 4,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": true,
+      "sources": [
+        "reddit.com",
+        "tvtropes.org",
+        "youtube.com",
+        "wikipedia.org"
+      ]
+    },
+    {
+      "detail": "closet full of toys",
+      "tag": "toy closet",
+      "salience": 4,
+      "obliqueness": 4,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "smithsonianmag.com",
+        "reddit.com",
+        "themoviebrat.wordpress.com",
+        "youtube.com"
+      ]
+    },
+    {
+      "detail": "makeshift communicator",
+      "tag": "communicator",
+      "salience": 4,
+      "obliqueness": 5,
+      "accessibility": 4,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "allthetropes.org",
+        "youtube.com",
+        "tvtropes.org",
+        "greatestprops.com"
+      ]
+    },
+    {
+      "detail": "bike basket",
+      "tag": "bike basket",
+      "salience": 4,
+      "obliqueness": 3,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "vanillaunderground.com",
+        "tvtropes.org",
+        "reddit.com",
+        "wikipedia.org"
+      ]
+    },
+    {
+      "detail": "glowing heart",
+      "tag": "glowing heart",
+      "salience": 4,
+      "obliqueness": 3,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": true,
+      "sources": [
+        "tvtropes.org",
+        "reddit.com",
+        "youtube.com",
+        "themoviebrat.wordpress.com"
+      ]
+    },
+    {
+      "detail": "dying flowers",
+      "tag": "dying flower",
+      "salience": 3,
+      "obliqueness": 5,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": true,
+      "sources": [
+        "themoviebrat.wordpress.com",
+        "reddit.com",
+        "tvtropes.org"
+      ]
+    },
+    {
+      "detail": "blonde wig",
+      "tag": "wig",
+      "salience": 3,
+      "obliqueness": 4,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "reddit.com",
+        "vanillaunderground.com",
+        "youtube.com"
+      ]
+    },
+    {
+      "detail": "frog dissection",
+      "tag": "frog dissection",
+      "salience": 3,
+      "obliqueness": 5,
+      "accessibility": 4,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "youtube.com",
+        "reddit.com",
+        "tvtropes.org"
+      ]
+    },
+    {
+      "detail": "yoda costume",
+      "tag": "costume",
+      "salience": 3,
+      "obliqueness": 4,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "vanillaunderground.com",
+        "youtube.com",
+        "reddit.com"
+      ]
+    },
+    {
+      "detail": "beer cans",
+      "tag": "beer",
+      "salience": 3,
+      "obliqueness": 4,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "reddit.com",
+        "tvtropes.org",
+        "youtube.com"
+      ]
+    },
+    {
+      "detail": "flashlight beams",
+      "tag": "flashlight",
+      "salience": 3,
+      "obliqueness": 5,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "reddit.com",
+        "allthetropes.org",
+        "wikipedia.org"
+      ]
+    },
+    {
+      "detail": "suburban home",
+      "tag": "suburb",
+      "salience": 2,
+      "obliqueness": 5,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "greatestprops.com",
+        "wikipedia.org"
+      ]
+    }
+  ],
+  "sources": [
+    "vanillaunderground.com",
+    "allthetropes.org",
+    "greatestprops.com",
+    "youtube.com",
+    "reddit.com",
+    "tvtropes.org",
+    "moviepedia.fandom.com",
+    "themoviebrat.wordpress.com",
+    "wikipedia.org",
+    "smithsonianmag.com"
+  ]
+}

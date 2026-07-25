@@ -1,0 +1,246 @@
+{
+  "title": "Gladiator",
+  "recognizability": 5,
+  "genre": "Action Movie",
+  "oscar_winner": true,
+  "details": [
+    {
+      "detail": "wheat field",
+      "tag": "wheat field",
+      "salience": 5,
+      "obliqueness": 4,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "reddit.com",
+        "screenrant.com",
+        "whatculture.com"
+      ]
+    },
+    {
+      "detail": "flaming catapults",
+      "tag": "catapult",
+      "salience": 5,
+      "obliqueness": 3,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "tvtropes.org",
+        "reddit.com",
+        "screenrant.com",
+        "alltherightmovies.com"
+      ]
+    },
+    {
+      "detail": "arena tigers",
+      "tag": "tiger",
+      "salience": 5,
+      "obliqueness": 2,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "tvtropes.org",
+        "reddit.com",
+        "cbr.com",
+        "imdb.com"
+      ]
+    },
+    {
+      "detail": "face helmet",
+      "tag": "helmet",
+      "salience": 5,
+      "obliqueness": 2,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "reddit.com",
+        "tvtropes.org",
+        "screenrant.com"
+      ]
+    },
+    {
+      "detail": "wooden figurines",
+      "tag": "figurine",
+      "salience": 4,
+      "obliqueness": 4,
+      "accessibility": 4,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "reddit.com",
+        "screenrant.com",
+        "funtrivia.com"
+      ]
+    },
+    {
+      "detail": "emperor's thumb",
+      "tag": "emperor's thumb",
+      "salience": 4,
+      "obliqueness": 3,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "reddit.com",
+        "tvtropes.org",
+        "alltherightmovies.com"
+      ]
+    },
+    {
+      "detail": "bladed chariots",
+      "tag": "chariot",
+      "salience": 4,
+      "obliqueness": 3,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "tvtropes.org",
+        "reddit.com",
+        "imdb.com"
+      ]
+    },
+    {
+      "detail": "praetorian guard",
+      "tag": "praetorian guard",
+      "salience": 4,
+      "obliqueness": 2,
+      "accessibility": 4,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "reddit.com",
+        "tvtropes.org",
+        "funtrivia.com"
+      ]
+    },
+    {
+      "detail": "wolf pelt",
+      "tag": "wolf pelt",
+      "salience": 3,
+      "obliqueness": 4,
+      "accessibility": 4,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "reddit.com",
+        "alltherightmovies.com",
+        "screenrant.com"
+      ]
+    },
+    {
+      "detail": "rose petals",
+      "tag": "rose petals",
+      "salience": 3,
+      "obliqueness": 5,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": true,
+      "sources": [
+        "reddit.com",
+        "imdb.com"
+      ]
+    },
+    {
+      "detail": "wooden sword",
+      "tag": "wooden sword",
+      "salience": 3,
+      "obliqueness": 4,
+      "accessibility": 4,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": true,
+      "sources": [
+        "tvtropes.org",
+        "reddit.com"
+      ]
+    },
+    {
+      "detail": "black horse",
+      "tag": "black horse",
+      "salience": 3,
+      "obliqueness": 4,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "reddit.com",
+        "imdb.com",
+        "funtrivia.com"
+      ]
+    },
+    {
+      "detail": "the Spaniard",
+      "tag": "the spaniard",
+      "salience": 5,
+      "obliqueness": 2,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": true,
+      "is_spoiler": false,
+      "sources": [
+        "reddit.com",
+        "tvtropes.org",
+        "imdb.com",
+        "funtrivia.com"
+      ]
+    },
+    {
+      "detail": "the Colosseum",
+      "tag": "colosseum",
+      "salience": 5,
+      "obliqueness": 1,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": true,
+      "is_spoiler": false,
+      "sources": [
+        "reddit.com",
+        "tvtropes.org",
+        "screenrant.com",
+        "imdb.com"
+      ]
+    },
+    {
+      "detail": "Maximus",
+      "tag": "maximus",
+      "salience": 5,
+      "obliqueness": 1,
+      "accessibility": 5,
+      "is_film_specific": true,
+      "is_giveaway": true,
+      "is_spoiler": false,
+      "sources": [
+        "reddit.com",
+        "tvtropes.org",
+        "imdb.com",
+        "funtrivia.com"
+      ]
+    }
+  ],
+  "sources": [
+    "reddit.com",
+    "tvtropes.org",
+    "screenrant.com",
+    "imdb.com",
+    "alltherightmovies.com",
+    "funtrivia.com",
+    "cbr.com",
+    "whatculture.com"
+  ]
+}

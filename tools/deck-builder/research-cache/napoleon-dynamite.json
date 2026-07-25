@@ -1,0 +1,293 @@
+{
+  "title": "Napoleon Dynamite",
+  "recognizability": 4,
+  "genre": "Comedy",
+  "oscar_winner": false,
+  "details": [
+    {
+      "detail": "pocket tots",
+      "tag": "tater tots",
+      "salience": 5,
+      "obliqueness": 4,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "reddit.com",
+        "tvtropes.org",
+        "collider.com",
+        "theodysseyonline.com",
+        "youtube.com"
+      ]
+    },
+    {
+      "detail": "pet llama",
+      "tag": "llama",
+      "salience": 5,
+      "obliqueness": 5,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "bustle.com",
+        "theodysseyonline.com",
+        "mentalfloss.com",
+        "reddit.com",
+        "youtube.com"
+      ]
+    },
+    {
+      "detail": "thrown steak",
+      "tag": "thrown steak",
+      "salience": 5,
+      "obliqueness": 4,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "reddit.com",
+        "tvtropes.org",
+        "theodysseyonline.com",
+        "youtube.com",
+        "collider.com"
+      ]
+    },
+    {
+      "detail": "liger drawing",
+      "tag": "liger",
+      "salience": 5,
+      "obliqueness": 5,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "collider.com",
+        "bustle.com",
+        "tvtropes.org",
+        "youtube.com",
+        "screenrant.com"
+      ]
+    },
+    {
+      "detail": "dance routine",
+      "tag": "dance routine",
+      "salience": 5,
+      "obliqueness": 1,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": true,
+      "is_spoiler": true,
+      "sources": [
+        "tvtropes.org",
+        "reddit.com",
+        "theodysseyonline.com",
+        "bustle.com",
+        "youtube.com"
+      ]
+    },
+    {
+      "detail": "campaign button",
+      "tag": "campaign button",
+      "salience": 5,
+      "obliqueness": 2,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": true,
+      "is_spoiler": false,
+      "sources": [
+        "screenrant.com",
+        "collider.com",
+        "tvtropes.org",
+        "reddit.com",
+        "youtube.com"
+      ]
+    },
+    {
+      "detail": "time machine",
+      "tag": "time machine",
+      "salience": 4,
+      "obliqueness": 4,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "tvtropes.org",
+        "slashfilm.com",
+        "reddit.com",
+        "collider.com"
+      ]
+    },
+    {
+      "detail": "bo staff skills",
+      "tag": "bo staff",
+      "salience": 4,
+      "obliqueness": 4,
+      "accessibility": 4,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "tvtropes.org",
+        "youtube.com",
+        "collider.com",
+        "reddit.com"
+      ]
+    },
+    {
+      "detail": "chapstick request",
+      "tag": "chapstick",
+      "salience": 4,
+      "obliqueness": 5,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "screenrant.com",
+        "slashfilm.com",
+        "theodysseyonline.com",
+        "collider.com"
+      ]
+    },
+    {
+      "detail": "tetherball",
+      "tag": "tetherball",
+      "salience": 4,
+      "obliqueness": 4,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "theodysseyonline.com",
+        "bustle.com",
+        "oscars.org",
+        "reddit.com"
+      ]
+    },
+    {
+      "detail": "karate dojo",
+      "tag": "karate dojo",
+      "salience": 4,
+      "obliqueness": 3,
+      "accessibility": 4,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "tvtropes.org",
+        "theodysseyonline.com",
+        "reddit.com",
+        "youtube.com"
+      ]
+    },
+    {
+      "detail": "puffy sleeves",
+      "tag": "puffy sleeves",
+      "salience": 3,
+      "obliqueness": 5,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "screenrant.com",
+        "mentalfloss.com",
+        "tvtropes.org"
+      ]
+    },
+    {
+      "detail": "moon boots",
+      "tag": "moon boots",
+      "salience": 3,
+      "obliqueness": 3,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "mentalfloss.com",
+        "oscars.org",
+        "reddit.com"
+      ]
+    },
+    {
+      "detail": "flag pants",
+      "tag": "flag pants",
+      "salience": 3,
+      "obliqueness": 4,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "tvtropes.org",
+        "youtube.com",
+        "reddit.com"
+      ]
+    },
+    {
+      "detail": "door-to-door sales",
+      "tag": "door-to-door sales",
+      "salience": 3,
+      "obliqueness": 3,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "reddit.com",
+        "tvtropes.org",
+        "youtube.com"
+      ]
+    },
+    {
+      "detail": "action figure",
+      "tag": "action figure",
+      "salience": 3,
+      "obliqueness": 4,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "theodysseyonline.com",
+        "tvtropes.org",
+        "reddit.com"
+      ]
+    },
+    {
+      "detail": "chicken farm",
+      "tag": "chicken farm",
+      "salience": 3,
+      "obliqueness": 5,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "365daysofrecipes.com",
+        "reddit.com",
+        "youtube.com"
+      ]
+    }
+  ],
+  "sources": [
+    "reddit.com",
+    "tvtropes.org",
+    "collider.com",
+    "theodysseyonline.com",
+    "youtube.com",
+    "bustle.com",
+    "mentalfloss.com",
+    "screenrant.com",
+    "slashfilm.com",
+    "oscars.org",
+    "365daysofrecipes.com"
+  ]
+}

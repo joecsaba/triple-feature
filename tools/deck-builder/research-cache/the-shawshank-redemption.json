@@ -1,0 +1,244 @@
+{
+  "title": "The Shawshank Redemption",
+  "recognizability": 5,
+  "genre": "Drama",
+  "oscar_winner": false,
+  "details": [
+    {
+      "detail": "rooftop beer",
+      "tag": "rooftop beer",
+      "salience": 5,
+      "obliqueness": 4,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "reddit.com/r/movies",
+        "reddit.com/r/AskReddit",
+        "tvtropes.org",
+        "reddit.com/r/ShawshankRedemption"
+      ]
+    },
+    {
+      "detail": "rock hammer",
+      "tag": "rock hammer",
+      "salience": 5,
+      "obliqueness": 2,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": true,
+      "sources": [
+        "reddit.com/r/movies",
+        "watchmojo.com",
+        "tvtropes.org",
+        "reddit.com/r/MovieDetails"
+      ]
+    },
+    {
+      "detail": "opera music",
+      "tag": "opera music",
+      "salience": 5,
+      "obliqueness": 4,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "reddit.com/r/movies",
+        "reddit.com/r/AskReddit",
+        "tvtropes.org",
+        "reddit.com/r/ShawshankRedemption"
+      ]
+    },
+    {
+      "detail": "sewage pipe",
+      "tag": "sewage pipe",
+      "salience": 5,
+      "obliqueness": 2,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": true,
+      "is_spoiler": true,
+      "sources": [
+        "tvtropes.org",
+        "reddit.com/r/AskReddit",
+        "pastfactory.com",
+        "reddit.com/r/FanTheories"
+      ]
+    },
+    {
+      "detail": "pin-up poster",
+      "tag": "pin-up poster",
+      "salience": 5,
+      "obliqueness": 2,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": true,
+      "sources": [
+        "giff.com",
+        "giantfreakinrobot.com",
+        "reddit.com/r/90smovies",
+        "pastfactory.com"
+      ]
+    },
+    {
+      "detail": "prison library",
+      "tag": "prison library",
+      "salience": 4,
+      "obliqueness": 4,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "reddit.com/r/AskReddit",
+        "tvtropes.org",
+        "reddit.com/r/movies"
+      ]
+    },
+    {
+      "detail": "pacific ocean",
+      "tag": "pacific ocean",
+      "salience": 4,
+      "obliqueness": 3,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": true,
+      "sources": [
+        "reddit.com/r/AskReddit",
+        "reddit.com/r/movies",
+        "tvtropes.org"
+      ]
+    },
+    {
+      "detail": "pet crow",
+      "tag": "pet crow",
+      "salience": 4,
+      "obliqueness": 4,
+      "accessibility": 4,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "reddit.com/r/movies",
+        "tvtropes.org",
+        "reddit.com/r/ShawshankRedemption"
+      ]
+    },
+    {
+      "detail": "hollowed bible",
+      "tag": "hollowed bible",
+      "salience": 4,
+      "obliqueness": 3,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": true,
+      "sources": [
+        "watchmojo.com",
+        "tvtropes.org",
+        "reddit.com/r/movies"
+      ]
+    },
+    {
+      "detail": "zihuatanejo",
+      "tag": "zihuatanejo",
+      "salience": 4,
+      "obliqueness": 4,
+      "accessibility": 3,
+      "is_film_specific": true,
+      "is_giveaway": true,
+      "is_spoiler": true,
+      "sources": [
+        "reddit.com/r/movies",
+        "reddit.com/r/ShawshankRedemption",
+        "tvtropes.org"
+      ]
+    },
+    {
+      "detail": "stone chess set",
+      "tag": "chess set",
+      "salience": 3,
+      "obliqueness": 4,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "tvtropes.org",
+        "reddit.com/r/FanTheories"
+      ]
+    },
+    {
+      "detail": "parole stamp",
+      "tag": "parole stamp",
+      "salience": 3,
+      "obliqueness": 5,
+      "accessibility": 4,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "whatculture.com",
+        "tvtropes.org",
+        "reddit.com/r/movies"
+      ]
+    },
+    {
+      "detail": "polished shoes",
+      "tag": "polished shoes",
+      "salience": 3,
+      "obliqueness": 5,
+      "accessibility": 4,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": true,
+      "sources": [
+        "reddit.com",
+        "tvtropes.org"
+      ]
+    },
+    {
+      "detail": "harmonica",
+      "tag": "harmonica",
+      "salience": 3,
+      "obliqueness": 5,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "reddit.com/r/movies",
+        "tvtropes.org"
+      ]
+    },
+    {
+      "detail": "chocolate syrup",
+      "tag": "chocolate syrup",
+      "salience": 2,
+      "obliqueness": 5,
+      "accessibility": 3,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": true,
+      "sources": [
+        "pastfactory.com",
+        "imdb.com"
+      ]
+    }
+  ],
+  "sources": [
+    "reddit.com",
+    "tvtropes.org",
+    "watchmojo.com",
+    "pastfactory.com",
+    "giff.com",
+    "giantfreakinrobot.com",
+    "whatculture.com",
+    "imdb.com"
+  ]
+}

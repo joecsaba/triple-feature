@@ -1,0 +1,275 @@
+{
+  "title": "Monsters, Inc.",
+  "recognizability": 5,
+  "genre": "Animated Family Movie",
+  "oscar_winner": true,
+  "details": [
+    {
+      "detail": "white sock",
+      "tag": "white sock",
+      "salience": 5,
+      "obliqueness": 4,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "reddit.com",
+        "youtube.com",
+        "5newsonline.com",
+        "fandom.com"
+      ]
+    },
+    {
+      "detail": "door vault",
+      "tag": "door vault",
+      "salience": 5,
+      "obliqueness": 4,
+      "accessibility": 4,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "reddit.com",
+        "fandom.com",
+        "wdwnt.com",
+        "wikipedia.org"
+      ]
+    },
+    {
+      "detail": "scream canister",
+      "tag": "scream canister",
+      "salience": 5,
+      "obliqueness": 2,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "fandom.com",
+        "reddit.com",
+        "screenrant.com",
+        "youtube.com"
+      ]
+    },
+    {
+      "detail": "yellow snow cones",
+      "tag": "snow cone",
+      "salience": 4,
+      "obliqueness": 5,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "reddit.com",
+        "youtube.com",
+        "medium.com",
+        "screenrant.com"
+      ]
+    },
+    {
+      "detail": "sushi restaurant",
+      "tag": "sushi restaurant",
+      "salience": 4,
+      "obliqueness": 4,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "fandom.com",
+        "reddit.com",
+        "disneyfoodblog.com",
+        "wdwnt.com"
+      ]
+    },
+    {
+      "detail": "scream extractor",
+      "tag": "scream extractor",
+      "salience": 4,
+      "obliqueness": 2,
+      "accessibility": 4,
+      "is_film_specific": false,
+      "is_giveaway": true,
+      "is_spoiler": true,
+      "sources": [
+        "fandom.com",
+        "screenrant.com",
+        "reddit.com",
+        "boggsboard.proboards.com"
+      ]
+    },
+    {
+      "detail": "red glasses",
+      "tag": "red glasses",
+      "salience": 4,
+      "obliqueness": 4,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "reddit.com",
+        "yourwdwstore.net",
+        "movie-sounds.org",
+        "disneyphotoblography.com"
+      ]
+    },
+    {
+      "detail": "obscured logo",
+      "tag": "obscured logo",
+      "salience": 4,
+      "obliqueness": 5,
+      "accessibility": 4,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "reddit.com",
+        "youtube.com",
+        "scienceleadership.org"
+      ]
+    },
+    {
+      "detail": "child's drawing",
+      "tag": "child's drawing",
+      "salience": 3,
+      "obliqueness": 4,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": true,
+      "sources": [
+        "reddit.com",
+        "youtube.com",
+        "etsy.com"
+      ]
+    },
+    {
+      "detail": "simulation room",
+      "tag": "simulation room",
+      "salience": 3,
+      "obliqueness": 3,
+      "accessibility": 4,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "reddit.com",
+        "scienceleadership.org",
+        "youtube.com"
+      ]
+    },
+    {
+      "detail": "scare report",
+      "tag": "scare report",
+      "salience": 3,
+      "obliqueness": 3,
+      "accessibility": 4,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "reddit.com",
+        "fandom.com",
+        "scienceleadership.org",
+        "etsy.com"
+      ]
+    },
+    {
+      "detail": "flower-patterned door",
+      "tag": "flower door",
+      "salience": 3,
+      "obliqueness": 5,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": true,
+      "sources": [
+        "reddit.com",
+        "fandom.com",
+        "youtube.com"
+      ]
+    },
+    {
+      "detail": "company play",
+      "tag": "company play",
+      "salience": 2,
+      "obliqueness": 5,
+      "accessibility": 3,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": true,
+      "sources": [
+        "fandom.com",
+        "reddit.com",
+        "screenrant.com"
+      ]
+    },
+    {
+      "detail": "Boo",
+      "tag": "boo",
+      "salience": 5,
+      "obliqueness": 1,
+      "accessibility": 5,
+      "is_film_specific": true,
+      "is_giveaway": true,
+      "is_spoiler": false,
+      "sources": [
+        "wikipedia.org",
+        "reddit.com",
+        "fandom.com",
+        "screenrant.com"
+      ]
+    },
+    {
+      "detail": "Monstropolis",
+      "tag": "monstropolis",
+      "salience": 5,
+      "obliqueness": 1,
+      "accessibility": 5,
+      "is_film_specific": true,
+      "is_giveaway": true,
+      "is_spoiler": false,
+      "sources": [
+        "wikipedia.org",
+        "fandom.com",
+        "screenrant.com",
+        "reddit.com"
+      ]
+    },
+    {
+      "detail": "Harryhausen's",
+      "tag": "harryhausen's",
+      "salience": 4,
+      "obliqueness": 1,
+      "accessibility": 4,
+      "is_film_specific": true,
+      "is_giveaway": true,
+      "is_spoiler": false,
+      "sources": [
+        "fandom.com",
+        "reddit.com",
+        "disneyfoodblog.com"
+      ]
+    }
+  ],
+  "sources": [
+    "reddit.com",
+    "youtube.com",
+    "5newsonline.com",
+    "fandom.com",
+    "wdwnt.com",
+    "wikipedia.org",
+    "medium.com",
+    "screenrant.com",
+    "disneyfoodblog.com",
+    "yourwdwstore.net",
+    "movie-sounds.org",
+    "disneyphotoblography.com",
+    "scienceleadership.org",
+    "etsy.com",
+    "boggsboard.proboards.com"
+  ]
+}

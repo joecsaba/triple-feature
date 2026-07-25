@@ -1,0 +1,484 @@
+{
+  "model": "gemini-2.5-pro",
+  "persona": "expert",
+  "results": {
+    "p010": {
+      "outcome": "solved_2",
+      "stages": [
+        {
+          "cluesShown": [
+            "Rich Mahogany",
+            "Glass Case"
+          ],
+          "guess": "Anchorman: The Legend of Ron Burgundy",
+          "alternates": [],
+          "confidence": 95,
+          "correct": true
+        }
+      ]
+    },
+    "p005": {
+      "outcome": "solved_2",
+      "stages": [
+        {
+          "cluesShown": [
+            "Mirrored Musicbox",
+            "Boarded Cellar"
+          ],
+          "guess": "The Conjuring",
+          "alternates": [
+            "Evil Dead",
+            "The Cabin in the Woods",
+            "Insidious"
+          ],
+          "confidence": 90,
+          "correct": true
+        }
+      ]
+    },
+    "p006": {
+      "outcome": "solved_2",
+      "stages": [
+        {
+          "cluesShown": [
+            "Awooga",
+            "Chicky Boom"
+          ],
+          "guess": "The Mask",
+          "alternates": [
+            "Who Framed Roger Rabbit",
+            "Cuban Pete"
+          ],
+          "confidence": 95,
+          "correct": true
+        }
+      ]
+    },
+    "p007": {
+      "outcome": "solved_3",
+      "stages": [
+        {
+          "cluesShown": [
+            "Dehydrated Cubes",
+            "Dehydration Gun"
+          ],
+          "guess": "Batman: The Movie",
+          "alternates": [
+            "Willy Wonka & the Chocolate Factory",
+            "Spy Kids"
+          ],
+          "confidence": 90,
+          "correct": false
+        },
+        {
+          "cluesShown": [
+            "Dehydrated Cubes",
+            "Dehydration Gun",
+            "Mispronounced Words"
+          ],
+          "guess": "Megamind",
+          "alternates": [],
+          "confidence": 99,
+          "correct": true
+        }
+      ]
+    },
+    "p014": {
+      "outcome": "solved_2",
+      "stages": [
+        {
+          "cluesShown": [
+            "Panda Hustle",
+            "Secret Drawings"
+          ],
+          "guess": "Turning Red",
+          "alternates": [
+            "Kung Fu Panda"
+          ],
+          "confidence": 95,
+          "correct": true
+        }
+      ]
+    },
+    "p020": {
+      "outcome": "solved_3",
+      "stages": [
+        {
+          "cluesShown": [
+            "Getaway Driver",
+            "Porcupine Quills"
+          ],
+          "guess": "Over the Hedge",
+          "alternates": [
+            "Zootopia",
+            "Homeward Bound: The Incredible Journey"
+          ],
+          "confidence": 85,
+          "correct": false
+        },
+        {
+          "cluesShown": [
+            "Getaway Driver",
+            "Porcupine Quills",
+            "Piggy Power"
+          ],
+          "guess": "Sing",
+          "alternates": [
+            "Toy Story 3"
+          ],
+          "confidence": 95,
+          "correct": true
+        }
+      ]
+    },
+    "p019": {
+      "outcome": "solved_2",
+      "stages": [
+        {
+          "cluesShown": [
+            "Gold Coins",
+            "The Continental"
+          ],
+          "guess": "John Wick",
+          "alternates": [
+            "John Wick: Chapter 2"
+          ],
+          "confidence": 95,
+          "correct": true
+        }
+      ]
+    },
+    "p003": {
+      "outcome": "solved_2",
+      "stages": [
+        {
+          "cluesShown": [
+            "Flower Watches",
+            "Hourly Hugs"
+          ],
+          "guess": "Trolls",
+          "alternates": [],
+          "confidence": 95,
+          "correct": true
+        }
+      ]
+    },
+    "p011": {
+      "outcome": "solved_3",
+      "stages": [
+        {
+          "cluesShown": [
+            "The Spiral",
+            "Engraved Canteen"
+          ],
+          "guess": "Angel Heart",
+          "alternates": [
+            "Vertigo",
+            "12 Monkeys"
+          ],
+          "confidence": 80,
+          "correct": false
+        },
+        {
+          "cluesShown": [
+            "The Spiral",
+            "Engraved Canteen",
+            "Grizzly Mauling"
+          ],
+          "guess": "The Revenant",
+          "alternates": [
+            "Legends of the Fall",
+            "The Edge"
+          ],
+          "confidence": 100,
+          "correct": true
+        }
+      ]
+    },
+    "p017": {
+      "outcome": "solved_3",
+      "stages": [
+        {
+          "cluesShown": [
+            "Broken Taillights",
+            "State Patrol"
+          ],
+          "guess": "Fargo",
+          "alternates": [
+            "Super Troopers",
+            "Psycho",
+            "No Country for Old Men"
+          ],
+          "confidence": 75,
+          "correct": false
+        },
+        {
+          "cluesShown": [
+            "Broken Taillights",
+            "State Patrol",
+            "Cake Baby"
+          ],
+          "guess": "Bridesmaids",
+          "alternates": [],
+          "confidence": 99,
+          "correct": true
+        }
+      ]
+    },
+    "p015": {
+      "outcome": "solved_2",
+      "stages": [
+        {
+          "cluesShown": [
+            "Giant Egg",
+            "Piranha Birds"
+          ],
+          "guess": "The Croods",
+          "alternates": [
+            "Jurassic Park III",
+            "King Kong"
+          ],
+          "confidence": 95,
+          "correct": true
+        }
+      ]
+    },
+    "p004": {
+      "outcome": "solved_2",
+      "stages": [
+        {
+          "cluesShown": [
+            "Big Gulps",
+            "Extra Gloves"
+          ],
+          "guess": "Dumb and Dumber",
+          "alternates": [
+            "Heathers"
+          ],
+          "confidence": 95,
+          "correct": true
+        }
+      ]
+    },
+    "p009": {
+      "outcome": "solved_3",
+      "stages": [
+        {
+          "cluesShown": [
+            "No Refunds",
+            "Untied Sneakers"
+          ],
+          "guess": "Big",
+          "alternates": [
+            "Back to the Future",
+            "Forrest Gump"
+          ],
+          "confidence": 70,
+          "correct": false
+        },
+        {
+          "cluesShown": [
+            "No Refunds",
+            "Untied Sneakers",
+            "Leap Of Faith"
+          ],
+          "guess": "Spider-Man: Into the Spider-Verse",
+          "alternates": [
+            "The Matrix",
+            "Indiana Jones and the Last Crusade"
+          ],
+          "confidence": 99,
+          "correct": true
+        }
+      ]
+    },
+    "p008": {
+      "outcome": "solved_2",
+      "stages": [
+        {
+          "cluesShown": [
+            "Not Today",
+            "Don't Think"
+          ],
+          "guess": "Top Gun: Maverick",
+          "alternates": [
+            "Edge of Tomorrow",
+            "The Matrix",
+            "John Wick"
+          ],
+          "confidence": 90,
+          "correct": true
+        }
+      ]
+    },
+    "p013": {
+      "outcome": "missed",
+      "stages": [
+        {
+          "cluesShown": [
+            "Sand Paths",
+            "Red Lights"
+          ],
+          "guess": "Beetlejuice",
+          "alternates": [
+            "Spirited Away",
+            "Blade Runner 2049",
+            "Mad Max: Fury Road"
+          ],
+          "confidence": 70,
+          "correct": false
+        },
+        {
+          "cluesShown": [
+            "Sand Paths",
+            "Red Lights",
+            "Whiteboard Clues"
+          ],
+          "guess": "The Martian",
+          "alternates": [
+            "The Cabin in the Woods",
+            "Contact",
+            "Arrival"
+          ],
+          "confidence": 95,
+          "correct": false
+        }
+      ]
+    },
+    "p001": {
+      "outcome": "solved_2",
+      "stages": [
+        {
+          "cluesShown": [
+            "Onion Carriage",
+            "Awkward Dinner"
+          ],
+          "guess": "Shrek 2",
+          "alternates": [
+            "Shrek",
+            "Cinderella"
+          ],
+          "confidence": 98,
+          "correct": true
+        }
+      ]
+    },
+    "p002": {
+      "outcome": "solved_2",
+      "stages": [
+        {
+          "cluesShown": [
+            "Tea Boy",
+            "Wrong Answer"
+          ],
+          "guess": "Slumdog Millionaire",
+          "alternates": [
+            "Quiz Show"
+          ],
+          "confidence": 95,
+          "correct": true
+        }
+      ]
+    },
+    "p012": {
+      "outcome": "missed",
+      "stages": [
+        {
+          "cluesShown": [
+            "Time Machine",
+            "Nice Pants"
+          ],
+          "guess": "Hot Tub Time Machine",
+          "alternates": [
+            "Bill & Ted's Excellent Adventure",
+            "Back to the Future",
+            "Napoleon Dynamite"
+          ],
+          "confidence": 90,
+          "correct": false
+        },
+        {
+          "cluesShown": [
+            "Time Machine",
+            "Nice Pants",
+            "Protect It"
+          ],
+          "guess": "Men in Black 3",
+          "alternates": [
+            "Idiocracy",
+            "Austin Powers: The Spy Who Shagged Me",
+            "Safety Not Guaranteed"
+          ],
+          "confidence": 90,
+          "correct": false
+        }
+      ]
+    },
+    "p018": {
+      "outcome": "missed",
+      "stages": [
+        {
+          "cluesShown": [
+            "Almost Won",
+            "Unplugged Phone"
+          ],
+          "guess": "Slumdog Millionaire",
+          "alternates": [
+            "Rocky",
+            "Quiz Show"
+          ],
+          "confidence": 95,
+          "correct": false
+        },
+        {
+          "cluesShown": [
+            "Almost Won",
+            "Unplugged Phone",
+            "Your Eye"
+          ],
+          "guess": "A Christmas Story",
+          "alternates": [
+            "Casino Royale",
+            "Rocky",
+            "Million Dollar Baby"
+          ],
+          "confidence": 95,
+          "correct": false
+        }
+      ]
+    },
+    "p016": {
+      "outcome": "missed",
+      "stages": [
+        {
+          "cluesShown": [
+            "Medical Condition",
+            "From The Heart"
+          ],
+          "guess": "Patch Adams",
+          "alternates": [
+            "John Q",
+            "Return to Me",
+            "Seven Pounds"
+          ],
+          "confidence": 65,
+          "correct": false
+        },
+        {
+          "cluesShown": [
+            "Medical Condition",
+            "From The Heart",
+            "Pretty Bird"
+          ],
+          "guess": "Dumb and Dumber",
+          "alternates": [
+            "Paulie",
+            "The Notebook"
+          ],
+          "confidence": 95,
+          "correct": false
+        }
+      ]
+    }
+  }
+}

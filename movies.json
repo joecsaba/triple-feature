@@ -1,0 +1,5296 @@
+[
+  {
+    "id": 1,
+    "title": "Toy Story",
+    "clues": [
+      "Baby Monitor",
+      "Army Men",
+      "Moving Van"
+    ],
+    "accepts": [
+      "toy story 1"
+    ],
+    "difficulty": "medium",
+    "genre": "Animated Family Movie",
+    "oscar_winner": true,
+    "researched": true,
+    "detail_tags": [
+      "baby monitor",
+      "army men",
+      "moving van",
+      "pizza truck",
+      "arcade crane",
+      "mutant toys",
+      "boot",
+      "gas station",
+      "rocket",
+      "skull tshirt",
+      "magic 8ball",
+      "magnifying glass",
+      "drawing toy",
+      "voice box",
+      "catchphrase",
+      "pizza planet"
+    ],
+    "detail_sources": [
+      "reddit.com",
+      "youtube.com",
+      "screenrant.com",
+      "imdb.com",
+      "pixar.fandom.com",
+      "killingtime.com",
+      "quora.com",
+      "tvtropes.org",
+      "thedisneyclassics.com",
+      "touringplans.com",
+      "pixarplanet.com",
+      "themickeymindset.com",
+      "proprofs.com",
+      "henryford.org"
+    ],
+    "connection": "The green army men use the baby monitor for a reconnaissance mission at the beginning of the film.",
+    "solve_rate": null,
+    "solver_outcome": "solved_2",
+    "solver_guesses": [
+      "Toy Story"
+    ]
+  },
+  {
+    "id": 2,
+    "title": "The Matrix",
+    "clues": [
+      "Head Jack",
+      "Dojo Fight",
+      "Sentient Machines"
+    ],
+    "accepts": [
+      "matrix"
+    ],
+    "difficulty": "medium",
+    "genre": "Sci-Fi Movie",
+    "oscar_winner": true,
+    "researched": true,
+    "detail_tags": [
+      "head jack",
+      "dojo fight",
+      "sentient machines",
+      "red pill",
+      "dodging bullets",
+      "lobby shootout",
+      "woman in red",
+      "bent spoon",
+      "stopping bullets",
+      "green code",
+      "subway fight",
+      "helicopter rescue",
+      "white rabbit",
+      "black cat",
+      "hollowed book",
+      "human battery",
+      "phone booth"
+    ],
+    "detail_sources": [
+      "reddit.com",
+      "tvtropes.org",
+      "imdb.com",
+      "wikipedia.org",
+      "fandom.com",
+      "outlawvern.com"
+    ],
+    "connection": "The head jack is used to upload a martial arts program into a character's brain, which is then tested in the dojo fight.",
+    "solve_rate": null,
+    "solver_outcome": "solved_2",
+    "solver_guesses": [
+      "The Matrix"
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Jurassic Park",
+    "clues": [
+      "Rippling Water",
+      "Jeep",
+      "Amber"
+    ],
+    "accepts": [
+      "jurassic park 1"
+    ],
+    "difficulty": "medium",
+    "genre": "Sci-Fi Movie",
+    "oscar_winner": true,
+    "researched": true,
+    "detail_tags": [
+      "rippling water",
+      "jeep",
+      "fossilized mosquito",
+      "shaving cream",
+      "kitchen",
+      "night vision goggles",
+      "electric fence",
+      "sick dinosaur",
+      "door handle",
+      "dinosaur egg",
+      "falling banner",
+      "goat",
+      "dna cartoon",
+      "seatbelt",
+      "raptor claw",
+      "trex",
+      "velociraptor",
+      "isla nublar"
+    ],
+    "detail_sources": [
+      "gizmodo.com",
+      "reddit.com",
+      "tvtropes.org",
+      "cinemark.com",
+      "youtube.com",
+      "zoo.com",
+      "screenrant.com",
+      "jurassicworlduniverse.com",
+      "alltherightmovies.com",
+      "propstore.com"
+    ],
+    "connection": "The water ripples in a cup placed on the dashboard of the Jeep during the T-Rex attack scene.",
+    "solve_rate": null,
+    "solver_outcome": "solved_2",
+    "solver_guesses": [
+      "Jurassic Park"
+    ]
+  },
+  {
+    "id": 4,
+    "title": "Titanic",
+    "clues": [
+      "Dolphins",
+      "Spitting",
+      "Charcoal Drawing"
+    ],
+    "accepts": [],
+    "difficulty": "medium",
+    "genre": "Drama",
+    "oscar_winner": true,
+    "researched": true,
+    "detail_tags": [
+      "dolphins",
+      "spitting lesson",
+      "nude sketch",
+      "diamond necklace",
+      "floating door",
+      "string quartet",
+      "steerage party",
+      "sinking staircase",
+      "steamy car",
+      "axe",
+      "elderly couple",
+      "whistle",
+      "propeller",
+      "blueprints",
+      "spinning top",
+      "staircase clock"
+    ],
+    "detail_sources": [
+      "reddit.com",
+      "imdb.com",
+      "tvtropes.org",
+      "giggster.com",
+      "teenink.com",
+      "brightside.me",
+      "cornellsun.com"
+    ],
+    "connection": "The two romantic leads share these experiences on the deck of the ship.",
+    "solve_rate": null,
+    "solver_outcome": "solved_3",
+    "solver_guesses": [
+      "Ace Ventura: Pet Detective",
+      "Titanic"
+    ]
+  },
+  {
+    "id": 5,
+    "title": "Jaws",
+    "clues": [
+      "License Plate",
+      "Severed Head",
+      "Yellow Barrels"
+    ],
+    "accepts": [],
+    "difficulty": "medium",
+    "genre": "Thriller",
+    "oscar_winner": true,
+    "researched": true,
+    "detail_tags": [
+      "license plate",
+      "severed head",
+      "yellow barrels",
+      "bigger boat",
+      "scuba tank",
+      "war story",
+      "chalkboard",
+      "shark cage",
+      "dinner table",
+      "beer can",
+      "fishing pier",
+      "slap",
+      "severed leg",
+      "amity island",
+      "the orca",
+      "roast"
+    ],
+    "detail_sources": [
+      "reddit.com",
+      "thedailyjaws.com",
+      "youtube.com",
+      "tvtropes.org",
+      "aarp.org",
+      "mentalfloss.com",
+      "tcm.com",
+      "sbs.com.au",
+      "screenrant.com",
+      "whatculture.com",
+      "quora.com",
+      "movietrivia.com"
+    ],
+    "connection": "Both are discovered inside the hull of Ben Gardner's wrecked boat during Hooper's underwater investigation.",
+    "solve_rate": null,
+    "solver_outcome": "solved_2",
+    "solver_guesses": [
+      "Jaws"
+    ]
+  },
+  {
+    "id": 6,
+    "title": "Home Alone",
+    "clues": [
+      "Thrown Ticket",
+      "Cheese Pizza",
+      "Flooded House"
+    ],
+    "accepts": [],
+    "difficulty": "medium",
+    "genre": "Comedy",
+    "oscar_winner": false,
+    "researched": true,
+    "detail_tags": [
+      "thrown ticket",
+      "cheese pizza",
+      "flooded house",
+      "gangster movie",
+      "aftershave",
+      "paint cans",
+      "tarantula",
+      "snow shovel",
+      "hot doorknob",
+      "mac and cheese",
+      "polka band",
+      "gold tooth",
+      "scary furnace",
+      "toy cars",
+      "nail on stairs",
+      "ornaments"
+    ],
+    "detail_sources": [
+      "her.ie",
+      "tvtropes.org",
+      "reddit.com",
+      "businessinsider.com",
+      "mentalfloss.com",
+      "youtube.com",
+      "okmagazine.co.uk",
+      "quora.com",
+      "shmoop.com",
+      "homealonewiki.fandom.com",
+      "villains.fandom.com",
+      "proprofs.com",
+      "trivianerd.com",
+      "homealonetrivia.com",
+      "97zok.com",
+      "boredpanda.com"
+    ],
+    "connection": "The plane ticket is accidentally thrown away in the kitchen cleanup after the family's cheese pizza dinner.",
+    "solve_rate": null,
+    "solver_outcome": "solved_2",
+    "solver_guesses": [
+      "Home Alone"
+    ]
+  },
+  {
+    "id": 7,
+    "title": "Forrest Gump",
+    "clues": [
+      "Feather",
+      "Park Bench",
+      "Leg Braces"
+    ],
+    "accepts": [
+      "forest gump"
+    ],
+    "difficulty": "medium",
+    "genre": "Drama",
+    "oscar_winner": true,
+    "researched": true,
+    "detail_tags": [
+      "feather",
+      "park bench",
+      "leg braces",
+      "box of chocolates",
+      "shrimp boat",
+      "ping pong paddle",
+      "running shoes",
+      "shrimp recipes",
+      "medal of honor",
+      "smiley face",
+      "amputated legs",
+      "fruit company",
+      "soda",
+      "childrens book",
+      "logo hat"
+    ],
+    "detail_sources": [
+      "history.com",
+      "reddit.com",
+      "tvtropes.org",
+      "killingtime.com",
+      "thefunny115.com",
+      "wikipedia.org"
+    ],
+    "connection": "The feather lands at the main character's feet as he sits on the park bench in the film's opening.",
+    "solve_rate": null,
+    "solver_outcome": "solved_2",
+    "solver_guesses": [
+      "Forrest Gump"
+    ]
+  },
+  {
+    "id": 8,
+    "title": "The Shining",
+    "clues": [
+      "Patterned Carpet",
+      "Tricycle",
+      "Typewriter"
+    ],
+    "accepts": [],
+    "difficulty": "medium",
+    "genre": "Horror Movie",
+    "oscar_winner": false,
+    "researched": true,
+    "detail_tags": [
+      "patterned carpet",
+      "tricycle",
+      "typewriter",
+      "red bathroom",
+      "hedge maze",
+      "ghostly sisters",
+      "typed manuscript",
+      "flowing blood",
+      "isolated hotel",
+      "labyrinth",
+      "photograph",
+      "forbidden room",
+      "bartender",
+      "fire axe",
+      "woman in bathtub",
+      "tennis ball",
+      "caretaker"
+    ],
+    "detail_sources": [
+      "reddit.com",
+      "bang2write.com",
+      "medium.com",
+      "tvtropes.org",
+      "hollywoodreporter.com",
+      "domesticjenni.com",
+      "thefilmagazine.com",
+      "audible.com",
+      "eye-scream.com",
+      "theverge.com",
+      "youtube.com",
+      "heritagauctions.com",
+      "the-scrapbook.com",
+      "imdb.com"
+    ],
+    "connection": "The boy rides the tricycle over the patterned carpet in several long, memorable tracking shots.",
+    "solve_rate": null,
+    "solver_outcome": "solved_2",
+    "solver_guesses": [
+      "The Shining"
+    ]
+  },
+  {
+    "id": 9,
+    "title": "E.T.",
+    "clues": [
+      "Flashlight",
+      "Candy",
+      "Bike Basket"
+    ],
+    "accepts": [
+      "et",
+      "extra terrestrial",
+      "e.t. the extra-terrestrial"
+    ],
+    "difficulty": "easy",
+    "genre": "Family Movie",
+    "oscar_winner": true,
+    "researched": true,
+    "detail_tags": [
+      "flashlight",
+      "candy",
+      "bike basket",
+      "bicycle",
+      "glowing finger",
+      "hazmat suit",
+      "toy closet",
+      "communicator",
+      "glowing heart",
+      "dying flower",
+      "wig",
+      "frog dissection",
+      "costume",
+      "beer",
+      "suburb"
+    ],
+    "detail_sources": [
+      "vanillaunderground.com",
+      "allthetropes.org",
+      "greatestprops.com",
+      "youtube.com",
+      "reddit.com",
+      "tvtropes.org",
+      "moviepedia.fandom.com",
+      "themoviebrat.wordpress.com",
+      "wikipedia.org",
+      "smithsonianmag.com"
+    ],
+    "connection": "The candy is used to lure the alien out of hiding in the same scenes where government agents are searching the woods with flashlights.",
+    "solve_rate": null,
+    "solver_outcome": "solved_2",
+    "solver_guesses": [
+      "E.T. the Extra-Terrestrial"
+    ]
+  },
+  {
+    "id": 10,
+    "title": "Finding Nemo",
+    "clues": [
+      "Fish Tank",
+      "Dentist's Office",
+      "Sydney Harbour"
+    ],
+    "accepts": [],
+    "difficulty": "medium",
+    "genre": "Animated Family Movie",
+    "oscar_winner": true,
+    "researched": true,
+    "detail_tags": [
+      "fish tank",
+      "dentist office",
+      "sydney harbour",
+      "seagulls",
+      "support group",
+      "sea turtles",
+      "short term memory",
+      "jellyfish forest",
+      "speaking whale",
+      "divers mask",
+      "anglerfish",
+      "pelican",
+      "underwater current",
+      "damaged fin",
+      "barracuda attack",
+      "anemone",
+      "p sherman"
+    ],
+    "detail_sources": [
+      "reddit.com",
+      "tvtropes.org",
+      "theionian.com",
+      "youtube.com",
+      "screenrant.com",
+      "thepeoplesmovies.com",
+      "adoption.com",
+      "movieweb.com",
+      "triplethreat-design.com",
+      "wikipedia.org"
+    ],
+    "connection": "The fish tank is located inside the dentist's office.",
+    "solve_rate": null,
+    "solver_outcome": "solved_2",
+    "solver_guesses": [
+      "Finding Nemo"
+    ]
+  },
+  {
+    "id": 11,
+    "title": "Back to the Future",
+    "clues": [
+      "Guitar",
+      "School Dance",
+      "Clock Tower"
+    ],
+    "accepts": [
+      "bttf"
+    ],
+    "difficulty": "medium",
+    "genre": "Sci-Fi Movie",
+    "oscar_winner": true,
+    "researched": true,
+    "detail_tags": [
+      "guitar",
+      "school dance",
+      "clock tower",
+      "manure truck",
+      "plutonium",
+      "mall sign",
+      "vest",
+      "hazmat suit",
+      "pickup truck",
+      "skateboard",
+      "photograph",
+      "terrorists",
+      "video camera",
+      "flyer",
+      "soda",
+      "flux capacitor",
+      "sports car"
+    ],
+    "detail_sources": [
+      "reddit.com",
+      "denofgeek.com",
+      "tvtropes.org",
+      "gamespot.com",
+      "screenrant.com",
+      "watchmojo.com",
+      "collider.com",
+      "whatculture.com",
+      "imdb.com",
+      "everything80s.com"
+    ],
+    "connection": "The guitar performance is the main event at the school dance.",
+    "solve_rate": null,
+    "solver_outcome": "solved_2",
+    "solver_guesses": [
+      "Back to the Future"
+    ]
+  },
+  {
+    "id": 12,
+    "title": "Star Wars",
+    "clues": [
+      "Hidden Compartment",
+      "Tractor Beam",
+      "Hologram"
+    ],
+    "accepts": [
+      "a new hope",
+      "star wars a new hope",
+      "star wars episode iv a new hope",
+      "star wars episode 4"
+    ],
+    "difficulty": "medium",
+    "genre": "Sci-Fi Movie",
+    "oscar_winner": true,
+    "researched": true,
+    "detail_tags": [
+      "hidden compartment",
+      "tractor beam",
+      "hologram",
+      "twin suns",
+      "trash compactor",
+      "cantina band",
+      "exhaust port",
+      "asteroid field",
+      "blue milk",
+      "medal ceremony",
+      "training remote",
+      "moisture farm",
+      "opening crawl",
+      "lightsaber",
+      "death star",
+      "xwing"
+    ],
+    "detail_sources": [
+      "reddit.com",
+      "tvtropes.org",
+      "businessinsider.com",
+      "wikipedia.org",
+      "lucasfilm.com",
+      "mentalfloss.com",
+      "rpg.net",
+      "imdb.com"
+    ],
+    "connection": "The tractor beam pulls in the ship where the main characters are hiding in a hidden compartment.",
+    "solve_rate": null,
+    "solver_outcome": "solved_2",
+    "solver_guesses": [
+      "Star Wars"
+    ]
+  },
+  {
+    "id": 13,
+    "title": "The Lion King",
+    "clues": [
+      "Geysers",
+      "Hyenas",
+      "Baboon"
+    ],
+    "accepts": [
+      "lion king"
+    ],
+    "difficulty": "medium",
+    "genre": "Animated Family Movie",
+    "oscar_winner": true,
+    "researched": true,
+    "detail_tags": [
+      "geysers",
+      "laughing hyenas",
+      "baboon",
+      "wildebeest stampede",
+      "ghost",
+      "elephant graveyard",
+      "eating insects",
+      "constellations",
+      "animal pyramid",
+      "scar",
+      "slowmotion rain",
+      "fire",
+      "pride rock",
+      "no worries"
+    ],
+    "detail_sources": [
+      "cbr.com",
+      "insider.com",
+      "reddit.com",
+      "tvtropes.org",
+      "cinemablend.com",
+      "youtube.com",
+      "vaticanobservatory.org",
+      "segerstrom.org",
+      "yardbarker.com"
+    ],
+    "connection": "The hyenas live in the elephant graveyard, a field filled with geysers, where they attack the protagonists.",
+    "solve_rate": null,
+    "solver_outcome": "solved_2",
+    "solver_guesses": [
+      "The Lion King"
+    ]
+  },
+  {
+    "id": 14,
+    "title": "The Wizard of Oz",
+    "clues": [
+      "Wicker Basket",
+      "Cyclone",
+      "Color Transition"
+    ],
+    "accepts": [
+      "wizard of oz"
+    ],
+    "difficulty": "medium",
+    "genre": "Musical",
+    "oscar_winner": true,
+    "researched": true,
+    "detail_tags": [
+      "wicker basket",
+      "cyclone",
+      "color transition",
+      "ruby slippers",
+      "yellow brick road",
+      "flying monkeys",
+      "man behind curtain",
+      "melting witch",
+      "hourglass",
+      "witchs broomstick",
+      "colorful horses",
+      "oil can",
+      "crystal ball",
+      "sepia tone",
+      "poppy field",
+      "hot air balloon"
+    ],
+    "detail_sources": [
+      "reddit.com",
+      "tvtropes.org",
+      "imdb.com",
+      "mentalfloss.com",
+      "readersdigest.ca",
+      "ozmuseum.com",
+      "classiccouple.com",
+      "whimsicallyclassic.com",
+      "youtube.com",
+      "comicbook.com",
+      "academymuseumstore.com",
+      "tikiloungetalk.com",
+      "classic-monsters.com",
+      "verybadwizards.com",
+      "allthetropes.org",
+      "cvtreasures.com"
+    ],
+    "connection": "The wicker basket, holding the main character's dog, is inside the house that gets swept up by the cyclone at the beginning of the film.",
+    "solve_rate": null,
+    "solver_outcome": "solved_2",
+    "solver_guesses": [
+      "The Wizard of Oz"
+    ]
+  },
+  {
+    "id": 15,
+    "title": "Frozen",
+    "clues": [
+      "Closed Gates",
+      "Coronation",
+      "Reindeer"
+    ],
+    "accepts": [
+      "frozen 1"
+    ],
+    "difficulty": "medium",
+    "genre": "Animated Family Movie",
+    "oscar_winner": true,
+    "researched": true,
+    "detail_tags": [
+      "closed gates",
+      "coronation",
+      "reindeer",
+      "talking snowman",
+      "ice palace",
+      "ice dress",
+      "true love",
+      "evil prince",
+      "frozen heart",
+      "white hair",
+      "ice harvesters",
+      "trolls",
+      "chocolate",
+      "snow monster",
+      "ice skates",
+      "arendelle",
+      "olaf"
+    ],
+    "detail_sources": [
+      "reddit.com",
+      "tvtropes.org",
+      "quora.com",
+      "wdwmagic.com",
+      "disney.fandom.com",
+      "allthingswitness.com",
+      "theguardian.com",
+      "movieguide.org",
+      "change.org",
+      "wikipedia.org",
+      "screenrant.com"
+    ],
+    "connection": "The castle gates are opened for the first time in years specifically for the coronation ceremony.",
+    "solve_rate": null,
+    "solver_outcome": "solved_2",
+    "solver_guesses": [
+      "Frozen"
+    ]
+  },
+  {
+    "id": 16,
+    "title": "The Goonies",
+    "clues": [
+      "Counterfeit Money",
+      "Wishing Well",
+      "Treasure Map"
+    ],
+    "accepts": [
+      "goonies"
+    ],
+    "difficulty": "medium",
+    "genre": "Family Movie",
+    "oscar_winner": false,
+    "researched": true,
+    "detail_tags": [
+      "counterfeit money",
+      "wishing well",
+      "treasure map",
+      "truffle shuffle",
+      "pirate ship",
+      "oneeyed willy",
+      "booby trap",
+      "inhaler",
+      "candy bar",
+      "mistranslation",
+      "the inferno",
+      "skeleton key",
+      "bone organ",
+      "foreclosure",
+      "fake vomit",
+      "broken statue",
+      "deleted scene",
+      "picture frame"
+    ],
+    "detail_sources": [
+      "reddit.com",
+      "youtube.com",
+      "mentalfloss.com",
+      "geoffwondering.com",
+      "mysteriouswritings.com",
+      "coolmaterial.com",
+      "wordpress.com",
+      "etsy.com",
+      "propstore.com",
+      "newelementary.com"
+    ],
+    "connection": "The counterfeit money is discovered by the kids at the bottom of the wishing well.",
+    "solve_rate": null,
+    "solver_outcome": "solved_2",
+    "solver_guesses": [
+      "The Goonies"
+    ]
+  },
+  {
+    "id": 17,
+    "title": "Ghostbusters",
+    "clues": [
+      "Government Agency",
+      "Firehouse",
+      "Snack Cake"
+    ],
+    "accepts": [],
+    "difficulty": "medium",
+    "genre": "Comedy",
+    "oscar_winner": false,
+    "researched": true,
+    "detail_tags": [
+      "government agency",
+      "firehouse",
+      "snack cake",
+      "marshmallow mascot",
+      "green slime",
+      "ambulance",
+      "particle accelerator",
+      "crossing streams",
+      "terror dog",
+      "library ghost",
+      "gatekeeper",
+      "keymaster",
+      "frying eggs",
+      "petty cash",
+      "chocolate bar"
+    ],
+    "detail_sources": [
+      "reddit.com",
+      "slashfilm.com",
+      "ghostbustersnews.com",
+      "youtube.com",
+      "ghostbusters.fandom.com",
+      "mackinac.org",
+      "imdb.com",
+      "primer.com"
+    ],
+    "connection": "A representative from the government agency physically shuts down the primary equipment located inside the firehouse.",
+    "solve_rate": null,
+    "solver_outcome": "solved_2",
+    "solver_guesses": [
+      "Ghostbusters"
+    ]
+  },
+  {
+    "id": 18,
+    "title": "The Princess Bride",
+    "clues": [
+      "Black Mask",
+      "Swordfight",
+      "Giant"
+    ],
+    "accepts": [
+      "princess bride"
+    ],
+    "difficulty": "medium",
+    "genre": "Fantasy Movie",
+    "oscar_winner": false,
+    "researched": true,
+    "detail_tags": [
+      "black mask",
+      "swordfight",
+      "giant",
+      "battle of wits",
+      "poisoned wine",
+      "sixfingered sword",
+      "cliffs",
+      "giant rats",
+      "bedridden grandson",
+      "miracle pill",
+      "eels",
+      "storybook",
+      "swamp",
+      "torture machine",
+      "poison"
+    ],
+    "detail_sources": [
+      "reddit.com",
+      "hatrack.com",
+      "christiananswers.net",
+      "screenrant.com",
+      "imdb.com",
+      "insider.com",
+      "forbes.com",
+      "thetongvatimes.com",
+      "wikipedia.org",
+      "yourclassical.org",
+      "britannica.com",
+      "themarysue.com",
+      "fandom.com"
+    ],
+    "connection": "The character wearing the black mask engages in the swordfight at the top of the Cliffs of Insanity.",
+    "solve_rate": null,
+    "solver_outcome": "solved_3",
+    "solver_guesses": [
+      "The Mask of Zorro",
+      "The Princess Bride"
+    ]
+  },
+  {
+    "id": 19,
+    "title": "Groundhog Day",
+    "clues": [
+      "Puddle",
+      "Insurance Salesman",
+      "Alarm Clock"
+    ],
+    "accepts": [],
+    "difficulty": "medium",
+    "genre": "Comedy",
+    "oscar_winner": false,
+    "researched": true,
+    "detail_tags": [
+      "puddle",
+      "insurance salesman",
+      "alarm clock",
+      "groundhog",
+      "ice sculpture",
+      "piano lessons",
+      "stolen truck",
+      "homeless man",
+      "blizzard",
+      "game show",
+      "sweet vermouth",
+      "card toss",
+      "toaster",
+      "choking man",
+      "diner",
+      "flat tire"
+    ],
+    "detail_sources": [
+      "reddit.com",
+      "tvtropes.org",
+      "screenrant.com",
+      "imdb.com",
+      "cracked.com",
+      "wtsp.com",
+      "mentalfloss.com",
+      "stacker.com",
+      "skoobyswatch.com",
+      "wikipedia.org"
+    ],
+    "connection": "The main character steps in the puddle immediately before being confronted by the insurance salesman in a recurring daily sequence.",
+    "solve_rate": null,
+    "solver_outcome": "solved_2",
+    "solver_guesses": [
+      "Groundhog Day"
+    ]
+  },
+  {
+    "id": 20,
+    "title": "Raiders of the Lost Ark",
+    "clues": [
+      "Burned Handprint",
+      "Medallion",
+      "Truck Chase"
+    ],
+    "accepts": [
+      "indiana jones",
+      "raiders",
+      "indiana jones and the raiders of the lost ark"
+    ],
+    "difficulty": "medium",
+    "genre": "Action Movie",
+    "oscar_winner": true,
+    "researched": true,
+    "detail_tags": [
+      "burned handprint",
+      "medallion",
+      "truck chase",
+      "rolling boulder",
+      "melting face",
+      "pit of snakes",
+      "golden idol",
+      "shot swordsman",
+      "poisoned fruit",
+      "map room",
+      "bazooka",
+      "wicker basket",
+      "monkey",
+      "drinking contest",
+      "airplane propeller",
+      "ark",
+      "bullwhip"
+    ],
+    "detail_sources": [
+      "tvtropes.org",
+      "reddit.com",
+      "screenrant.com",
+      "gizmodo.com",
+      "drownedinsound.com",
+      "keithandthemovies.com",
+      "imdb.com",
+      "alltherightmovies.com",
+      "theraider.net",
+      "proprofs.com",
+      "denofgeek.com",
+      "britannica.com",
+      "wikipedia.org"
+    ],
+    "connection": "A villain grabs the hot medallion from a fire, creating the burned handprint on his palm.",
+    "solve_rate": null,
+    "solver_outcome": "solved_2",
+    "solver_guesses": [
+      "Raiders of the Lost Ark"
+    ]
+  },
+  {
+    "id": 21,
+    "title": "Shrek",
+    "clues": [
+      "Rope Bridge",
+      "Dragon",
+      "Onions"
+    ],
+    "accepts": [
+      "shrek 1"
+    ],
+    "difficulty": "medium",
+    "genre": "Animated Family Movie",
+    "oscar_winner": true,
+    "researched": true,
+    "detail_tags": [
+      "rope bridge",
+      "love interest dragon",
+      "onions",
+      "talking donkey",
+      "gingerbread man",
+      "magic mirror",
+      "swamp",
+      "sunset curse",
+      "fairytale creatures",
+      "exploding bird",
+      "mud shower",
+      "wrestling match",
+      "singing puppets",
+      "compensation joke",
+      "waffles",
+      "earwax candle",
+      "arrow wound",
+      "wanted poster"
+    ],
+    "detail_sources": [
+      "reddit.com",
+      "youtube.com",
+      "lemon8.com",
+      "dCstakE.com",
+      "wikipedia.org",
+      "movieguide.com",
+      "cinemawithoutborders.com",
+      "imdb.com",
+      "tvtropes.org",
+      "wordpress.com",
+      "screenrant.com",
+      "buzzfeed.com",
+      "fandom.com"
+    ],
+    "connection": "The rope bridge leads across a moat of lava to the dragon's keep.",
+    "solve_rate": null,
+    "solver_outcome": "solved_2",
+    "solver_guesses": [
+      "Shrek"
+    ]
+  },
+  {
+    "id": 22,
+    "title": "Harry Potter",
+    "clues": [
+      "Cupboard",
+      "Flying Letters",
+      "Talking Snake"
+    ],
+    "accepts": [
+      "harry potter and the sorcerer's stone",
+      "harry potter and the philosopher's stone"
+    ],
+    "difficulty": "easy",
+    "genre": "Fantasy Movie",
+    "oscar_winner": false,
+    "researched": true,
+    "detail_tags": [
+      "cupboard",
+      "flying letters",
+      "talking snake",
+      "train platform",
+      "chess",
+      "face on head",
+      "threeheaded dog",
+      "sorting ceremony",
+      "invisibility cloak",
+      "umbrella",
+      "moving staircases",
+      "magic mirror",
+      "flying keys",
+      "floating candles",
+      "turban",
+      "owl"
+    ],
+    "detail_sources": [
+      "reddit.com",
+      "tvtropes.org",
+      "insider.com",
+      "imdb.com",
+      "forthenovellovers.com",
+      "youtube.com",
+      "quora.com",
+      "harrypotter.fandom.com"
+    ],
+    "connection": "The flying letters are addressed to the boy living in the cupboard under the stairs.",
+    "solve_rate": null,
+    "solver_outcome": "solved_2",
+    "solver_guesses": [
+      "Harry Potter and the Sorcerer's Stone"
+    ]
+  },
+  {
+    "id": 23,
+    "title": "The Lord of the Rings",
+    "clues": [
+      "Firework",
+      "Birthday Party",
+      "Shattered Sword"
+    ],
+    "accepts": [
+      "lotr",
+      "fellowship of the ring",
+      "the fellowship of the ring",
+      "lord of the rings",
+      "the lord of the rings: the fellowship of the ring"
+    ],
+    "difficulty": "medium",
+    "genre": "Fantasy Movie",
+    "oscar_winner": true,
+    "researched": true,
+    "detail_tags": [
+      "firework",
+      "birthday party",
+      "shattered sword",
+      "stone bridge",
+      "troll",
+      "brooch",
+      "tentacle monster",
+      "moth",
+      "secret password",
+      "pipe",
+      "bracers",
+      "water horses",
+      "mushrooms",
+      "ring",
+      "glowing sword",
+      "fire whip",
+      "horn"
+    ],
+    "detail_sources": [
+      "reddit.com",
+      "cbr.com",
+      "tvtropes.org",
+      "businessinsider.com",
+      "factinate.com",
+      "screenrant.com",
+      "propstore.com",
+      "quora.com",
+      "wikipedia.org"
+    ],
+    "connection": "The dragon firework is a major spectacle at the birthday party in the film's opening.",
+    "solve_rate": null,
+    "solver_outcome": "solved_2",
+    "solver_guesses": [
+      "The Lord of the Rings: The Fellowship of the Ring"
+    ]
+  },
+  {
+    "id": 24,
+    "title": "Willy Wonka",
+    "clues": [
+      "Edible Teacup",
+      "Purple Coat",
+      "Lickable Wallpaper"
+    ],
+    "accepts": [
+      "charlie and the chocolate factory",
+      "willy wonka and the chocolate factory"
+    ],
+    "difficulty": "medium",
+    "genre": "Fantasy Movie",
+    "oscar_winner": false,
+    "researched": true,
+    "detail_tags": [
+      "edible teacup",
+      "purple coat",
+      "lickable wallpaper",
+      "golden ticket",
+      "chocolate river",
+      "orange workers",
+      "candy bar",
+      "psychedelic tunnel",
+      "fizzy soda",
+      "giant jawbreaker",
+      "three course gum",
+      "glass elevator",
+      "golden egg",
+      "bad egg",
+      "shrinking television",
+      "secret contract",
+      "rival spy",
+      "cabbage soup"
+    ],
+    "detail_sources": [
+      "reddit.com",
+      "wikipedia.org",
+      "tvtropes.org",
+      "fandom.com",
+      "ranker.com",
+      "objectsinfilm.com",
+      "quora.com",
+      "slashfilm.com",
+      "horrorpress.com",
+      "movieclips.com",
+      "youtube.com",
+      "theguardian.com",
+      "apartmenttherapy.com",
+      "fictionalfood.net",
+      "pinterest.com",
+      "thetake.com",
+      "inliterature.net",
+      "imdb.com",
+      "medium.com",
+      "cliffsnotes.com",
+      "candyfunhouse.com"
+    ],
+    "connection": "The character wearing the purple coat drinks from and then eats the edible teacup in the main candy room.",
+    "solve_rate": null,
+    "breadth_flag": [
+      "Edible Teacup",
+      "Lickable Wallpaper"
+    ]
+  },
+  {
+    "id": 25,
+    "title": "Ferris Bueller's Day Off",
+    "clues": [
+      "Sweater Vest",
+      "Pointillist Painting",
+      "Boring Teacher"
+    ],
+    "accepts": [
+      "ferris bueller"
+    ],
+    "difficulty": "medium",
+    "genre": "Comedy",
+    "oscar_winner": false,
+    "researched": true,
+    "detail_tags": [
+      "sweater vest",
+      "pointillist painting",
+      "boring teacher",
+      "glass garage",
+      "parade float",
+      "sports car",
+      "sausage king",
+      "parking attendant",
+      "foul ball",
+      "maitre d",
+      "fringe jacket",
+      "water tower",
+      "keyboard",
+      "trampoline",
+      "school bus",
+      "fourth wall"
+    ],
+    "detail_sources": [
+      "giggster.com",
+      "ranker.com",
+      "iamnotastalker.com",
+      "reddit.com",
+      "houseandhotel.com",
+      "portlandtribune.com",
+      "youtube.com",
+      "sothebys.com",
+      "cinemablography.net",
+      "medium.com",
+      "peepholejournal.com",
+      "uncrate.com",
+      "tvtropes.org",
+      "shmoop.com",
+      "sensesofcinema.com",
+      "paramountmovies.com",
+      "whyssoblu.com",
+      "informationoverload.com",
+      "etsy.com"
+    ],
+    "connection": "A character wears the sweater vest while staring catatonically at the pointillist painting in a museum scene.",
+    "solve_rate": null,
+    "solver_outcome": "solved_2",
+    "solver_guesses": [
+      "Ferris Bueller's Day Off"
+    ]
+  },
+  {
+    "id": 26,
+    "title": "Jumanji",
+    "clues": [
+      "Police Car",
+      "Monkeys",
+      "Stampede"
+    ],
+    "accepts": [],
+    "difficulty": "medium",
+    "genre": "Fantasy Movie",
+    "oscar_winner": false,
+    "researched": true,
+    "detail_tags": [
+      "police car",
+      "monkeys",
+      "stampede",
+      "board game",
+      "hunter",
+      "giant insects",
+      "monsoon",
+      "maneating plant",
+      "tail",
+      "quicksand",
+      "giant spiders",
+      "jungle drums",
+      "bats",
+      "crocodile",
+      "game pieces",
+      "shoe factory"
+    ],
+    "detail_sources": [
+      "jumanji.fandom.com",
+      "reddit.com",
+      "youtube.com",
+      "tvtropes.org",
+      "wikipedia.org",
+      "imdb.com",
+      "complex.com",
+      "ranker.com",
+      "ebay.com",
+      "ha.com"
+    ],
+    "connection": "The monkeys steal and drive the police car.",
+    "solve_rate": null,
+    "solver_outcome": "solved_2",
+    "solver_guesses": [
+      "Jumanji"
+    ]
+  },
+  {
+    "id": 27,
+    "title": "Up",
+    "clues": [
+      "Leaf Blower",
+      "Scout Sash",
+      "Dirigible"
+    ],
+    "accepts": [],
+    "difficulty": "medium",
+    "genre": "Animated Family Movie",
+    "oscar_winner": true,
+    "researched": true,
+    "detail_tags": [
+      "leaf blower",
+      "scout sash",
+      "dirigible",
+      "soda cap",
+      "talking dog",
+      "tennis ball walker",
+      "adventure book",
+      "hearing aid",
+      "chocolate bar",
+      "floating house",
+      "snipe hunt",
+      "cone of shame",
+      "mailbox",
+      "squirrel",
+      "paradise falls",
+      "kevin"
+    ],
+    "detail_sources": [
+      "reddit.com",
+      "youtube.com",
+      "tvtropes.org",
+      "pixar.fandom.com",
+      "imdb.com",
+      "rottentomatoes.com",
+      "wikipedia.org",
+      "proprofs.com",
+      "etsy.com",
+      "nibble-app.com"
+    ],
+    "connection": "The leaf blower is used by the main character to push the young scout, who is wearing the sash, off his porch.",
+    "solve_rate": null,
+    "solver_outcome": "solved_2",
+    "solver_guesses": [
+      "Up"
+    ]
+  },
+  {
+    "id": 28,
+    "title": "Elf",
+    "clues": [
+      "Toy Store",
+      "Fake Santa",
+      "Snowball Fight"
+    ],
+    "accepts": [],
+    "difficulty": "medium",
+    "genre": "Comedy",
+    "oscar_winner": false,
+    "researched": true,
+    "detail_tags": [
+      "toy store",
+      "fake santa",
+      "snowball fight",
+      "sugary spaghetti",
+      "angry author",
+      "revolving door",
+      "mailroom dance",
+      "shower duet",
+      "long burp",
+      "narwhal",
+      "coffee",
+      "escalator",
+      "jack in the box",
+      "raccoon hug",
+      "sleigh engine",
+      "etch a sketch"
+    ],
+    "detail_sources": [
+      "reddit.com",
+      "tvtropes.org",
+      "cbr.com",
+      "businessinsider.com",
+      "youtube.com",
+      "mentalfloss.com",
+      "huffpost.com",
+      "screenrant.com",
+      "looper.com",
+      "jonsrennie.com"
+    ],
+    "connection": "The main character confronts the fake Santa in the grotto located inside the department store.",
+    "solve_rate": null,
+    "solver_outcome": "solved_2",
+    "solver_guesses": [
+      "Elf"
+    ]
+  },
+  {
+    "id": 29,
+    "title": "Pulp Fiction",
+    "clues": [
+      "Milkshake",
+      "Dance Contest",
+      "Gold Watch"
+    ],
+    "accepts": [],
+    "difficulty": "medium",
+    "genre": "Crime Movie",
+    "oscar_winner": true,
+    "researched": true,
+    "detail_tags": [
+      "milkshake",
+      "dance contest",
+      "gold watch",
+      "glowing briefcase",
+      "cheeseburger",
+      "adrenaline shot",
+      "diner robbery",
+      "pawn shop",
+      "gimp suit",
+      "samurai sword",
+      "wallet",
+      "foot massage",
+      "problem solver",
+      "car shooting",
+      "divine intervention",
+      "fake cigarettes"
+    ],
+    "detail_sources": [
+      "reddit.com",
+      "tvtropes.org",
+      "imdb.com",
+      "screenrant.com",
+      "youtube.com",
+      "slashfilm.com",
+      "wikipedia.org",
+      "pancakes.com",
+      "nerdalert.com",
+      "shmoop.com"
+    ],
+    "connection": "The characters share a milkshake at a restaurant immediately before participating in the dance contest in the same scene.",
+    "solve_rate": null,
+    "breadth_flag": [
+      "Gold Watch"
+    ]
+  },
+  {
+    "id": 30,
+    "title": "The Godfather",
+    "clues": [
+      "Shaking Hands",
+      "Cat",
+      "Oranges"
+    ],
+    "accepts": [
+      "the godfather part i",
+      "the godfather part 1"
+    ],
+    "difficulty": "medium",
+    "genre": "Crime Movie",
+    "oscar_winner": true,
+    "researched": true,
+    "detail_tags": [
+      "shaking hands",
+      "cat",
+      "oranges",
+      "horse head",
+      "pastries",
+      "baptism",
+      "restaurant bathroom",
+      "tollbooth",
+      "orange peel",
+      "car bomb",
+      "hospital",
+      "fish",
+      "wedding photo",
+      "driving lesson",
+      "tomatoes"
+    ],
+    "detail_sources": [
+      "reddit.com",
+      "tvtropes.org",
+      "youtube.com",
+      "howstuffworks.com",
+      "the-student-life.com",
+      "cbr.com",
+      "cinemablend.com",
+      "nofilmschool.com",
+      "screenrant.com",
+      "quora.com",
+      "tcm.com",
+      "goodreads.com",
+      "slashfilm.com",
+      "criticalmediaproject.org"
+    ],
+    "connection": "In the opening scene, Don Corleone is petting a cat while a man makes a request, an interaction that concludes with them shaking hands.",
+    "solve_rate": null,
+    "solver_outcome": "solved_2",
+    "solver_guesses": [
+      "The Godfather"
+    ]
+  },
+  {
+    "id": 31,
+    "title": "Rocky",
+    "clues": [
+      "Pet Turtles",
+      "Pet Shop",
+      "Meat Freezer"
+    ],
+    "accepts": [
+      "rocky balboa"
+    ],
+    "difficulty": "medium",
+    "genre": "Sports Movie",
+    "oscar_winner": true,
+    "researched": true,
+    "detail_tags": [
+      "pet turtle",
+      "pet shop",
+      "meat locker",
+      "raw eggs",
+      "museum steps",
+      "sweatsuit",
+      "training montage",
+      "ice rink",
+      "split decision",
+      "loan shark",
+      "dog",
+      "cut eye",
+      "boxing shorts",
+      "goldfish"
+    ],
+    "detail_sources": [
+      "reddit.com",
+      "tvtropes.org",
+      "imdb.com",
+      "screenrant.com",
+      "mentalfloss.com",
+      "wikipedia.org",
+      "britannica.com",
+      "smithsverdict.com",
+      "tcm.com"
+    ],
+    "connection": "The pet turtles are in the pet shop where a main character works.",
+    "solve_rate": null,
+    "solver_outcome": "solved_2",
+    "solver_guesses": [
+      "Rocky"
+    ]
+  },
+  {
+    "id": 32,
+    "title": "The Terminator",
+    "clues": [
+      "Self Surgery",
+      "Red Eye",
+      "Police Station"
+    ],
+    "accepts": [
+      "terminator",
+      "t1"
+    ],
+    "difficulty": "medium",
+    "genre": "Sci-Fi Movie",
+    "oscar_winner": false,
+    "researched": true,
+    "detail_tags": [
+      "self surgery",
+      "red eye",
+      "police station",
+      "metal skeleton",
+      "leather jacket",
+      "phone book",
+      "hydraulic press",
+      "nightclub",
+      "gun store",
+      "laser sight",
+      "future war",
+      "burned photo",
+      "tanker truck",
+      "pipe bomb",
+      "factory",
+      "time travel"
+    ],
+    "detail_sources": [
+      "reddit.com",
+      "screenrant.com",
+      "gamesradar.com",
+      "tvtropes.org",
+      "movieweb.com",
+      "rotten.com",
+      "imdb.com",
+      "mentalfloss.com",
+      "terminatorfiles.com",
+      "ign.com",
+      "youtube.com"
+    ],
+    "connection": "The main antagonist performs surgery on its own damaged, red, robotic eye in a motel room.",
+    "solve_rate": null,
+    "solver_outcome": "solved_3",
+    "solver_guesses": [
+      "Minority Report",
+      "The Terminator"
+    ]
+  },
+  {
+    "id": 33,
+    "title": "Alien",
+    "clues": [
+      "Cat",
+      "Air Ducts",
+      "Distress Beacon"
+    ],
+    "accepts": [],
+    "difficulty": "medium",
+    "genre": "Horror Movie",
+    "oscar_winner": true,
+    "researched": true,
+    "detail_tags": [
+      "cat",
+      "air ducts",
+      "distress beacon",
+      "milky fluid",
+      "acidic blood",
+      "quarantine",
+      "face hugger",
+      "chest burster",
+      "motion tracker",
+      "android",
+      "derelict ship",
+      "fossilized pilot",
+      "egg chamber",
+      "flamethrower",
+      "unisex crew"
+    ],
+    "detail_sources": [
+      "reddit.com",
+      "davescorneroftheuniverse.com",
+      "ranker.com",
+      "youtube.com",
+      "avforums.com",
+      "screenrant.com",
+      "mentalfloss.com",
+      "wikipedia.org",
+      "tvtropes.org",
+      "denofgeek.com",
+      "movieweb.com",
+      "alltherightmovies.com",
+      "filmstories.co.uk"
+    ],
+    "connection": "The ship's cat hides in the air ducts, which is the setting for a key tense scene.",
+    "solve_rate": null,
+    "solver_outcome": "solved_2",
+    "solver_guesses": [
+      "Alien"
+    ]
+  },
+  {
+    "id": 34,
+    "title": "The Silence of the Lambs",
+    "clues": [
+      "White Poodle",
+      "Moth Cocoon",
+      "Glass Cell"
+    ],
+    "accepts": [
+      "silence of the lambs"
+    ],
+    "difficulty": "medium",
+    "genre": "Thriller",
+    "oscar_winner": true,
+    "researched": true,
+    "detail_tags": [
+      "poodle",
+      "moth cocoon",
+      "glass cell",
+      "well",
+      "night vision goggles",
+      "skin suit",
+      "fava beans",
+      "face mask",
+      "screaming lambs",
+      "storage unit",
+      "hand basket",
+      "elevator",
+      "bartered secrets",
+      "graduation cake",
+      "business card",
+      "marshal badge"
+    ],
+    "detail_sources": [
+      "cbr.com",
+      "complex.com",
+      "ebay.com",
+      "filmaffinity.com",
+      "goodreads.com",
+      "looper.com",
+      "medium.com",
+      "oscars.org",
+      "reddit.com",
+      "screenrant.com",
+      "wikipedia.org",
+      "yourprops.com",
+      "youtube.com"
+    ],
+    "connection": "The white poodle is the pet of the killer who places moth cocoons in his victims' throats; the dog and moths are both present in his home.",
+    "solve_rate": null,
+    "solver_outcome": "solved_2",
+    "solver_guesses": [
+      "The Silence of the Lambs"
+    ]
+  },
+  {
+    "id": 35,
+    "title": "Gladiator",
+    "clues": [
+      "Wolf Pelt",
+      "Catapults",
+      "Tigers"
+    ],
+    "accepts": [],
+    "difficulty": "medium",
+    "genre": "Action Movie",
+    "oscar_winner": true,
+    "researched": true,
+    "detail_tags": [
+      "wolf pelt",
+      "catapult",
+      "tiger",
+      "wheat field",
+      "helmet",
+      "figurine",
+      "emperors thumb",
+      "chariot",
+      "praetorian guard",
+      "rose petals",
+      "wooden sword",
+      "black horse",
+      "the spaniard",
+      "colosseum",
+      "maximus"
+    ],
+    "detail_sources": [
+      "reddit.com",
+      "tvtropes.org",
+      "screenrant.com",
+      "imdb.com",
+      "alltherightmovies.com",
+      "funtrivia.com",
+      "cbr.com",
+      "whatculture.com"
+    ],
+    "connection": "The protagonist wears the wolf pelt on his armor during the opening battle where the flaming catapults are used.",
+    "solve_rate": null,
+    "solver_outcome": "solved_3",
+    "solver_guesses": [
+      "The Lord of the Rings: The Return of the King",
+      "Gladiator"
+    ]
+  },
+  {
+    "id": 36,
+    "title": "The Dark Knight",
+    "clues": [
+      "Motorcycle",
+      "Semi Truck",
+      "Interrogation"
+    ],
+    "accepts": [
+      "dark knight",
+      "batman",
+      "tdk"
+    ],
+    "difficulty": "medium",
+    "genre": "Superhero Movie",
+    "oscar_winner": true,
+    "researched": true,
+    "detail_tags": [
+      "motorcycle",
+      "semitruck",
+      "interrogation",
+      "pencil trick",
+      "coin",
+      "ferry",
+      "money",
+      "clown mask",
+      "nurse uniform",
+      "sonar",
+      "party",
+      "makeup",
+      "calling card",
+      "lamborghini",
+      "phone"
+    ],
+    "detail_sources": [
+      "reddit.com",
+      "cinemablend.com",
+      "shanlianonbatman.com",
+      "whatculture.com",
+      "movie-warden.com",
+      "dcmovies.fandom.com",
+      "screenrant.com",
+      "medium.com",
+      "alltherightmovies.com",
+      "ranker.com",
+      "comicvine.gamespot.com",
+      "wikipedia.org",
+      "imdb.com"
+    ],
+    "connection": "The motorcycle deploys cables to flip the semi-truck during a chase sequence.",
+    "solve_rate": null,
+    "solver_outcome": "solved_3",
+    "solver_guesses": [
+      "Terminator 2: Judgment Day",
+      "The Dark Knight"
+    ]
+  },
+  {
+    "id": 37,
+    "title": "Inception",
+    "clues": [
+      "Cafe",
+      "Cityscape",
+      "Hallway"
+    ],
+    "accepts": [],
+    "difficulty": "medium",
+    "genre": "Sci-Fi Movie",
+    "oscar_winner": true,
+    "researched": true,
+    "detail_tags": [
+      "cafe",
+      "cityscape",
+      "hallway",
+      "spinning top",
+      "train",
+      "fortress",
+      "wedding ring",
+      "kick",
+      "staircase",
+      "briefcase",
+      "limbo",
+      "cliffs",
+      "die",
+      "pinwheel",
+      "airplane cabin"
+    ],
+    "detail_sources": [
+      "reddit.com",
+      "screenrant.com",
+      "tvtropes.org",
+      "ranker.com",
+      "businessinsider.com",
+      "collider.com",
+      "cbr.com",
+      "scribd.com",
+      "facts.net",
+      "denofgeek.com",
+      "medium.com",
+      "hollywoodmoviemuseum.com",
+      "geekoverdrive.com"
+    ],
+    "connection": "The exploding cafe and the folding cityscape are both physics-defying events demonstrated back-to-back in the same dream-training sequence.",
+    "solve_rate": null,
+    "solver_outcome": "solved_2",
+    "solver_guesses": [
+      "Inception"
+    ]
+  },
+  {
+    "id": 38,
+    "title": "The Sixth Sense",
+    "clues": [
+      "Kitchen Cabinets",
+      "Bumblebee Pendant",
+      "Red Doorknob"
+    ],
+    "accepts": [
+      "sixth sense"
+    ],
+    "difficulty": "medium",
+    "genre": "Thriller",
+    "oscar_winner": false,
+    "researched": true,
+    "detail_tags": [
+      "kitchen cabinets",
+      "pendant",
+      "red doorknob",
+      "poisoned soup",
+      "red balloon",
+      "blanket fort",
+      "videotape",
+      "wedding ring",
+      "cold breath",
+      "cupboard",
+      "hanging bodies",
+      "mind reading",
+      "gunshot wound",
+      "dead people",
+      "plot twist",
+      "broken watch"
+    ],
+    "detail_sources": [
+      "screenrant.com",
+      "reddit.com",
+      "montages.no",
+      "narrationacross.middcreate.net",
+      "justiceandwriteousness.wordpress.com",
+      "tvtropes.org",
+      "youtube.com",
+      "allthetropes.org",
+      "wikipedia.org",
+      "thefilmagazine.com",
+      "rottentomatoes.com"
+    ],
+    "connection": "In the same scene, the boy describes the bumblebee pendant to his mother right after she frantically opens all the kitchen cabinets.",
+    "solve_rate": null,
+    "solver_outcome": "solved_3",
+    "solver_guesses": [
+      "Me Before You",
+      "The Sixth Sense"
+    ]
+  },
+  {
+    "id": 39,
+    "title": "Spider-Man",
+    "clues": [
+      "Pumpkin",
+      "Cable Car",
+      "Cafeteria Tray"
+    ],
+    "accepts": [
+      "spiderman",
+      "spider-man 1",
+      "sam raimi's spider-man"
+    ],
+    "difficulty": "easy",
+    "genre": "Superhero Movie",
+    "oscar_winner": false,
+    "researched": true,
+    "detail_tags": [
+      "pumpkin bomb",
+      "cable car",
+      "cafeteria tray",
+      "upsidedown kiss",
+      "wrestling cage",
+      "helpful citizens",
+      "armored glider",
+      "organic webs",
+      "costume sketches",
+      "thanksgiving dinner",
+      "geneticallyaltered spider",
+      "abandoned hospital",
+      "green helmet",
+      "green goblin",
+      "oscorp",
+      "bonesaw mcgraw"
+    ],
+    "detail_sources": [
+      "comicbook.com",
+      "fandom.com",
+      "gamespot.com",
+      "killingtime.com",
+      "medium.com",
+      "propstore.com",
+      "quora.com",
+      "reddit.com",
+      "tvtropes.org",
+      "wikipedia.org",
+      "youtube.com",
+      "yourprops.com"
+    ],
+    "connection": "The villain throws a pumpkin-shaped bomb to destroy the support structure holding the cable car.",
+    "solve_rate": null,
+    "solver_outcome": "solved_2",
+    "solver_guesses": [
+      "Spider-Man"
+    ]
+  },
+  {
+    "id": 40,
+    "title": "Casablanca",
+    "clues": [
+      "Casino Winnings",
+      "Roulette Wheel",
+      "National Anthem"
+    ],
+    "accepts": [],
+    "difficulty": "medium",
+    "genre": "War Movie",
+    "oscar_winner": true,
+    "researched": true,
+    "detail_tags": [
+      "casino winnings",
+      "roulette wheel",
+      "national anthem",
+      "gin joint",
+      "airport",
+      "exit papers",
+      "piano",
+      "dinner jacket",
+      "trench coat",
+      "police chief",
+      "flashback",
+      "resistance leader",
+      "mineral water",
+      "champagne",
+      "known criminals",
+      "ricks cafe",
+      "piano song"
+    ],
+    "detail_sources": [
+      "reddit.com",
+      "tvtropes.org",
+      "imdb.com",
+      "quora.com",
+      "collider.com",
+      "screenrant.com",
+      "thoughtcatalog.com",
+      "sparknotes.com"
+    ],
+    "connection": "The casino winnings are generated for a refugee couple when the protagonist rigs the roulette wheel on their behalf.",
+    "solve_rate": null,
+    "solver_outcome": "solved_2",
+    "solver_guesses": [
+      "Casablanca"
+    ]
+  },
+  {
+    "id": 41,
+    "title": "Psycho",
+    "clues": [
+      "Sandwich",
+      "Taxidermy",
+      "Stolen Money"
+    ],
+    "accepts": [],
+    "difficulty": "medium",
+    "genre": "Horror Movie",
+    "oscar_winner": false,
+    "researched": true,
+    "detail_tags": [
+      "sandwich",
+      "taxidermy",
+      "stolen money",
+      "shower curtain",
+      "motel key",
+      "sinking car",
+      "corpse",
+      "victorian house",
+      "toilet",
+      "peephole",
+      "cellar",
+      "dress",
+      "sunglasses",
+      "smile",
+      "bates motel"
+    ],
+    "detail_sources": [
+      "reddit.com",
+      "wikipedia.org",
+      "tvtropes.org",
+      "imdb.com",
+      "mentalfloss.com",
+      "screenrant.com",
+      "yourprops.com",
+      "tcm.com",
+      "britannica.com",
+      "propstohistory.com"
+    ],
+    "connection": "The main character eats sandwiches in a motel parlor which is filled with taxidermy birds.",
+    "solve_rate": null,
+    "solver_outcome": "solved_2",
+    "solver_guesses": [
+      "Psycho"
+    ]
+  },
+  {
+    "id": 42,
+    "title": "The Breakfast Club",
+    "clues": [
+      "Sushi",
+      "Cereal",
+      "Janitor"
+    ],
+    "accepts": [
+      "breakfast club"
+    ],
+    "difficulty": "medium",
+    "genre": "Drama",
+    "oscar_winner": false,
+    "researched": true,
+    "detail_tags": [
+      "sushi",
+      "cereal",
+      "janitor",
+      "diamond earring",
+      "essay",
+      "fist pump",
+      "flare gun",
+      "lipstick",
+      "cigar burn",
+      "library dance",
+      "stuck screw",
+      "dandruff",
+      "taped buns",
+      "ceiling",
+      "student files"
+    ],
+    "detail_sources": [
+      "gradesaver.com",
+      "tigerstrypes.com",
+      "reddit.com",
+      "tvtropes.org",
+      "allthetropes.org",
+      "thiscinematiclife.blogspot.com",
+      "greatestmovies.miraheze.org"
+    ],
+    "connection": "Both are unconventional lunches eaten by two different main characters during the same scene.",
+    "solve_rate": null,
+    "solver_outcome": "solved_2",
+    "solver_guesses": [
+      "The Breakfast Club"
+    ]
+  },
+  {
+    "id": 43,
+    "title": "Grease",
+    "clues": [
+      "Class Ring",
+      "Drive-In Movie",
+      "Leather Jacket"
+    ],
+    "accepts": [],
+    "difficulty": "medium",
+    "genre": "Musical",
+    "oscar_winner": false,
+    "researched": true,
+    "detail_tags": [
+      "class ring",
+      "drivein movie",
+      "leather jacket",
+      "pink jacket",
+      "school bleachers",
+      "school dance",
+      "flying car",
+      "hot rod",
+      "milkshake",
+      "spiked wheels",
+      "spiked punch",
+      "ferris wheel",
+      "pink hair",
+      "pregnancy scare",
+      "hickey",
+      "guardian angel",
+      "ear piercing",
+      "hurdles"
+    ],
+    "detail_sources": [
+      "reddit.com",
+      "tvtropes.org",
+      "wikipedia.org",
+      "ebsco.com",
+      "theatreandtonic.com",
+      "christiananswers.net",
+      "imdb.com",
+      "funtrivia.com",
+      "proprofs.com"
+    ],
+    "connection": "The class ring is offered by one character to another during the drive-in movie scene.",
+    "solve_rate": null,
+    "solver_outcome": "solved_2",
+    "solver_guesses": [
+      "Grease"
+    ]
+  },
+  {
+    "id": 44,
+    "title": "Mrs. Doubtfire",
+    "clues": [
+      "Cooking Fire",
+      "Burning Shirt",
+      "Makeup Transformation"
+    ],
+    "accepts": [
+      "mrs doubtfire"
+    ],
+    "difficulty": "medium",
+    "genre": "Comedy",
+    "oscar_winner": true,
+    "researched": true,
+    "detail_tags": [
+      "cooking fire",
+      "burning shirt",
+      "makeup transformation",
+      "face cake",
+      "petting zoo",
+      "prosthetic mask",
+      "restaurant reveal",
+      "voice actor",
+      "courtroom hearing",
+      "fruit attack",
+      "pepper shaker",
+      "runover mask",
+      "pool scene",
+      "cartoon parrot",
+      "dented car hood"
+    ],
+    "detail_sources": [
+      "reddit.com",
+      "youtube.com",
+      "findingmyyellow.com",
+      "tvtropes.org",
+      "fanfare.pub",
+      "imdb.com",
+      "propstore.com",
+      "tomspinadesigns.com",
+      "fandom.com",
+      "wikipedia.org",
+      "christies.com",
+      "huffpost.com",
+      "doyouremember.com"
+    ],
+    "connection": "The character's shirt accidentally catches fire from the stovetop while they are cooking.",
+    "solve_rate": null,
+    "solver_outcome": "solved_3",
+    "solver_guesses": [
+      "Cast Away",
+      "Mrs. Doubtfire"
+    ]
+  },
+  {
+    "id": 45,
+    "title": "The Truman Show",
+    "clues": [
+      "Striped Shirt",
+      "Collage",
+      "Stage Light"
+    ],
+    "accepts": [
+      "truman show"
+    ],
+    "difficulty": "medium",
+    "genre": "Drama",
+    "oscar_winner": false,
+    "researched": true,
+    "detail_tags": [
+      "striped shirt",
+      "collage",
+      "stage light",
+      "product placement",
+      "fear of water",
+      "stairway",
+      "control room",
+      "rain",
+      "looping traffic",
+      "sailboat",
+      "beret",
+      "drowned father",
+      "kitchen knife",
+      "button pin",
+      "seahaven island",
+      "catchphrase"
+    ],
+    "detail_sources": [
+      "reddit.com",
+      "tvtropes.org",
+      "imdb.com",
+      "cinemablend.com",
+      "mentalfloss.com",
+      "youtube.com",
+      "wikipedia.org",
+      "moviepedia.fandom.com"
+    ],
+    "connection": "The striped shirt is worn by the woman whose face the protagonist secretly reconstructs in a collage made from magazine clippings.",
+    "solve_rate": null,
+    "solver_outcome": "solved_3",
+    "solver_guesses": [
+      "Juno",
+      "The Truman Show"
+    ]
+  },
+  {
+    "id": 46,
+    "title": "Cast Away",
+    "clues": [
+      "Toothache",
+      "Ice Skate",
+      "Shipping Company"
+    ],
+    "accepts": [
+      "castaway"
+    ],
+    "difficulty": "medium",
+    "genre": "Drama",
+    "oscar_winner": false,
+    "researched": true,
+    "detail_tags": [
+      "toothache",
+      "ice skate",
+      "shipping company",
+      "volleyball",
+      "unopened package",
+      "bloody handprint",
+      "making fire",
+      "cargo plane",
+      "life raft",
+      "angel wings",
+      "pocket watch",
+      "four years",
+      "crossroads",
+      "portable toilet",
+      "raw fish"
+    ],
+    "detail_sources": [
+      "reddit.com",
+      "tvtropes.org",
+      "imdb.com",
+      "youtube.com",
+      "ranker.com",
+      "rogerebert.com",
+      "wikipedia.org"
+    ],
+    "connection": "The ice skate is used as a makeshift tool to knock out a tooth that is causing a severe toothache.",
+    "solve_rate": null,
+    "solver_outcome": "solved_2",
+    "solver_guesses": [
+      "Cast Away"
+    ]
+  },
+  {
+    "id": 47,
+    "title": "Dirty Dancing",
+    "clues": [
+      "Staff Quarters",
+      "Watermelon",
+      "Summer Resort"
+    ],
+    "accepts": [],
+    "difficulty": "medium",
+    "genre": "Musical",
+    "oscar_winner": true,
+    "researched": true,
+    "detail_tags": [
+      "staff quarters",
+      "watermelon",
+      "resort",
+      "lake",
+      "the lift",
+      "corner table",
+      "dance instructor",
+      "log",
+      "botched abortion",
+      "talent show",
+      "wallet",
+      "peace corps",
+      "kellermans",
+      "shoes"
+    ],
+    "detail_sources": [
+      "reddit.com/r/movies",
+      "scarymommy.com",
+      "tvtropes.org",
+      "fun-trivia.com",
+      "texaslifestylemag.com",
+      "tomatonsion.com",
+      "denvercenter.org",
+      "youtube.com",
+      "britannica.com",
+      "netflix.com",
+      "80s-movies-rewind.com",
+      "reddit.com/r/popculturechat",
+      "thefilmagazine.com",
+      "wikipedia.org",
+      "disneyplus.com",
+      "danceinforma.com"
+    ],
+    "connection": "The watermelon is carried into a party taking place in the staff quarters.",
+    "solve_rate": null,
+    "solver_outcome": "solved_2",
+    "solver_guesses": [
+      "Dirty Dancing"
+    ]
+  },
+  {
+    "id": 48,
+    "title": "Ghost",
+    "clues": [
+      "Can",
+      "Subway",
+      "Psychic"
+    ],
+    "accepts": [],
+    "difficulty": "medium",
+    "genre": "Fantasy Movie",
+    "oscar_winner": true,
+    "researched": true,
+    "detail_tags": [
+      "can",
+      "subway",
+      "psychic",
+      "pottery wheel",
+      "penny",
+      "demons",
+      "one word reply",
+      "check",
+      "password",
+      "cat",
+      "loft",
+      "money laundering",
+      "white light",
+      "shattered glass",
+      "staircase"
+    ],
+    "detail_sources": [
+      "reddit.com",
+      "tvtropes.org",
+      "wikipedia.org",
+      "imdb.com",
+      "looper.com",
+      "johnaugust.com",
+      "happymundane.com",
+      "rearviewmirror.tv",
+      "filmaffinity.com",
+      "youtube.com"
+    ],
+    "connection": "A ghost in the subway teaches the main character how to interact with the physical world by kicking a can.",
+    "solve_rate": null,
+    "solver_outcome": "solved_2",
+    "solver_guesses": [
+      "Ghost"
+    ]
+  },
+  {
+    "id": 49,
+    "title": "Top Gun",
+    "clues": [
+      "Piano",
+      "Bar Singalong",
+      "Aircraft Carrier"
+    ],
+    "accepts": [],
+    "difficulty": "medium",
+    "genre": "Action Movie",
+    "oscar_winner": true,
+    "researched": true,
+    "detail_tags": [
+      "piano",
+      "bar singalong",
+      "aircraft carrier",
+      "volleyball game",
+      "sunglasses",
+      "bomber jacket",
+      "rival pilot",
+      "call sign",
+      "love song",
+      "ejection seat",
+      "tower flyby",
+      "inverted flight",
+      "motorcycle",
+      "enemy jet",
+      "dog tag",
+      "polaroid photo",
+      "spilled coffee",
+      "family photo"
+    ],
+    "detail_sources": [
+      "reddit.com",
+      "taskandpurpose.com",
+      "medium.com",
+      "yourprops.com",
+      "aol.com",
+      "youtube.com",
+      "cbsnews.com",
+      "etsy.com",
+      "fandom.com",
+      "tvtropes.org",
+      "westcoastpublishing.com",
+      "screenrant.com"
+    ],
+    "connection": "The piano is played by a main character during the bar singalong scene.",
+    "solve_rate": null,
+    "solver_outcome": "solved_2",
+    "solver_guesses": [
+      "Top Gun"
+    ]
+  },
+  {
+    "id": 50,
+    "title": "Men in Black",
+    "clues": [
+      "Egg Chair",
+      "Written Exam",
+      "Red Button"
+    ],
+    "accepts": [
+      "mib"
+    ],
+    "difficulty": "medium",
+    "genre": "Sci-Fi Movie",
+    "oscar_winner": true,
+    "researched": true,
+    "detail_tags": [
+      "egg chair",
+      "written exam",
+      "red button",
+      "tiny gun",
+      "cat collar",
+      "talking dog",
+      "illfitting suit",
+      "regrowing head",
+      "squid",
+      "shooting test",
+      "tiny pilot",
+      "coffee break",
+      "cassette tape",
+      "memory eraser",
+      "marbles"
+    ],
+    "detail_sources": [
+      "reddit.com",
+      "wikipedia.org",
+      "imdb.com",
+      "screenrant.com",
+      "tvtropes.org",
+      "looper.com",
+      "fangirlish.com",
+      "youtube.com"
+    ],
+    "connection": "The recruits take the written exam while sitting in the highly unusual egg chairs.",
+    "solve_rate": null,
+    "solver_outcome": "solved_2",
+    "solver_guesses": [
+      "Men in Black"
+    ]
+  },
+  {
+    "id": 51,
+    "title": "Napoleon Dynamite",
+    "clues": [
+      "Chapstick",
+      "Time Machine",
+      "Llama"
+    ],
+    "accepts": [],
+    "difficulty": "medium",
+    "genre": "Comedy",
+    "oscar_winner": false,
+    "researched": true,
+    "detail_tags": [
+      "chapstick",
+      "time machine",
+      "llama",
+      "tater tots",
+      "thrown steak",
+      "liger",
+      "dance routine",
+      "campaign button",
+      "bo staff",
+      "tetherball",
+      "karate dojo",
+      "puffy sleeves",
+      "moon boots",
+      "flag pants",
+      "doortodoor sales",
+      "action figure",
+      "chicken farm"
+    ],
+    "detail_sources": [
+      "reddit.com",
+      "tvtropes.org",
+      "collider.com",
+      "theodysseyonline.com",
+      "youtube.com",
+      "bustle.com",
+      "mentalfloss.com",
+      "screenrant.com",
+      "slashfilm.com",
+      "oscars.org",
+      "365daysofrecipes.com"
+    ],
+    "connection": "In one scene, one character asks for chapstick while being subjected to the other's homemade time machine.",
+    "solve_rate": null,
+    "solver_outcome": "solved_2",
+    "solver_guesses": [
+      "Napoleon Dynamite"
+    ]
+  },
+  {
+    "id": 52,
+    "title": "The Lego Movie",
+    "clues": [
+      "Two-Sided Face",
+      "Flying Car",
+      "Instruction Manual"
+    ],
+    "accepts": [
+      "lego movie"
+    ],
+    "difficulty": "medium",
+    "genre": "Animated Family Movie",
+    "oscar_winner": false,
+    "researched": true,
+    "detail_tags": [
+      "twosided face",
+      "flying car",
+      "instruction manual",
+      "doubledecker couch",
+      "cracked helmet",
+      "super glue",
+      "liveaction",
+      "theme song",
+      "bottle cap",
+      "rainbow unicorn",
+      "corporate logo",
+      "pirate robot",
+      "coffee shop",
+      "old west",
+      "thumbprint"
+    ],
+    "detail_sources": [
+      "reddit.com",
+      "tvtropes.org",
+      "screenrant.com",
+      "wikipedia.org",
+      "lego.com",
+      "fandom.com",
+      "youtube.com",
+      "medium.com",
+      "charlotteobserver.com"
+    ],
+    "connection": "The character with the two-sided face pilots the flying car.",
+    "solve_rate": null,
+    "solver_outcome": "solved_3",
+    "solver_guesses": [
+      "Harry Potter and the Chamber of Secrets",
+      "The Lego Movie"
+    ]
+  },
+  {
+    "id": 53,
+    "title": "Coco",
+    "clues": [
+      "Flower Petal",
+      "Family Altar",
+      "White Guitar"
+    ],
+    "accepts": [],
+    "difficulty": "medium",
+    "genre": "Animated Family Movie",
+    "oscar_winner": true,
+    "researched": true,
+    "detail_tags": [
+      "flower petal",
+      "ofrenda",
+      "white guitar",
+      "marigold bridge",
+      "thrown shoe",
+      "spirit animal",
+      "torn photograph",
+      "hairless dog",
+      "shoemaker",
+      "final death",
+      "giant bell",
+      "poisoned drink",
+      "talent show",
+      "gold tooth",
+      "song title",
+      "alebrije",
+      "pepita"
+    ],
+    "detail_sources": [
+      "reddit.com",
+      "tvtropes.org",
+      "screenrant.com",
+      "ranker.com",
+      "medium.com",
+      "brightside.me",
+      "wikipedia.org",
+      "filmaffinity.com"
+    ],
+    "connection": "The flower petals are a key component of the family altar (ofrenda).",
+    "solve_rate": null,
+    "solver_outcome": "solved_2",
+    "solver_guesses": [
+      "Coco"
+    ]
+  },
+  {
+    "id": 54,
+    "title": "Ratatouille",
+    "clues": [
+      "Pulling Hair",
+      "Chef's Hat",
+      "Food Critic"
+    ],
+    "accepts": [],
+    "difficulty": "easy",
+    "genre": "Animated Family Movie",
+    "oscar_winner": true,
+    "researched": true,
+    "detail_tags": [
+      "pulling hair",
+      "chef hat",
+      "food critic",
+      "critic flashback",
+      "rat army",
+      "roller skates",
+      "will",
+      "river chase",
+      "ghost chef",
+      "shotgun",
+      "killer thumb",
+      "rolling pin",
+      "dna test",
+      "lightning strike",
+      "jar prison",
+      "kitchen clogs",
+      "gusteaus",
+      "anyone can cook"
+    ],
+    "detail_sources": [
+      "tvtropes.org",
+      "reddit.com",
+      "youtube.com",
+      "disneystore.com",
+      "walmart.com",
+      "fandom.com",
+      "wikipedia.org",
+      "etsy.com"
+    ],
+    "connection": "The main character hides inside the chef's hat and pulls the human cook's hair to control his movements.",
+    "solve_rate": null,
+    "solver_outcome": "solved_2",
+    "solver_guesses": [
+      "Ratatouille"
+    ]
+  },
+  {
+    "id": 55,
+    "title": "Monsters, Inc.",
+    "clues": [
+      "White Sock",
+      "Scare Report",
+      "Door Vault"
+    ],
+    "accepts": [
+      "monsters inc"
+    ],
+    "difficulty": "medium",
+    "genre": "Animated Family Movie",
+    "oscar_winner": true,
+    "researched": true,
+    "detail_tags": [
+      "white sock",
+      "scare report",
+      "door vault",
+      "scream canister",
+      "snow cone",
+      "sushi restaurant",
+      "scream extractor",
+      "red glasses",
+      "obscured logo",
+      "childs drawing",
+      "simulation room",
+      "flower door",
+      "company play",
+      "boo",
+      "monstropolis",
+      "harryhausens"
+    ],
+    "detail_sources": [
+      "reddit.com",
+      "youtube.com",
+      "5newsonline.com",
+      "fandom.com",
+      "wdwnt.com",
+      "wikipedia.org",
+      "medium.com",
+      "screenrant.com",
+      "disneyfoodblog.com",
+      "yourwdwstore.net",
+      "movie-sounds.org",
+      "disneyphotoblography.com",
+      "scienceleadership.org",
+      "etsy.com",
+      "boggsboard.proboards.com"
+    ],
+    "connection": "The white sock incident interrupts work on the scare floor, a process tracked via scare reports.",
+    "solve_rate": null,
+    "solver_outcome": "solved_2",
+    "solver_guesses": [
+      "Monsters, Inc."
+    ]
+  },
+  {
+    "id": 56,
+    "title": "WALL-E",
+    "clues": [
+      "Videotape",
+      "Musical",
+      "Robot"
+    ],
+    "accepts": [
+      "walle",
+      "wall e"
+    ],
+    "difficulty": "medium",
+    "genre": "Animated Family Movie",
+    "oscar_winner": true,
+    "researched": true,
+    "detail_tags": [
+      "videotape",
+      "musical",
+      "robot",
+      "fire extinguisher",
+      "potted plant",
+      "hoverchair",
+      "trash cube",
+      "cockroach",
+      "cleaning robot",
+      "ships wheel",
+      "corporation",
+      "spork",
+      "lighter",
+      "bubble wrap",
+      "axiom",
+      "buy n large"
+    ],
+    "detail_sources": [
+      "reddit.com",
+      "rottentomatoes.com",
+      "screenrant.com",
+      "tvtropes.org",
+      "imdb.com",
+      "vice.com",
+      "medium.com",
+      "deviantart.com",
+      "slashfilm.com"
+    ],
+    "connection": "The musical is the movie playing on the videotape which the main character repeatedly watches.",
+    "solve_rate": null,
+    "solver_outcome": "solved_3",
+    "solver_guesses": [
+      "Rent",
+      "WALL-E"
+    ]
+  },
+  {
+    "id": 57,
+    "title": "The Incredibles",
+    "clues": [
+      "Missile Launch",
+      "Force Field",
+      "Fashion Designer"
+    ],
+    "accepts": [
+      "incredibles",
+      "the incredibles 2"
+    ],
+    "difficulty": "medium",
+    "genre": "Animated Family Movie",
+    "oscar_winner": true,
+    "researched": true,
+    "detail_tags": [
+      "missile launch",
+      "force field",
+      "fashion designer",
+      "no capes",
+      "super suit",
+      "giant robot",
+      "insurance company",
+      "island lair",
+      "cubicle job",
+      "remote control",
+      "dinner table",
+      "running on water",
+      "monologuing",
+      "relocation program",
+      "jet turbine",
+      "omnidroid",
+      "frozone",
+      "edna mode"
+    ],
+    "detail_sources": [
+      "watchmojo.com",
+      "screenrant.com",
+      "pixarplanet.com",
+      "tvtropes.org",
+      "reddit.com",
+      "funtrivia.com",
+      "pixar.fandom.com",
+      "thefilmagazine.com",
+      "shortlist.com",
+      "youtube.com"
+    ],
+    "connection": "The force field is used to protect the family from the explosion of their plane after it is hit by a missile launch.",
+    "solve_rate": null,
+    "solver_outcome": "solved_3",
+    "solver_guesses": [
+      "Independence Day",
+      "The Incredibles"
+    ]
+  },
+  {
+    "id": 58,
+    "title": "Aladdin",
+    "clues": [
+      "Forbidden Treasure",
+      "Pet Monkey",
+      "Three Wishes"
+    ],
+    "accepts": [],
+    "difficulty": "medium",
+    "genre": "Animated Family Movie",
+    "oscar_winner": true,
+    "researched": true,
+    "detail_tags": [
+      "forbidden treasure",
+      "pet monkey",
+      "three wishes",
+      "magic carpet",
+      "pet tiger",
+      "cave of wonders",
+      "evil vizier",
+      "snake staff",
+      "sliced apple",
+      "black lamp",
+      "prince disguise",
+      "royal parade",
+      "crackerfed parrot",
+      "tiny ponytail",
+      "falling feather"
+    ],
+    "detail_sources": [
+      "reddit.com",
+      "tvtropes.org",
+      "imdb.com",
+      "screenrant.com",
+      "insider.com",
+      "moviefone.com",
+      "disney.fandom.com",
+      "quora.com",
+      "looper.com",
+      "funtrivia.com"
+    ],
+    "connection": "The pet monkey touches the forbidden treasure in the Cave of Wonders, causing it to collapse.",
+    "solve_rate": null,
+    "solver_outcome": "solved_2",
+    "solver_guesses": [
+      "Aladdin"
+    ]
+  },
+  {
+    "id": 59,
+    "title": "Beauty and the Beast",
+    "clues": [
+      "Antlers",
+      "Bar Song",
+      "Library"
+    ],
+    "accepts": [
+      "beauty and the beast 1991",
+      "beauty and the beast 2017"
+    ],
+    "difficulty": "medium",
+    "genre": "Animated Family Movie",
+    "oscar_winner": true,
+    "researched": true,
+    "detail_tags": [
+      "antlers",
+      "bar song",
+      "library",
+      "enchanted rose",
+      "candelabra",
+      "ballgown",
+      "teacup",
+      "clock",
+      "ballroom dance",
+      "magic mirror",
+      "wolf pack",
+      "torch mob",
+      "west wing",
+      "provincial town",
+      "wood chopper",
+      "porridge"
+    ],
+    "detail_sources": [
+      "reddit.com",
+      "tvtropes.org",
+      "nerdsandbeyond.com",
+      "businessinsider.com",
+      "screenrant.com",
+      "thewrap.com",
+      "imdb.com",
+      "d23.com",
+      "disney.fandom.com"
+    ],
+    "connection": "Same object/scene: The antlers are the prominent decoration in the tavern where the bar song is performed.",
+    "solve_rate": null,
+    "solver_outcome": "solved_2",
+    "solver_guesses": [
+      "Beauty and the Beast"
+    ]
+  },
+  {
+    "id": 60,
+    "title": "The Little Mermaid",
+    "clues": [
+      "Pipe",
+      "Fork",
+      "Shipwreck"
+    ],
+    "accepts": [
+      "little mermaid"
+    ],
+    "difficulty": "medium",
+    "genre": "Animated Family Movie",
+    "oscar_winner": true,
+    "researched": true,
+    "detail_tags": [
+      "pipe",
+      "fork",
+      "shipwreck",
+      "sea witch",
+      "trident",
+      "statue",
+      "contract",
+      "stolen voice",
+      "chef",
+      "grotto",
+      "necklace",
+      "rowboat",
+      "eels",
+      "wedding ship",
+      "cauldron"
+    ],
+    "detail_sources": [
+      "reddit.com",
+      "disney.fandom.com",
+      "tvtropes.org",
+      "screenrant.com",
+      "issuu.com",
+      "youtube.com",
+      "britannica.com",
+      "scribd.com",
+      "quora.com",
+      "ottawacitizen.com",
+      "frontrowtr.com",
+      "lemon8-app.com"
+    ],
+    "connection": "The pipe and the fork are two of the human artifacts recovered from a shipwreck and examined by a seagull in the same scene.",
+    "solve_rate": null,
+    "solver_outcome": "solved_2",
+    "solver_guesses": [
+      "The Little Mermaid"
+    ]
+  },
+  {
+    "id": 61,
+    "title": "Mary Poppins",
+    "clues": [
+      "Carousel Horses",
+      "Animated Penguins",
+      "Chimney Sweep"
+    ],
+    "accepts": [],
+    "difficulty": "medium",
+    "genre": "Musical",
+    "oscar_winner": true,
+    "researched": true,
+    "detail_tags": [
+      "carousel horses",
+      "animated penguins",
+      "chimney sweep",
+      "carpet bag",
+      "rooftop dance",
+      "spoonful of sugar",
+      "parrot umbrella",
+      "kite",
+      "bank run",
+      "suffragette sash",
+      "floating tea party",
+      "bird woman",
+      "measuring tape",
+      "rooftop cannon",
+      "ripped letter",
+      "snow globe"
+    ],
+    "detail_sources": [
+      "d23.com",
+      "watchmojo.com",
+      "screenrant.com",
+      "scribd.com",
+      "tvtropes.org",
+      "reddit.com",
+      "medium.com",
+      "dgnomega.com",
+      "thefilmmagazine.com",
+      "laughingplace.com",
+      "wikipedia.org",
+      "ebsco.com",
+      "theweekendfox.com"
+    ],
+    "connection": "Both the carousel horses (which come to life) and the animated penguins appear in the same 'Jolly Holiday' musical sequence.",
+    "solve_rate": null,
+    "solver_outcome": "solved_2",
+    "solver_guesses": [
+      "Mary Poppins"
+    ]
+  },
+  {
+    "id": 62,
+    "title": "The Sound of Music",
+    "clues": [
+      "Capsized Boat",
+      "Curtain Clothes",
+      "Puppet Show"
+    ],
+    "accepts": [
+      "sound of music"
+    ],
+    "difficulty": "medium",
+    "genre": "Musical",
+    "oscar_winner": true,
+    "researched": true,
+    "detail_tags": [
+      "capsized boat",
+      "curtain clothes",
+      "puppet show",
+      "boat whistle",
+      "glass gazebo",
+      "disabled car",
+      "ripped flag",
+      "pinecone",
+      "champagne",
+      "telegram",
+      "folk dance",
+      "music festival",
+      "edelweiss",
+      "mountains",
+      "singing nun"
+    ],
+    "detail_sources": [
+      "tvtropes.org",
+      "reddit.com",
+      "bookperfume.com",
+      "youtube.com",
+      "imdb.com",
+      "remindmagazine.com",
+      "businessinsider.com",
+      "readersdigest.ca",
+      "wikipedia.org",
+      "rottentomatoes.com"
+    ],
+    "connection": "The children are wearing the clothes made from curtains when their boat capsizes.",
+    "solve_rate": null,
+    "solver_outcome": "solved_2",
+    "solver_guesses": [
+      "The Sound of Music"
+    ]
+  },
+  {
+    "id": 63,
+    "title": "Die Hard",
+    "clues": [
+      "Teddy Bear",
+      "Limousine",
+      "Bare Feet"
+    ],
+    "accepts": [],
+    "difficulty": "medium",
+    "genre": "Action Movie",
+    "oscar_winner": false,
+    "researched": true,
+    "detail_tags": [
+      "teddy bear",
+      "limousine",
+      "bare feet",
+      "air vent",
+      "fire hose",
+      "broken glass",
+      "rooftop explosion",
+      "candy bar",
+      "elevator shaft",
+      "santa hat",
+      "snack cake",
+      "office chair",
+      "luxury watch",
+      "walkie talkie",
+      "family photo",
+      "nakatomi plaza",
+      "john mcclane",
+      "hans gruber"
+    ],
+    "detail_sources": [
+      "reddit.com",
+      "tvtropes.org",
+      "imdb.com",
+      "mentalfloss.com",
+      "whatculture.com",
+      "screenrant.com",
+      "denofgeek.com",
+      "fictionuniversity.com",
+      "nextprojection.com",
+      "wikipedia.org"
+    ],
+    "connection": "The protagonist carries the large teddy bear as a gift after arriving at the party in a limousine.",
+    "solve_rate": null,
+    "solver_outcome": "solved_2",
+    "solver_guesses": [
+      "Die Hard"
+    ]
+  },
+  {
+    "id": 64,
+    "title": "Edward Scissorhands",
+    "clues": [
+      "Waterbed",
+      "Pastel Houses",
+      "Ice Sculpture"
+    ],
+    "accepts": [],
+    "difficulty": "medium",
+    "genre": "Fantasy Movie",
+    "oscar_winner": false,
+    "researched": true,
+    "detail_tags": [
+      "waterbed",
+      "pastel houses",
+      "ice sculpture",
+      "topiary garden",
+      "dog grooming",
+      "avocado green",
+      "heart cookie",
+      "shish kebab",
+      "concealing cream",
+      "blonde wig",
+      "gothic mansion",
+      "inventor",
+      "its snowing",
+      "leather suit",
+      "scissor hands"
+    ],
+    "detail_sources": [
+      "reddit.com",
+      "ranker.com",
+      "tvtropes.org",
+      "screenrant.com",
+      "youtube.com",
+      "zannaland.com",
+      "businessinsider.com",
+      "imdb.com",
+      "wikipedia.org",
+      "stanwinstonschool.com"
+    ],
+    "connection": "The waterbed is located in a bedroom inside one of the pastel houses.",
+    "solve_rate": null,
+    "solver_outcome": "solved_2",
+    "solver_guesses": [
+      "Edward Scissorhands"
+    ]
+  },
+  {
+    "id": 65,
+    "title": "Big",
+    "clues": [
+      "Baby Corn",
+      "White Tuxedo",
+      "Wish Granted"
+    ],
+    "accepts": [],
+    "difficulty": "medium",
+    "genre": "Fantasy Movie",
+    "oscar_winner": false,
+    "researched": true,
+    "detail_tags": [
+      "baby corn",
+      "tuxedo",
+      "wish granted",
+      "walking piano",
+      "fortune teller",
+      "bunk bed",
+      "secret handshake",
+      "toy store",
+      "loft apartment",
+      "trampoline",
+      "carnival",
+      "data entry",
+      "toy idea",
+      "string cheese",
+      "robot"
+    ],
+    "detail_sources": [
+      "reddit.com",
+      "youtube.com",
+      "wikipedia.org",
+      "tvtropes.org",
+      "wintertainment.com",
+      "bigpiano.com",
+      "remindmagazine.com",
+      "thepinballcompany.com",
+      "fontsinuse.com",
+      "cracked.com",
+      "mentalfloss.com",
+      "gointothestory.blcklst.com"
+    ],
+    "connection": "At a formal company party, the main character eats baby corn like a regular ear of corn while wearing the white tuxedo.",
+    "solve_rate": null,
+    "solver_outcome": "solved_2",
+    "solver_guesses": [
+      "Big"
+    ]
+  },
+  {
+    "id": 66,
+    "title": "Field of Dreams",
+    "clues": [
+      "Mysterious Voice",
+      "Reclusive Author",
+      "Cornfield"
+    ],
+    "accepts": [
+      "field of dreams"
+    ],
+    "difficulty": "medium",
+    "genre": "Sports Movie",
+    "oscar_winner": false,
+    "researched": true,
+    "detail_tags": [
+      "mysterious voice",
+      "reclusive author",
+      "cornfield",
+      "ghost players",
+      "a catch",
+      "tractor headlights",
+      "hot dog",
+      "book banning",
+      "car headlights",
+      "town doctor",
+      "fenway park",
+      "hitchhiker",
+      "painted grass",
+      "scoreboard",
+      "oldtimey gloves"
+    ],
+    "detail_sources": [
+      "reddit.com",
+      "tvtropes.org",
+      "mlb.com",
+      "fansided.com",
+      "wikipedia.org",
+      "youtube.com",
+      "screenrant.com",
+      "tcm.com",
+      "shortlist.com",
+      "standard.co.uk"
+    ],
+    "connection": "The mysterious voice gives the protagonist a command that leads him to find and recruit the reclusive author.",
+    "solve_rate": null,
+    "solver_outcome": "solved_3",
+    "solver_guesses": [
+      "Stranger than Fiction",
+      "Field of Dreams"
+    ]
+  },
+  {
+    "id": 67,
+    "title": "The Karate Kid",
+    "clues": [
+      "Chopsticks",
+      "Catching Fly",
+      "Karate Tournament"
+    ],
+    "accepts": [
+      "karate kid"
+    ],
+    "difficulty": "medium",
+    "genre": "Sports Movie",
+    "oscar_winner": false,
+    "researched": true,
+    "detail_tags": [
+      "chopsticks",
+      "catching fly",
+      "karate tournament",
+      "wax car",
+      "sanding deck",
+      "painting fence",
+      "crane kick",
+      "shower costume",
+      "skeleton fight",
+      "headband",
+      "leg sweep",
+      "yellow car",
+      "healing hands",
+      "bonsai tree",
+      "cobra kai",
+      "spaghetti shirt"
+    ],
+    "detail_sources": [
+      "tvtropes.org",
+      "reddit.com",
+      "youtube.com",
+      "heyu.com",
+      "movieweb.com",
+      "imdb.com",
+      "karatekid.fandom.com"
+    ],
+    "connection": "The chopsticks are used in a training exercise to catch a fly.",
+    "solve_rate": null,
+    "solver_outcome": "solved_2",
+    "solver_guesses": [
+      "The Karate Kid"
+    ]
+  },
+  {
+    "id": 68,
+    "title": "A Christmas Story",
+    "clues": [
+      "Snowsuit",
+      "Santa",
+      "Flagpole"
+    ],
+    "accepts": [
+      "christmas story"
+    ],
+    "difficulty": "medium",
+    "genre": "Comedy",
+    "oscar_winner": false,
+    "researched": true,
+    "detail_tags": [
+      "snowsuit",
+      "department store santa",
+      "flagpole",
+      "leg lamp",
+      "bunny suit",
+      "bb gun",
+      "decoder pin",
+      "bar of soap",
+      "coonskin cap",
+      "dogs",
+      "chinese restaurant",
+      "furnace",
+      "broken glasses",
+      "chewing tobacco",
+      "bowling ball"
+    ],
+    "detail_sources": [
+      "thoughtcatalog.com",
+      "reddit.com",
+      "goretro.com",
+      "tvtropes.org",
+      "halloweencostumes.com",
+      "advancedgraphics.com",
+      "disneyfacts.com",
+      "dvdtalk.com",
+      "sonic-cinema.com",
+      "hallmarkornaments.com",
+      "odysseyonline.com",
+      "yourtango.com",
+      "businessinsider.com",
+      "madisonsavenue.com",
+      "healthhappyimpactful.com",
+      "etsy.com",
+      "imdb.com"
+    ],
+    "connection": "The younger brother is bundled in a puffy snowsuit during the family's visit to see the department store Santa.",
+    "solve_rate": null,
+    "solver_outcome": "solved_2",
+    "solver_guesses": [
+      "A Christmas Story"
+    ]
+  },
+  {
+    "id": 69,
+    "title": "It's a Wonderful Life",
+    "clues": [
+      "Bank Run",
+      "Honeymoon Fund",
+      "Guardian Angel"
+    ],
+    "accepts": [
+      "wonderful life"
+    ],
+    "difficulty": "medium",
+    "genre": "Family Movie",
+    "oscar_winner": false,
+    "researched": true,
+    "detail_tags": [
+      "bank run",
+      "honeymoon fund",
+      "guardian angel",
+      "flower petals",
+      "ringing bell",
+      "alternate reality",
+      "retractable floor",
+      "bridge",
+      "lost money",
+      "deaf ear",
+      "lassoing moon",
+      "drafty house",
+      "savings and loan",
+      "bedford falls",
+      "pottersville"
+    ],
+    "detail_sources": [
+      "reddit.com",
+      "parade.com",
+      "tvtropes.org",
+      "screenrant.com",
+      "sfpl.bibliocommons.com",
+      "medium.com",
+      "filmsite.org",
+      "wikipedia.org",
+      "classicmoviehub.com",
+      "godtube.com"
+    ],
+    "connection": "The honeymoon fund is used to pay depositors during the bank run at the Building & Loan.",
+    "solve_rate": null,
+    "solver_outcome": "solved_2",
+    "solver_guesses": [
+      "It's a Wonderful Life"
+    ]
+  },
+  {
+    "id": 70,
+    "title": "Saving Private Ryan",
+    "clues": [
+      "Wrong Person",
+      "Dog Tags",
+      "School Teacher"
+    ],
+    "accepts": [
+      "saving private ryan"
+    ],
+    "difficulty": "medium",
+    "genre": "War Movie",
+    "oscar_winner": true,
+    "researched": true,
+    "detail_tags": [
+      "wrong person",
+      "dog tags",
+      "school teacher",
+      "shaking hand",
+      "knife fight",
+      "sticky bomb",
+      "bell tower",
+      "sniper",
+      "pistol",
+      "letter",
+      "prisoner",
+      "bixby letter",
+      "phonograph record",
+      "beach landing"
+    ],
+    "detail_sources": [
+      "cbr.com",
+      "tvtropes.org",
+      "reddit.com",
+      "history.com",
+      "imgur.com",
+      "watchmore.com",
+      "imdb.com",
+      "youtube.com"
+    ],
+    "connection": "The dog tags are the physical object that reveals the soldiers have found the wrong person in a key scene.",
+    "solve_rate": null,
+    "solver_outcome": "solved_2",
+    "solver_guesses": [
+      "Saving Private Ryan"
+    ]
+  },
+  {
+    "id": 71,
+    "title": "Schindler's List",
+    "clues": [
+      "Party Pin",
+      "Accountant's Glasses",
+      "Factory"
+    ],
+    "accepts": [
+      "schindlers list"
+    ],
+    "difficulty": "medium",
+    "genre": "Drama",
+    "oscar_winner": true,
+    "researched": true,
+    "detail_tags": [
+      "pin",
+      "glasses",
+      "factory",
+      "red coat",
+      "list",
+      "gold ring",
+      "candle",
+      "gravestone",
+      "rifle",
+      "stones",
+      "luggage",
+      "train",
+      "hinges",
+      "water hose",
+      "audition"
+    ],
+    "detail_sources": [
+      "reddit.com",
+      "imdb.com",
+      "wikipedia.org",
+      "sparknotes.com",
+      "medium.com",
+      "tvtropes.org",
+      "quora.com",
+      "go-into-the-story.com",
+      "audible.com",
+      "rrauction.com",
+      "boxofficebuz.com",
+      "spokesman.com",
+      "christies.com",
+      "yourprops.com",
+      "britannica.com"
+    ],
+    "connection": "The pin is worn by Oskar Schindler and the glasses are worn by Itzhak Stern; their on-screen relationship is the core of the film.",
+    "solve_rate": null,
+    "solver_outcome": "solved_3",
+    "solver_guesses": [
+      "Ghostbusters",
+      "Schindler's List"
+    ]
+  },
+  {
+    "id": 72,
+    "title": "The Shawshank Redemption",
+    "clues": [
+      "Pet Crow",
+      "Prison Library",
+      "Opera Music"
+    ],
+    "accepts": [
+      "shawshank"
+    ],
+    "difficulty": "medium",
+    "genre": "Drama",
+    "oscar_winner": false,
+    "researched": true,
+    "detail_tags": [
+      "pet crow",
+      "prison library",
+      "opera music",
+      "rooftop beer",
+      "rock hammer",
+      "sewage pipe",
+      "pinup poster",
+      "pacific ocean",
+      "hollowed bible",
+      "zihuatanejo",
+      "chess set",
+      "parole stamp",
+      "polished shoes",
+      "harmonica",
+      "chocolate syrup"
+    ],
+    "detail_sources": [
+      "reddit.com",
+      "tvtropes.org",
+      "watchmojo.com",
+      "pastfactory.com",
+      "giff.com",
+      "giantfreakinrobot.com",
+      "whatculture.com",
+      "imdb.com"
+    ],
+    "connection": "The pet crow lives with its elderly owner, Brooks, who works in the prison library.",
+    "solve_rate": null,
+    "solver_outcome": "solved_2",
+    "solver_guesses": [
+      "The Shawshank Redemption"
+    ]
+  },
+  {
+    "id": 73,
+    "title": "The Green Mile",
+    "clues": [
+      "Thread Spool",
+      "Pet Mouse",
+      "Healing Touch"
+    ],
+    "accepts": [
+      "green mile"
+    ],
+    "difficulty": "medium",
+    "genre": "Drama",
+    "oscar_winner": false,
+    "researched": true,
+    "detail_tags": [
+      "thread spool",
+      "pet mouse",
+      "healing touch",
+      "electric chair",
+      "botched execution",
+      "expelled swarm",
+      "dry sponge",
+      "fear of the dark",
+      "urinary infection",
+      "long life",
+      "cigar box",
+      "cornbread",
+      "nursing home",
+      "movie projector",
+      "death row"
+    ],
+    "detail_sources": [
+      "reddit.com",
+      "tvtropes.org",
+      "soapcentral.com",
+      "yourprops.com",
+      "imdb.com",
+      "wikipedia.org",
+      "propstore.com",
+      "youtube.com",
+      "kinorium.com",
+      "quora.com",
+      "rottentomatoes.com",
+      "ha.com"
+    ],
+    "connection": "The pet mouse (Mr. Jingles) plays with the thread spool.",
+    "solve_rate": null,
+    "solver_outcome": "solved_2",
+    "solver_guesses": [
+      "The Green Mile"
+    ]
+  },
+  {
+    "id": 74,
+    "title": "Braveheart",
+    "clues": [
+      "Charging Horses",
+      "Long Pikes",
+      "Mooning"
+    ],
+    "accepts": [],
+    "difficulty": "medium",
+    "genre": "War Movie",
+    "oscar_winner": true,
+    "researched": true,
+    "detail_tags": [
+      "charging horses",
+      "long pikes",
+      "mooning",
+      "blue face paint",
+      "purple thistle",
+      "final word",
+      "claymore",
+      "thrown sword",
+      "thrown from window",
+      "hanged negotiators",
+      "secret wedding",
+      "leper",
+      "prima nocta",
+      "war hammer"
+    ],
+    "detail_sources": [
+      "reddit.com",
+      "tvtropes.org",
+      "bulletproofaction.com",
+      "mentalfloss.com",
+      "historyvscreative.com",
+      "youtube.com",
+      "theoscarbuzz.com",
+      "imdb.com",
+      "britannica.com",
+      "erepublik.com",
+      "yourprops.com",
+      "nate-d-sanders.com"
+    ],
+    "connection": "The long pikes are raised from the ground to stop the charging horses in a famous battle scene.",
+    "solve_rate": null,
+    "solver_outcome": "solved_2",
+    "solver_guesses": [
+      "Braveheart"
+    ]
+  },
+  {
+    "id": 75,
+    "title": "The Notebook",
+    "clues": [
+      "Swans",
+      "Rowboat",
+      "White House"
+    ],
+    "accepts": [
+      "notebook"
+    ],
+    "difficulty": "easy",
+    "genre": "Drama",
+    "oscar_winner": false,
+    "researched": true,
+    "detail_tags": [
+      "swans",
+      "rowboat",
+      "white house",
+      "rain kiss",
+      "hidden letters",
+      "ferris wheel",
+      "journal",
+      "traffic light",
+      "nursing home",
+      "street dancing",
+      "dying together",
+      "blue dress",
+      "handmade table",
+      "contact lenses",
+      "pearl necklace"
+    ],
+    "detail_sources": [
+      "time.com",
+      "bustle.com",
+      "tvtropes.org",
+      "reddit.com",
+      "movieweb.com",
+      "youtube.com",
+      "all-the-tropes.org",
+      "insider.com",
+      "neonunfiltered.com",
+      "lemon8-app.com",
+      "scarymommy.com",
+      "parade.com",
+      "wikipedia.org",
+      "homework.study.com",
+      "always-the-notebook.proboards.com",
+      "stellar.ie",
+      "entertainment.ie"
+    ],
+    "connection": "The characters are in the rowboat on a lake filled with swans in one of the film's most famous scenes.",
+    "solve_rate": null,
+    "solver_outcome": "solved_2",
+    "solver_guesses": [
+      "The Notebook"
+    ]
+  },
+  {
+    "id": 76,
+    "title": "La La Land",
+    "clues": [
+      "Car Horn",
+      "Traffic Jam",
+      "Planetarium"
+    ],
+    "accepts": [
+      "lala land"
+    ],
+    "difficulty": "medium",
+    "genre": "Musical",
+    "oscar_winner": true,
+    "researched": true,
+    "detail_tags": [
+      "car horn",
+      "traffic jam",
+      "planetarium",
+      "alternate reality",
+      "jazz club",
+      "city of stars",
+      "horn melody",
+      "yellow dress",
+      "cover band",
+      "pool party",
+      "napkin logo",
+      "sebs",
+      "onewoman show",
+      "street lamps",
+      "barista",
+      "twotone shoes",
+      "projector"
+    ],
+    "detail_sources": [
+      "reddit.com",
+      "youtube.com",
+      "tvtropes.org",
+      "wikipedia.org",
+      "forbes.com",
+      "screenrant.com",
+      "gradesaver.com",
+      "triviacreator.com",
+      "bluetowelproductions.com",
+      "filmandfurniture.com"
+    ],
+    "connection": "The car horn is honked by one protagonist at the other during the opening traffic jam scene.",
+    "solve_rate": null,
+    "solver_outcome": "solved_3",
+    "solver_guesses": [
+      "Falling Down",
+      "La La Land"
+    ]
+  },
+  {
+    "id": 77,
+    "title": "The Hangover",
+    "clues": [
+      "Satchel",
+      "Casino Chips",
+      "Tiger"
+    ],
+    "accepts": [
+      "hangover"
+    ],
+    "difficulty": "medium",
+    "genre": "Comedy",
+    "oscar_winner": false,
+    "researched": true,
+    "detail_tags": [
+      "satchel",
+      "casino chips",
+      "tiger",
+      "missing tooth",
+      "baby",
+      "groom on roof",
+      "police car",
+      "boxer",
+      "man in trunk",
+      "card counting",
+      "endcredits photos",
+      "chapel wedding",
+      "rooftop",
+      "stun gun",
+      "convertible",
+      "wolfpack",
+      "air drumming",
+      "hospital bracelet"
+    ],
+    "detail_sources": [
+      "screenrant.com",
+      "looper.com",
+      "reddit.com",
+      "tvtropes.org",
+      "heyugys.com",
+      "youtube.com",
+      "yardbarker.com",
+      "thescorecardreview.com",
+      "grokipedia.com",
+      "ranker.com",
+      "yourprops.com",
+      "wordpress.com",
+      "funtrivia.com",
+      "allthetropes.org",
+      "rottentomatoes.com",
+      "wikipedia.org"
+    ],
+    "connection": "A character carries the stolen casino chips inside his satchel.",
+    "solve_rate": null,
+    "solver_outcome": "solved_2",
+    "solver_guesses": [
+      "The Hangover"
+    ]
+  },
+  {
+    "id": 78,
+    "title": "Mean Girls",
+    "clues": [
+      "Candy Canes",
+      "Talent Show",
+      "Wearing Pink"
+    ],
+    "accepts": [
+      "mean girls"
+    ],
+    "difficulty": "medium",
+    "genre": "Comedy",
+    "oscar_winner": false,
+    "researched": true,
+    "detail_tags": [
+      "candy cane grams",
+      "talent show",
+      "wearing pink",
+      "burn book",
+      "hit by bus",
+      "cafeteria map",
+      "math competition",
+      "cheese fries",
+      "threeway call",
+      "halloween costume",
+      "pink sweatsuit",
+      "toaster pastry",
+      "broken tiara",
+      "protein bars",
+      "foot cream"
+    ],
+    "detail_sources": [
+      "reddit.com",
+      "fandom.com",
+      "vanilla-underground.com",
+      "collider.com",
+      "screencrant.com",
+      "etsy.com",
+      "pluggedin.com",
+      "depauw.edu",
+      "act-1.org",
+      "theodysseyonline.com",
+      "youtube.com",
+      "ccwomen.co"
+    ],
+    "connection": "Candy canes are delivered as grams to students during the school's holiday talent show.",
+    "solve_rate": null,
+    "solver_outcome": "solved_2",
+    "solver_guesses": [
+      "Mean Girls"
+    ]
+  },
+  {
+    "id": 79,
+    "title": "Clueless",
+    "clues": [
+      "Report Card",
+      "Matchmaking",
+      "Plaid Suit"
+    ],
+    "accepts": [],
+    "difficulty": "easy",
+    "genre": "Romantic Comedy",
+    "oscar_winner": false,
+    "researched": true,
+    "detail_tags": [
+      "report card",
+      "matchmaking",
+      "plaid suit",
+      "virtual closet",
+      "freeway driving",
+      "student makeover",
+      "driving test",
+      "fluffy pen",
+      "stepbrother",
+      "designer dress",
+      "house party",
+      "gym class",
+      "big hat",
+      "charity drive",
+      "fountain",
+      "catchphrase",
+      "protagonist name"
+    ],
+    "detail_sources": [
+      "collider.com",
+      "medium.com",
+      "reddit.com",
+      "screenrant.com",
+      "seventeen.com",
+      "theyoungfolks.com",
+      "tvtropes.org",
+      "wikipedia.org",
+      "acmi.net.au",
+      "imdb.com",
+      "buzzfeed.com"
+    ],
+    "connection": "The protagonist begins matchmaking her teachers specifically to improve the grades on her report card.",
+    "solve_rate": null,
+    "solver_outcome": "solved_2",
+    "solver_guesses": [
+      "Clueless"
+    ]
+  },
+  {
+    "id": 80,
+    "title": "Legally Blonde",
+    "clues": [
+      "Sorority House",
+      "Admissions Video",
+      "Chihuahua"
+    ],
+    "accepts": [
+      "legally blonde"
+    ],
+    "difficulty": "medium",
+    "genre": "Comedy",
+    "oscar_winner": false,
+    "researched": true,
+    "detail_tags": [
+      "sorority house",
+      "admissions video",
+      "chihuahua",
+      "flirting move",
+      "scented paper",
+      "perm",
+      "bunny costume",
+      "laptop",
+      "nail salon",
+      "alibi",
+      "designer shoes",
+      "toilet paper",
+      "study montage",
+      "dog custody",
+      "graduation speech",
+      "pink suit"
+    ],
+    "detail_sources": [
+      "watchmojo.com",
+      "reddit.com",
+      "tvtropes.org",
+      "huffpost.com",
+      "scribd.com",
+      "celebscecrets.com",
+      "youtube.com",
+      "mentalfloss.com",
+      "odysseyonline.com",
+      "wikipedia.org",
+      "vanillaunderground.com",
+      "yardbarker.com"
+    ],
+    "connection": "The admissions video is filmed, in part, at the sorority house.",
+    "solve_rate": null,
+    "solver_outcome": "solved_2",
+    "solver_guesses": [
+      "Legally Blonde"
+    ]
+  },
+  {
+    "id": 81,
+    "title": "Moana",
+    "clues": [
+      "Pet Pig",
+      "Rooster",
+      "Living Ocean"
+    ],
+    "accepts": [],
+    "difficulty": "easy",
+    "genre": "Animated Family Movie",
+    "oscar_winner": false,
+    "researched": true,
+    "detail_tags": [
+      "pet pig",
+      "rooster",
+      "living ocean",
+      "living tattoo",
+      "manta ray",
+      "coconut pirate",
+      "ancestor boat",
+      "giant crab",
+      "star navigation",
+      "stone stack",
+      "glowing monster",
+      "parted ocean",
+      "glowing stone",
+      "magical fish hook",
+      "lava monster"
+    ],
+    "detail_sources": [
+      "reddit.com",
+      "tvtropes.org",
+      "screenrant.com",
+      "weliveentertainment.com",
+      "funtrivia.com",
+      "youtube.com",
+      "disney.fandom.com",
+      "collider.com",
+      "looper.com",
+      "disneyonice.com",
+      "lemon8-app.com",
+      "moana.fandom.com",
+      "etsy.com",
+      "aliexpress.com"
+    ],
+    "connection": "The pig and the rooster are the two main animal companions in the film.",
+    "solve_rate": null,
+    "solver_outcome": "solved_2",
+    "solver_guesses": [
+      "Moana"
+    ]
+  },
+  {
+    "id": 82,
+    "title": "Tangled",
+    "clues": [
+      "Leather Satchel",
+      "Stolen Tiara",
+      "Pet Chameleon"
+    ],
+    "accepts": [],
+    "difficulty": "medium",
+    "genre": "Animated Family Movie",
+    "oscar_winner": false,
+    "researched": true,
+    "detail_tags": [
+      "leather satchel",
+      "stolen tiara",
+      "pet chameleon",
+      "frying pan",
+      "floating lanterns",
+      "palace horse",
+      "pub",
+      "magic flower",
+      "healing hair",
+      "hidden tower",
+      "royal crest",
+      "wall painting",
+      "thugs dream",
+      "kingdom dance",
+      "hook hand",
+      "concert pianist",
+      "healing tear"
+    ],
+    "detail_sources": [
+      "screenrant.com",
+      "youtube.com",
+      "reddit.com",
+      "tvtropes.org",
+      "fandom.com",
+      "theodysseyonline.com",
+      "disneytidbits.com",
+      "ipl.org",
+      "wordpress.com",
+      "disneyartmain.com",
+      "etsy.com",
+      "listium.com",
+      "proboards.com",
+      "chipandco.com",
+      "halloweencostumes.com",
+      "darkknightarmoury.com",
+      "fandomwire.com",
+      "michaelrasbury.com",
+      "the-tree-from-the-forest.blogspot.com",
+      "wikipedia.org",
+      "quora.com"
+    ],
+    "connection": "The stolen tiara is hidden inside the leather satchel.",
+    "solve_rate": null,
+    "solver_outcome": "solved_2",
+    "solver_guesses": [
+      "Tangled"
+    ]
+  },
+  {
+    "id": 83,
+    "title": "Despicable Me",
+    "clues": [
+      "Amusement Park",
+      "Unicorn",
+      "Shrink Ray"
+    ],
+    "accepts": [
+      "despicable me"
+    ],
+    "difficulty": "medium",
+    "genre": "Animated Family Movie",
+    "oscar_winner": false,
+    "researched": true,
+    "detail_tags": [
+      "amusement park",
+      "unicorn",
+      "shrink ray",
+      "stolen moon",
+      "cookie robot",
+      "ballet recital",
+      "stolen pyramid",
+      "freeze ray",
+      "orphanage",
+      "piranha gun",
+      "bank",
+      "kittens",
+      "pajamas",
+      "minions",
+      "vector"
+    ],
+    "detail_sources": [
+      "reddit.com",
+      "tvtropes.org",
+      "watchmojo.com",
+      "despicableme.fandom.com",
+      "wikipedia.org",
+      "her.ie",
+      "funtrivia.com"
+    ],
+    "connection": "The unicorn is a stuffed animal won at a carnival game in the amusement park.",
+    "solve_rate": null,
+    "solver_outcome": "solved_3",
+    "solver_guesses": [
+      "Blade Runner",
+      "Despicable Me"
+    ]
+  },
+  {
+    "id": 84,
+    "title": "Kung Fu Panda",
+    "clues": [
+      "Flower Petals",
+      "Peach Tree",
+      "Noodle Soup"
+    ],
+    "accepts": [
+      "kung fu panda"
+    ],
+    "difficulty": "medium",
+    "genre": "Animated Family Movie",
+    "oscar_winner": false,
+    "researched": true,
+    "detail_tags": [
+      "flower petals",
+      "peach tree",
+      "noodle soup",
+      "blank scroll",
+      "dumpling",
+      "finger hold",
+      "feather",
+      "fireworks",
+      "secret ingredient",
+      "turtle",
+      "acupuncture",
+      "rope bridge",
+      "stone tortoise",
+      "staff",
+      "wok"
+    ],
+    "detail_sources": [
+      "reddit.com",
+      "ranker.com",
+      "tvtropes.org",
+      "thechinabeat.org",
+      "youtube.com",
+      "collider.com",
+      "fandom.com",
+      "watchmojo.com",
+      "wikipedia.org"
+    ],
+    "connection": "A character dissolves into flower petals while meditating under the peach tree.",
+    "solve_rate": null,
+    "solver_outcome": "solved_2",
+    "solver_guesses": [
+      "Kung Fu Panda"
+    ]
+  },
+  {
+    "id": 85,
+    "title": "How to Train Your Dragon",
+    "clues": [
+      "Charcoal Drawing",
+      "Prosthetic Tail",
+      "Viking Helmet"
+    ],
+    "accepts": [
+      "train your dragon",
+      "httymd"
+    ],
+    "difficulty": "medium",
+    "genre": "Animated Family Movie",
+    "oscar_winner": false,
+    "researched": true,
+    "detail_tags": [
+      "charcoal drawing",
+      "prosthetic tail",
+      "viking helmet",
+      "shared fish",
+      "lost leg",
+      "dragon manual",
+      "flight suit",
+      "training arena",
+      "eel basket",
+      "sheep catapult",
+      "blacksmith",
+      "chin scar",
+      "night fury",
+      "toothless",
+      "isle of berk"
+    ],
+    "detail_sources": [
+      "reddit.com",
+      "tvtropes.org",
+      "cbr.com",
+      "mused.org",
+      "watchmojo.com",
+      "asteroidg.com",
+      "fandom.com",
+      "imdb.com",
+      "screenrant.com",
+      "kcstudio.com",
+      "wikipedia.org"
+    ],
+    "connection": "The main character makes charcoal drawings to design the prosthetic tail for his companion.",
+    "solve_rate": null,
+    "solver_outcome": "solved_2",
+    "solver_guesses": [
+      "How to Train Your Dragon"
+    ]
+  },
+  {
+    "id": 86,
+    "title": "Spirited Away",
+    "clues": [
+      "Gold",
+      "Spirit",
+      "Train"
+    ],
+    "accepts": [
+      "spirited away",
+      "sen to chihiro no kamikakushi"
+    ],
+    "difficulty": "medium",
+    "genre": "Animated Family Movie",
+    "oscar_winner": true,
+    "researched": true,
+    "detail_tags": [
+      "gold",
+      "spirit",
+      "train",
+      "bathhouse",
+      "pigs",
+      "soot sprites",
+      "dragon",
+      "contract",
+      "radish",
+      "boiler room",
+      "baby",
+      "pollution",
+      "dumpling",
+      "tokens",
+      "lantern",
+      "paper birds",
+      "hairband"
+    ],
+    "detail_sources": [
+      "reddit.com",
+      "wikipedia.org",
+      "imdb.com",
+      "screenrant.com",
+      "cbr.com",
+      "academymuseum.org",
+      "ghibli.fandom.com",
+      "britannica.com",
+      "thoughtcatalog.com",
+      "moviemezzanine.com",
+      "thefilmmagazine.com",
+      "etsy.com",
+      "trendhunter.com"
+    ],
+    "connection": "The spirit magically creates gold nuggets to tempt the other characters.",
+    "solve_rate": null,
+    "solver_outcome": "solved_3",
+    "solver_guesses": [
+      "The Shining",
+      "Spirited Away"
+    ]
+  },
+  {
+    "id": 87,
+    "title": "My Neighbor Totoro",
+    "clues": [
+      "Umbrella",
+      "Bus Stop",
+      "Giant Tree"
+    ],
+    "accepts": [
+      "totoro",
+      "tonari no totoro"
+    ],
+    "difficulty": "medium",
+    "genre": "Animated Family Movie",
+    "oscar_winner": false,
+    "researched": true,
+    "detail_tags": [
+      "umbrella",
+      "bus stop",
+      "tree",
+      "cat bus",
+      "forest spirit",
+      "acorn",
+      "soot sprites",
+      "corn",
+      "house",
+      "truck",
+      "public bath",
+      "shrine",
+      "spinning top",
+      "hospital",
+      "pillar",
+      "water pump",
+      "bento box"
+    ],
+    "detail_sources": [
+      "cbr.com",
+      "reddit.com",
+      "wix.com",
+      "tvtropes.org",
+      "kohadventures.com",
+      "screenrant.com",
+      "mentalfloss.com",
+      "deviantart.com",
+      "mymodernmet.com"
+    ],
+    "connection": "In the film's most iconic scene, one character offers another the umbrella while they wait together at the bus stop in the rain.",
+    "solve_rate": null,
+    "solver_outcome": "solved_2",
+    "solver_guesses": [
+      "My Neighbor Totoro"
+    ]
+  },
+  {
+    "id": 88,
+    "title": "The Sandlot",
+    "clues": [
+      "Fake Drowning",
+      "Lifeguard",
+      "Junkyard Dog"
+    ],
+    "accepts": [
+      "sandlot"
+    ],
+    "difficulty": "medium",
+    "genre": "Sports Movie",
+    "oscar_winner": false,
+    "researched": true,
+    "detail_tags": [
+      "fake drowning",
+      "lifeguard",
+      "junkyard dog",
+      "signed baseball",
+      "glasses",
+      "fireworks",
+      "chewing tobacco",
+      "treehouse",
+      "sneakers",
+      "smores",
+      "pickle",
+      "erector set",
+      "rival team",
+      "the beast",
+      "wendy peffercorn"
+    ],
+    "detail_sources": [
+      "cinemablend.com",
+      "reddit.com",
+      "theodysseyonline.com",
+      "substack.com",
+      "tvtropes.org",
+      "slugger.com",
+      "lemon8.com",
+      "youtube.com",
+      "nowverybad.com",
+      "ranker.com"
+    ],
+    "connection": "A character fakes drowning to get mouth-to-mouth resuscitation from the lifeguard he has a crush on.",
+    "solve_rate": null,
+    "solver_outcome": "solved_2",
+    "solver_guesses": [
+      "The Sandlot"
+    ]
+  },
+  {
+    "id": 89,
+    "title": "Stand By Me",
+    "clues": [
+      "Train Tracks",
+      "Railroad Bridge",
+      "Leeches"
+    ],
+    "accepts": [
+      "stand by me",
+      "the body"
+    ],
+    "difficulty": "medium",
+    "genre": "Drama",
+    "oscar_winner": false,
+    "researched": true,
+    "detail_tags": [
+      "train tracks",
+      "railroad bridge",
+      "leeches",
+      "pie eating contest",
+      "junkyard dog",
+      "baseball cap",
+      "buried pennies",
+      "loaded gun",
+      "milk money",
+      "deer",
+      "comb",
+      "switchblade",
+      "cherry pez",
+      "dead body",
+      "castle rock"
+    ],
+    "detail_sources": [
+      "reddit.com",
+      "tvtropes.org",
+      "mentalfloss.com",
+      "imdb.com",
+      "geektyrant.com",
+      "moviefone.com",
+      "tcm.com",
+      "wikipedia.org",
+      "youtube.com"
+    ],
+    "connection": "The railroad bridge is a specific, perilous section of the train tracks the main characters are following on their journey.",
+    "solve_rate": null,
+    "solver_outcome": "solved_2",
+    "solver_guesses": [
+      "Stand by Me"
+    ]
+  },
+  {
+    "id": 90,
+    "title": "Gremlins",
+    "clues": [
+      "Gingerbread Men",
+      "Juicer",
+      "Cocoon"
+    ],
+    "accepts": [],
+    "difficulty": "medium",
+    "genre": "Horror Movie",
+    "oscar_winner": false,
+    "researched": true,
+    "detail_tags": [
+      "gingerbread man",
+      "juicer",
+      "cocoon",
+      "kitchen blender",
+      "microwave",
+      "stairlift",
+      "santa",
+      "movie theater",
+      "poker",
+      "carolers",
+      "camera",
+      "three rules",
+      "department store",
+      "water fountain",
+      "ashtray",
+      "gizmo",
+      "stripe"
+    ],
+    "detail_sources": [
+      "bloody-disgusting.com",
+      "youtube.com",
+      "reddit.com",
+      "tvtropes.org",
+      "gremlins.fandom.com",
+      "slashfilm.com",
+      "screenrant.com",
+      "vhsrevival.com",
+      "wikipedia.org",
+      "thefilmaddict.com",
+      "hobartpulp.com",
+      "medium.com",
+      "anchoredprops.com",
+      "shmoop.com",
+      "uknowledge.uky.edu"
+    ],
+    "connection": "Both are items in the kitchen during the scene where the protagonist's mother fights the creatures.",
+    "solve_rate": null,
+    "breadth_flag": [
+      "Cocoon"
+    ]
+  },
+  {
+    "id": 91,
+    "title": "Beetlejuice",
+    "clues": [
+      "Town Model",
+      "Sandworms",
+      "Waiting Room"
+    ],
+    "accepts": [
+      "beetle juice"
+    ],
+    "difficulty": "medium",
+    "genre": "Comedy",
+    "oscar_winner": true,
+    "researched": true,
+    "detail_tags": [
+      "town model",
+      "sandworm",
+      "waiting room",
+      "dinner party",
+      "handbook",
+      "shrunken head",
+      "calypso music",
+      "wedding",
+      "exorcist",
+      "name",
+      "sculpture",
+      "sheet ghost",
+      "caseworker",
+      "covered bridge",
+      "carousel"
+    ],
+    "detail_sources": [
+      "reddit.com",
+      "tvtropes.org",
+      "imdb.com",
+      "wikipedia.org",
+      "youtube.com",
+      "spirithalloween.com",
+      "neatorama.com",
+      "tomspinadesigns.com",
+      "screencrush.com",
+      "curious-travel.com",
+      "screenrant.com",
+      "filmaffinity.com"
+    ],
+    "connection": "The sandworms are encountered in the strange desert dimension that is accessed via the attic's town model.",
+    "solve_rate": null,
+    "solver_outcome": "solved_2",
+    "solver_guesses": [
+      "Beetlejuice"
+    ]
+  },
+  {
+    "id": 92,
+    "title": "Hocus Pocus",
+    "clues": [
+      "Human Eye",
+      "Spellbook",
+      "Vacuum Cleaner"
+    ],
+    "accepts": [
+      "hocus pocus"
+    ],
+    "difficulty": "medium",
+    "genre": "Family Movie",
+    "oscar_winner": false,
+    "researched": true,
+    "detail_tags": [
+      "human eye",
+      "spellbook",
+      "vacuum cleaner",
+      "talking cat",
+      "black candle",
+      "musical number",
+      "friendly zombie",
+      "caged bullies",
+      "buck teeth",
+      "cauldron",
+      "burning salt",
+      "stolen shoes",
+      "fake cop",
+      "sewn mouth",
+      "thackery binx"
+    ],
+    "detail_sources": [
+      "reddit.com",
+      "youtube.com",
+      "d23.com",
+      "wikipedia.org",
+      "filmaffinity.com",
+      "latimes.com",
+      "flixist.com",
+      "the-declaration.org"
+    ],
+    "connection": "The human eye is on the cover of the spellbook.",
+    "solve_rate": null,
+    "solver_outcome": "solved_2",
+    "solver_guesses": [
+      "Hocus Pocus"
+    ]
+  },
+  {
+    "id": 93,
+    "title": "The Nightmare Before Christmas",
+    "clues": [
+      "Shrunken Head",
+      "Town Meeting",
+      "Scientific Formula"
+    ],
+    "accepts": [
+      "nightmare before christmas"
+    ],
+    "difficulty": "medium",
+    "genre": "Animated Family Movie",
+    "oscar_winner": false,
+    "researched": true,
+    "detail_tags": [
+      "shrunken head",
+      "town meeting",
+      "scientific formula",
+      "spiral hill",
+      "tree doors",
+      "ghost dog",
+      "coffin sleigh",
+      "twofaced mayor",
+      "deadly nightshade",
+      "detachable limbs",
+      "walking bathtub",
+      "skeleton reindeer",
+      "maneating wreath",
+      "gambling villain",
+      "kidnapping",
+      "glowing nose",
+      "snake dice",
+      "spider bowtie"
+    ],
+    "detail_sources": [
+      "reddit.com",
+      "businessinsider.com",
+      "ranker.com",
+      "tvtropes.org",
+      "jasonsmovieblog.com",
+      "filmaffinity.com",
+      "wikipedia.org",
+      "yardbarker.com",
+      "spinningcarousel.co",
+      "imdb.com"
+    ],
+    "connection": "A character with a shrunken head is an attendee at the town meeting.",
+    "solve_rate": null,
+    "solver_outcome": "solved_3",
+    "solver_guesses": [
+      "Beetlejuice",
+      "The Nightmare Before Christmas"
+    ]
+  },
+  {
+    "id": 94,
+    "title": "Babe",
+    "clues": [
+      "Alarm Clock",
+      "Duck Rooster",
+      "Jig"
+    ],
+    "accepts": [],
+    "difficulty": "medium",
+    "genre": "Family Movie",
+    "oscar_winner": true,
+    "researched": true,
+    "detail_tags": [
+      "alarm clock",
+      "duck rooster",
+      "jig",
+      "secret password",
+      "singing mice",
+      "weight guessing",
+      "sheepdog trials",
+      "dollhouse",
+      "talking pig",
+      "border collie",
+      "animatronics",
+      "persian cat",
+      "christmas dinner",
+      "sheep rustlers",
+      "fax machine"
+    ],
+    "detail_sources": [
+      "reddit.com/r/movies",
+      "tvtropes.org",
+      "imdb.com",
+      "moviefone.com",
+      "mentalfloss.com",
+      "bluetowelproductions.com",
+      "filmsite.org",
+      "funtrivia.com",
+      "wikipedia.org",
+      "cracked.com"
+    ],
+    "connection": "The duck steals the alarm clock in an attempt to replace the rooster as the farm's morning wake-up call.",
+    "solve_rate": null,
+    "solver_outcome": "solved_2",
+    "solver_guesses": [
+      "Babe"
+    ]
+  },
+  {
+    "id": 95,
+    "title": "Free Willy",
+    "clues": [
+      "Graffiti",
+      "Theme Park",
+      "Foster Parents"
+    ],
+    "accepts": [
+      "free willy"
+    ],
+    "difficulty": "medium",
+    "genre": "Family Movie",
+    "oscar_winner": false,
+    "researched": true,
+    "detail_tags": [
+      "graffiti",
+      "theme park",
+      "foster parents",
+      "harmonica",
+      "pop song",
+      "breakwater jump",
+      "native legend",
+      "stolen food",
+      "truck transport",
+      "animatronic double",
+      "orca necklace",
+      "cracked tank",
+      "hot sauce cake",
+      "social worker",
+      "willy"
+    ],
+    "detail_sources": [
+      "wikipedia.org",
+      "imdb.com",
+      "rottentomatoes.com",
+      "moviepedia.fandom.com",
+      "tvtropes.org",
+      "reddit.com",
+      "youtube.com",
+      "movieclips.com",
+      "tcm.com",
+      "warnerbros.fandom.com",
+      "americanhumane.org",
+      "etsy.com",
+      "ebay.com"
+    ],
+    "connection": "The main character is caught spray-painting graffiti on the walls of the theme park, leading to his community service there.",
+    "solve_rate": null,
+    "solver_outcome": "solved_3",
+    "solver_guesses": [
+      "Adventureland",
+      "Free Willy"
+    ]
+  },
+  {
+    "id": 96,
+    "title": "Honey I Shrunk the Kids",
+    "clues": [
+      "Baseball",
+      "Shrunken Couch",
+      "Oatmeal Cookie"
+    ],
+    "accepts": [
+      "honey i shrunk the kids"
+    ],
+    "difficulty": "medium",
+    "genre": "Family Movie",
+    "oscar_winner": false,
+    "researched": true,
+    "detail_tags": [
+      "baseball",
+      "shrunken couch",
+      "oatmeal cookie",
+      "friendly ant",
+      "cereal bowl",
+      "lawn sprinkler",
+      "bee ride",
+      "scorpion",
+      "lawnmower",
+      "lego block",
+      "dustpan",
+      "cigarette butt",
+      "remote control",
+      "exploding apple",
+      "shrink ray"
+    ],
+    "detail_sources": [
+      "reddit.com",
+      "tvtropes.org",
+      "mentalfloss.com",
+      "screenrant.com",
+      "collider.com",
+      "d23.com",
+      "wikipedia.org",
+      "fandom.com",
+      "filmaffinity.com",
+      "funtrivia.com",
+      "friedbluetomatoes.com"
+    ],
+    "connection": "The baseball activates the shrink ray machine, which is then demonstrated on the couch, shrinking it.",
+    "solve_rate": null,
+    "solver_outcome": "solved_3",
+    "solver_guesses": [
+      "Beetlejuice",
+      "Honey, I Shrunk the Kids"
+    ]
+  },
+  {
+    "id": 97,
+    "title": "Apollo 13",
+    "clues": [
+      "Duct Tape",
+      "Makeshift Filter",
+      "Lifeboat"
+    ],
+    "accepts": [
+      "apollo 13"
+    ],
+    "difficulty": "medium",
+    "genre": "Drama",
+    "oscar_winner": true,
+    "researched": true,
+    "detail_tags": [
+      "duct tape",
+      "makeshift filter",
+      "lifeboat",
+      "reentry blackout",
+      "lunar module",
+      "houston",
+      "mission patch",
+      "frozen cabin",
+      "white vest",
+      "powerup sequence",
+      "slide rule",
+      "wedding ring",
+      "german measles",
+      "vomit comet",
+      "washing machine",
+      "thumb",
+      "bad dream"
+    ],
+    "detail_sources": [
+      "reddit.com",
+      "yourstory.com",
+      "tvtropes.org",
+      "shatthemovies.com",
+      "code7700.com",
+      "pauline.org",
+      "space.com",
+      "ebay.com",
+      "paulfrasercollectibles.com",
+      "thesoprissun.com",
+      "talkfilmsociety.com",
+      "imdb.com",
+      "mentalfloss.com",
+      "wikipedia.org"
+    ],
+    "connection": "The duct tape is famously used to construct the makeshift filter needed to scrub CO2 from the air.",
+    "solve_rate": null,
+    "solver_outcome": "solved_2",
+    "solver_guesses": [
+      "Apollo 13"
+    ]
+  },
+  {
+    "id": 98,
+    "title": "The Martian",
+    "clues": [
+      "Human Waste",
+      "Potatoes",
+      "Disco Music"
+    ],
+    "accepts": [
+      "martian"
+    ],
+    "difficulty": "medium",
+    "genre": "Sci-Fi Movie",
+    "oscar_winner": false,
+    "researched": true,
+    "detail_tags": [
+      "human waste",
+      "potatoes",
+      "disco music",
+      "duct tape",
+      "solar panel",
+      "old probe",
+      "video log",
+      "botanist",
+      "hexadecimal",
+      "painkiller",
+      "glove",
+      "space pirate",
+      "secret meeting",
+      "rover",
+      "ares iii",
+      "pathfinder"
+    ],
+    "detail_sources": [
+      "forbes.com",
+      "humanmars.net",
+      "reddit.com",
+      "tvtropes.org",
+      "ederson.io",
+      "yardbarker.com",
+      "cnet.com",
+      "highschool.latimes.com",
+      "imdb.com",
+      "iflscience.com",
+      "space.com",
+      "filmobsessive.com",
+      "youtube.com",
+      "funtrivia.com",
+      "bookanalysis.com",
+      "thepittnews.com",
+      "movieweb.com",
+      "yourprops.com"
+    ],
+    "connection": "The human waste is used as fertilizer to grow the potatoes in the Martian soil.",
+    "solve_rate": null,
+    "solver_outcome": "solved_2",
+    "solver_guesses": [
+      "The Martian"
+    ]
+  },
+  {
+    "id": 99,
+    "title": "Interstellar",
+    "clues": [
+      "Ticking Clock",
+      "Giant Waves",
+      "Corn Fields"
+    ],
+    "accepts": [],
+    "difficulty": "medium",
+    "genre": "Sci-Fi Movie",
+    "oscar_winner": true,
+    "researched": true,
+    "detail_tags": [
+      "ticking clock",
+      "giant waves",
+      "corn field",
+      "video message",
+      "bookshelf",
+      "spinning dock",
+      "robot",
+      "wrist watch",
+      "dust storm",
+      "wormhole",
+      "betrayal",
+      "frozen cloud",
+      "moon landing",
+      "space station",
+      "drone",
+      "black hole",
+      "tesseract"
+    ],
+    "detail_sources": [
+      "reddit.com",
+      "screenrant.com",
+      "tvtropes.org",
+      "quora.com",
+      "cahartmanfiction.com",
+      "dailydead.com",
+      "wordpress.com",
+      "tjtoday.org",
+      "medium.com",
+      "imgur.com",
+      "wikipedia.org"
+    ],
+    "connection": "The ticking clock is a prominent element of the musical score during the scene on the planet with the giant waves.",
+    "solve_rate": null,
+    "solver_outcome": "solved_2",
+    "solver_guesses": [
+      "Interstellar"
+    ]
+  },
+  {
+    "id": 100,
+    "title": "The Avengers",
+    "clues": [
+      "Arcade Game",
+      "Glowing Staff",
+      "Alien Whales"
+    ],
+    "accepts": [
+      "avengers",
+      "marvel's the avengers"
+    ],
+    "difficulty": "medium",
+    "genre": "Superhero Movie",
+    "oscar_winner": false,
+    "researched": true,
+    "detail_tags": [
+      "arcade game",
+      "glowing staff",
+      "alien whales",
+      "flying aircraft carrier",
+      "postbattle meal",
+      "god smashed",
+      "secret anger",
+      "circling team shot",
+      "trading cards",
+      "redirected missile",
+      "a bigger army",
+      "snack food",
+      "forest fight",
+      "tesseract",
+      "chitauri"
+    ],
+    "detail_sources": [
+      "wikipedia.org",
+      "fandom.com",
+      "lego.com",
+      "brickipedia.fandom.com",
+      "reddit.com",
+      "houstonpress.com",
+      "radiotimes.com",
+      "readwatcheat.com",
+      "fandomwire.com",
+      "gamesradar.com",
+      "killingtime.com",
+      "youtube.com",
+      "tvtropes.org",
+      "rottentomatoes.com",
+      "borg.com",
+      "upperdeck.com",
+      "entertainmentearth.com",
+      "blasters4masters.com",
+      "jemeraldstudio.com",
+      "abracadabranyc.com",
+      "realvirtuality.blog",
+      "quora.com",
+      "dailymotion.com",
+      "screenrant.com"
+    ],
+    "connection": "The glowing staff is used by the villain during an attack on the ship's bridge, where an agent is seen playing an arcade game.",
+    "solve_rate": null,
+    "solver_outcome": "solved_3",
+    "solver_guesses": [
+      "Shazam!",
+      "The Avengers"
+    ]
+  }
+]

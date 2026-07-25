@@ -1,0 +1,7 @@
+[
+  "Ghostbusters",
+  "The Goonies",
+  { "title": "Raiders of the Lost Ark", "accepts": ["indiana jones", "raiders"] },
+  "Groundhog Day",
+  "The Princess Bride"
+]

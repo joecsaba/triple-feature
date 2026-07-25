@@ -1,0 +1,258 @@
+{
+  "title": "Beetlejuice",
+  "recognizability": 4,
+  "genre": "Comedy",
+  "oscar_winner": true,
+  "details": [
+    {
+      "detail": "dinner party",
+      "tag": "dinner party",
+      "salience": 5,
+      "obliqueness": 3,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "reddit.com",
+        "tvtropes.org",
+        "youtube.com",
+        "imdb.com"
+      ]
+    },
+    {
+      "detail": "sandworms",
+      "tag": "sandworm",
+      "salience": 5,
+      "obliqueness": 4,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "reddit.com",
+        "tvtropes.org",
+        "spirithalloween.com",
+        "screenrant.com"
+      ]
+    },
+    {
+      "detail": "waiting room",
+      "tag": "waiting room",
+      "salience": 5,
+      "obliqueness": 4,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "reddit.com",
+        "tvtropes.org",
+        "imdb.com",
+        "neatorama.com"
+      ]
+    },
+    {
+      "detail": "town model",
+      "tag": "town model",
+      "salience": 5,
+      "obliqueness": 4,
+      "accessibility": 4,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "reddit.com",
+        "tvtropes.org",
+        "imdb.com",
+        "screenrant.com"
+      ]
+    },
+    {
+      "detail": "ghost handbook",
+      "tag": "handbook",
+      "salience": 5,
+      "obliqueness": 2,
+      "accessibility": 4,
+      "is_film_specific": true,
+      "is_giveaway": true,
+      "is_spoiler": false,
+      "sources": [
+        "reddit.com",
+        "tvtropes.org",
+        "imdb.com",
+        "spirithalloween.com"
+      ]
+    },
+    {
+      "detail": "shrunken head",
+      "tag": "shrunken head",
+      "salience": 4,
+      "obliqueness": 5,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": true,
+      "sources": [
+        "reddit.com",
+        "youtube.com",
+        "curious-travel.com",
+        "tvtropes.org"
+      ]
+    },
+    {
+      "detail": "calypso music",
+      "tag": "calypso music",
+      "salience": 4,
+      "obliqueness": 4,
+      "accessibility": 4,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "wikipedia.org",
+        "tvtropes.org",
+        "reddit.com",
+        "imdb.com"
+      ]
+    },
+    {
+      "detail": "wedding scene",
+      "tag": "wedding",
+      "salience": 4,
+      "obliqueness": 3,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": true,
+      "sources": [
+        "reddit.com",
+        "tvtropes.org",
+        "tomspinadesigns.com",
+        "imdb.com"
+      ]
+    },
+    {
+      "detail": "bio-exorcist",
+      "tag": "exorcist",
+      "salience": 4,
+      "obliqueness": 2,
+      "accessibility": 3,
+      "is_film_specific": true,
+      "is_giveaway": true,
+      "is_spoiler": false,
+      "sources": [
+        "tvtropes.org",
+        "wikipedia.org",
+        "reddit.com",
+        "imdb.com"
+      ]
+    },
+    {
+      "detail": "saying a name",
+      "tag": "name",
+      "salience": 5,
+      "obliqueness": 1,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": true,
+      "is_spoiler": false,
+      "sources": [
+        "reddit.com",
+        "tvtropes.org",
+        "imdb.com",
+        "wikipedia.org"
+      ]
+    },
+    {
+      "detail": "weird sculptures",
+      "tag": "sculpture",
+      "salience": 3,
+      "obliqueness": 4,
+      "accessibility": 4,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "tomspinadesigns.com",
+        "screencrush.com",
+        "tvtropes.org",
+        "reddit.com"
+      ]
+    },
+    {
+      "detail": "sheet ghosts",
+      "tag": "sheet ghost",
+      "salience": 3,
+      "obliqueness": 3,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "reddit.com",
+        "imdb.com",
+        "tvtropes.org"
+      ]
+    },
+    {
+      "detail": "caseworker",
+      "tag": "caseworker",
+      "salience": 3,
+      "obliqueness": 4,
+      "accessibility": 4,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "neatorama.com",
+        "tvtropes.org",
+        "reddit.com"
+      ]
+    },
+    {
+      "detail": "covered bridge",
+      "tag": "covered bridge",
+      "salience": 3,
+      "obliqueness": 4,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "reddit.com",
+        "imdb.com",
+        "screenrant.com"
+      ]
+    },
+    {
+      "detail": "carousel hat",
+      "tag": "carousel",
+      "salience": 2,
+      "obliqueness": 5,
+      "accessibility": 3,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "reddit.com",
+        "spirithalloween.com",
+        "imdb.com"
+      ]
+    }
+  ],
+  "sources": [
+    "reddit.com",
+    "tvtropes.org",
+    "imdb.com",
+    "wikipedia.org",
+    "youtube.com",
+    "spirithalloween.com",
+    "neatorama.com",
+    "tomspinadesigns.com",
+    "screencrush.com",
+    "curious-travel.com",
+    "screenrant.com",
+    "filmaffinity.com"
+  ]
+}

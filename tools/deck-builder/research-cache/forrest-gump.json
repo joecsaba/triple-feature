@@ -1,0 +1,233 @@
+{
+  "title": "Forrest Gump",
+  "recognizability": 5,
+  "genre": "Drama",
+  "oscar_winner": true,
+  "details": [
+    {
+      "detail": "box of chocolates",
+      "tag": "box of chocolates",
+      "salience": 5,
+      "obliqueness": 2,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": true,
+      "is_spoiler": false,
+      "sources": [
+        "history.com",
+        "reddit.com",
+        "tvtropes.org"
+      ]
+    },
+    {
+      "detail": "floating feather",
+      "tag": "feather",
+      "salience": 5,
+      "obliqueness": 4,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "reddit.com",
+        "tvtropes.org",
+        "killingtime.com"
+      ]
+    },
+    {
+      "detail": "leg braces",
+      "tag": "leg braces",
+      "salience": 5,
+      "obliqueness": 3,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "tvtropes.org",
+        "reddit.com",
+        "history.com"
+      ]
+    },
+    {
+      "detail": "shrimp boat",
+      "tag": "shrimp boat",
+      "salience": 5,
+      "obliqueness": 3,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "reddit.com",
+        "killingtime.com",
+        "tvtropes.org",
+        "thefunny115.com"
+      ]
+    },
+    {
+      "detail": "park bench",
+      "tag": "park bench",
+      "salience": 5,
+      "obliqueness": 2,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "tvtropes.org",
+        "reddit.com",
+        "history.com"
+      ]
+    },
+    {
+      "detail": "ping pong paddle",
+      "tag": "ping pong paddle",
+      "salience": 4,
+      "obliqueness": 4,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "tvtropes.org",
+        "reddit.com"
+      ]
+    },
+    {
+      "detail": "running shoes",
+      "tag": "running shoes",
+      "salience": 4,
+      "obliqueness": 3,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "reddit.com",
+        "tvtropes.org"
+      ]
+    },
+    {
+      "detail": "shrimp recipes",
+      "tag": "shrimp recipes",
+      "salience": 5,
+      "obliqueness": 3,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "thefunny115.com",
+        "reddit.com"
+      ]
+    },
+    {
+      "detail": "medal of honor",
+      "tag": "medal of honor",
+      "salience": 4,
+      "obliqueness": 4,
+      "accessibility": 4,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "tvtropes.org",
+        "wikipedia.org",
+        "reddit.com"
+      ]
+    },
+    {
+      "detail": "smiley face",
+      "tag": "smiley face",
+      "salience": 4,
+      "obliqueness": 5,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "reddit.com",
+        "tvtropes.org"
+      ]
+    },
+    {
+      "detail": "amputated legs",
+      "tag": "amputated legs",
+      "salience": 4,
+      "obliqueness": 3,
+      "accessibility": 4,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "reddit.com",
+        "killingtime.com",
+        "tvtropes.org"
+      ]
+    },
+    {
+      "detail": "fruit company",
+      "tag": "fruit company",
+      "salience": 3,
+      "obliqueness": 5,
+      "accessibility": 4,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "reddit.com",
+        "tvtropes.org"
+      ]
+    },
+    {
+      "detail": "soda pop",
+      "tag": "soda",
+      "salience": 3,
+      "obliqueness": 5,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "reddit.com",
+        "tvtropes.org"
+      ]
+    },
+    {
+      "detail": "children's book",
+      "tag": "childrens book",
+      "salience": 3,
+      "obliqueness": 5,
+      "accessibility": 4,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": true,
+      "sources": [
+        "reddit.com"
+      ]
+    },
+    {
+      "detail": "logo hat",
+      "tag": "logo hat",
+      "salience": 4,
+      "obliqueness": 2,
+      "accessibility": 5,
+      "is_film_specific": true,
+      "is_giveaway": true,
+      "is_spoiler": false,
+      "sources": [
+        "reddit.com",
+        "wikipedia.org"
+      ]
+    }
+  ],
+  "sources": [
+    "history.com",
+    "reddit.com",
+    "tvtropes.org",
+    "killingtime.com",
+    "thefunny115.com",
+    "wikipedia.org"
+  ]
+}

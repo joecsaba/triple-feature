@@ -1,0 +1,24 @@
+{
+  "name": "triple-feature-clue-lab",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Blind A/B experiment: 20 secret clue-assembly strategies, rated by a human to learn what makes a good clue.",
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "gen": "tsx src/gen-experiment.ts",
+    "serve": "tsx src/server.ts",
+    "analyze": "tsx src/analyze.ts",
+    "solve-test": "tsx src/solve-test.ts",
+    "test": "tsx src/matcher.test.ts && tsx src/strategies.test.ts"
+  },
+  "dependencies": {
+    "@google/genai": "^2.7.0",
+    "dotenv": "^17.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0"
+  }
+}

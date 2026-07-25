@@ -1,0 +1,285 @@
+{
+  "title": "Apollo 13",
+  "recognizability": 5,
+  "genre": "Drama",
+  "oscar_winner": true,
+  "details": [
+    {
+      "detail": "duct tape",
+      "tag": "duct tape",
+      "salience": 5,
+      "obliqueness": 4,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "reddit.com",
+        "yourstory.com",
+        "tvtropes.org",
+        "shatthemovies.com"
+      ]
+    },
+    {
+      "detail": "makeshift filter",
+      "tag": "makeshift filter",
+      "salience": 5,
+      "obliqueness": 3,
+      "accessibility": 4,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "reddit.com",
+        "yourstory.com",
+        "code7700.com",
+        "tvtropes.org"
+      ]
+    },
+    {
+      "detail": "reentry blackout",
+      "tag": "reentry blackout",
+      "salience": 5,
+      "obliqueness": 2,
+      "accessibility": 4,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": true,
+      "sources": [
+        "reddit.com",
+        "tvtropes.org",
+        "yourstory.com",
+        "talkfilmsociety.com"
+      ]
+    },
+    {
+      "detail": "lunar module",
+      "tag": "lunar module",
+      "salience": 5,
+      "obliqueness": 2,
+      "accessibility": 3,
+      "is_film_specific": false,
+      "is_giveaway": true,
+      "is_spoiler": false,
+      "sources": [
+        "reddit.com",
+        "paulfrasercollectibles.com",
+        "thesoprissun.com",
+        "wikipedia.org"
+      ]
+    },
+    {
+      "detail": "lifeboat",
+      "tag": "lifeboat",
+      "salience": 5,
+      "obliqueness": 2,
+      "accessibility": 4,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "reddit.com",
+        "paulfrasercollectibles.com",
+        "space.com",
+        "thesoprissun.com"
+      ]
+    },
+    {
+      "detail": "houston",
+      "tag": "houston",
+      "salience": 5,
+      "obliqueness": 1,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": true,
+      "is_spoiler": false,
+      "sources": [
+        "reddit.com",
+        "tvtropes.org",
+        "wikipedia.org",
+        "pauline.org"
+      ]
+    },
+    {
+      "detail": "mission patch",
+      "tag": "mission patch",
+      "salience": 4,
+      "obliqueness": 4,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "reddit.com",
+        "pauline.org",
+        "space.com",
+        "ebay.com"
+      ]
+    },
+    {
+      "detail": "frozen cabin",
+      "tag": "frozen cabin",
+      "salience": 4,
+      "obliqueness": 3,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "reddit.com",
+        "paulfrasercollectibles.com",
+        "thesoprissun.com",
+        "shatthemovies.com"
+      ]
+    },
+    {
+      "detail": "white vest",
+      "tag": "white vest",
+      "salience": 4,
+      "obliqueness": 4,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "reddit.com",
+        "tvtropes.org",
+        "imdb.com",
+        "shatthemovies.com"
+      ]
+    },
+    {
+      "detail": "power-up sequence",
+      "tag": "power-up sequence",
+      "salience": 4,
+      "obliqueness": 3,
+      "accessibility": 3,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": true,
+      "sources": [
+        "reddit.com",
+        "tvtropes.org",
+        "imdb.com"
+      ]
+    },
+    {
+      "detail": "slide rule",
+      "tag": "slide rule",
+      "salience": 3,
+      "obliqueness": 5,
+      "accessibility": 4,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "reddit.com",
+        "imdb.com",
+        "tvtropes.org"
+      ]
+    },
+    {
+      "detail": "lost wedding ring",
+      "tag": "wedding ring",
+      "salience": 3,
+      "obliqueness": 5,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "reddit.com",
+        "imdb.com",
+        "mentalfloss.com"
+      ]
+    },
+    {
+      "detail": "german measles",
+      "tag": "german measles",
+      "salience": 3,
+      "obliqueness": 4,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "reddit.com",
+        "paulfrasercollectibles.com",
+        "imdb.com"
+      ]
+    },
+    {
+      "detail": "vomit comet",
+      "tag": "vomit comet",
+      "salience": 3,
+      "obliqueness": 4,
+      "accessibility": 3,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "wikipedia.org",
+        "imdb.com",
+        "shatthemovies.com"
+      ]
+    },
+    {
+      "detail": "washing machine",
+      "tag": "washing machine",
+      "salience": 2,
+      "obliqueness": 5,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "reddit.com",
+        "imdb.com"
+      ]
+    },
+    {
+      "detail": "thumb on nozzle",
+      "tag": "thumb",
+      "salience": 2,
+      "obliqueness": 5,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "reddit.com",
+        "imdb.com"
+      ]
+    },
+    {
+      "detail": "bad dream",
+      "tag": "bad dream",
+      "salience": 2,
+      "obliqueness": 4,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "reddit.com",
+        "talkfilmsociety.com"
+      ]
+    }
+  ],
+  "sources": [
+    "reddit.com",
+    "yourstory.com",
+    "tvtropes.org",
+    "shatthemovies.com",
+    "code7700.com",
+    "pauline.org",
+    "space.com",
+    "ebay.com",
+    "paulfrasercollectibles.com",
+    "thesoprissun.com",
+    "talkfilmsociety.com",
+    "imdb.com",
+    "mentalfloss.com",
+    "wikipedia.org"
+  ]
+}

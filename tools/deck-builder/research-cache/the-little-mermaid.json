@@ -1,0 +1,256 @@
+{
+  "title": "The Little Mermaid",
+  "recognizability": 5,
+  "genre": "Animated Family Movie",
+  "oscar_winner": true,
+  "details": [
+    {
+      "detail": "a fork",
+      "tag": "fork",
+      "salience": 5,
+      "obliqueness": 4,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "reddit.com",
+        "disney.fandom.com",
+        "tvtropes.org",
+        "screenrant.com",
+        "issuu.com"
+      ]
+    },
+    {
+      "detail": "a sea witch",
+      "tag": "sea witch",
+      "salience": 5,
+      "obliqueness": 2,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "reddit.com",
+        "tvtropes.org",
+        "screenrant.com",
+        "youtube.com",
+        "britannica.com"
+      ]
+    },
+    {
+      "detail": "a golden trident",
+      "tag": "trident",
+      "salience": 5,
+      "obliqueness": 2,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": true,
+      "is_spoiler": false,
+      "sources": [
+        "reddit.com",
+        "tvtropes.org",
+        "screenrant.com",
+        "disney.fandom.com",
+        "scribd.com"
+      ]
+    },
+    {
+      "detail": "a shipwreck",
+      "tag": "shipwreck",
+      "salience": 5,
+      "obliqueness": 3,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "reddit.com",
+        "tvtropes.org",
+        "screenrant.com",
+        "youtube.com",
+        "quora.com"
+      ]
+    },
+    {
+      "detail": "a statue",
+      "tag": "statue",
+      "salience": 4,
+      "obliqueness": 4,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "reddit.com",
+        "screenrant.com",
+        "disney.fandom.com",
+        "tvtropes.org"
+      ]
+    },
+    {
+      "detail": "a signed contract",
+      "tag": "contract",
+      "salience": 4,
+      "obliqueness": 3,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": true,
+      "sources": [
+        "reddit.com",
+        "tvtropes.org",
+        "screenrant.com",
+        "issuu.com"
+      ]
+    },
+    {
+      "detail": "a stolen voice",
+      "tag": "stolen voice",
+      "salience": 4,
+      "obliqueness": 2,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": true,
+      "sources": [
+        "reddit.com",
+        "tvtropes.org",
+        "screenrant.com",
+        "ottawacitizen.com"
+      ]
+    },
+    {
+      "detail": "a smoking pipe",
+      "tag": "pipe",
+      "salience": 3,
+      "obliqueness": 5,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "disney.fandom.com",
+        "issuu.com",
+        "tvtropes.org"
+      ]
+    },
+    {
+      "detail": "a French chef",
+      "tag": "chef",
+      "salience": 3,
+      "obliqueness": 4,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "reddit.com",
+        "issuu.com",
+        "tvtropes.org"
+      ]
+    },
+    {
+      "detail": "a secret grotto",
+      "tag": "grotto",
+      "salience": 3,
+      "obliqueness": 3,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "screenrant.com",
+        "frontrowtr.com",
+        "lemon8-app.com"
+      ]
+    },
+    {
+      "detail": "a shell necklace",
+      "tag": "necklace",
+      "salience": 3,
+      "obliqueness": 3,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": true,
+      "sources": [
+        "tvtropes.org",
+        "disney.fandom.com",
+        "issuu.com"
+      ]
+    },
+    {
+      "detail": "a rowboat",
+      "tag": "rowboat",
+      "salience": 3,
+      "obliqueness": 4,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "reddit.com",
+        "youtube.com",
+        "tvtropes.org"
+      ]
+    },
+    {
+      "detail": "electric eels",
+      "tag": "eels",
+      "salience": 3,
+      "obliqueness": 4,
+      "accessibility": 4,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "reddit.com",
+        "tvtropes.org",
+        "screenrant.com"
+      ]
+    },
+    {
+      "detail": "a wedding ship",
+      "tag": "wedding ship",
+      "salience": 2,
+      "obliqueness": 3,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": true,
+      "sources": [
+        "reddit.com",
+        "tvtropes.org"
+      ]
+    },
+    {
+      "detail": "a cauldron",
+      "tag": "cauldron",
+      "salience": 2,
+      "obliqueness": 4,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "disney.fandom.com",
+        "frontrowtr.com"
+      ]
+    }
+  ],
+  "sources": [
+    "reddit.com",
+    "disney.fandom.com",
+    "tvtropes.org",
+    "screenrant.com",
+    "issuu.com",
+    "youtube.com",
+    "britannica.com",
+    "scribd.com",
+    "quora.com",
+    "ottawacitizen.com",
+    "frontrowtr.com",
+    "lemon8-app.com"
+  ]
+}

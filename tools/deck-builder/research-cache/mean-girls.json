@@ -1,0 +1,242 @@
+{
+  "title": "Mean Girls",
+  "recognizability": 5,
+  "genre": "Comedy",
+  "oscar_winner": false,
+  "details": [
+    {
+      "detail": "a burn book",
+      "tag": "burn book",
+      "salience": 5,
+      "obliqueness": 2,
+      "accessibility": 5,
+      "is_film_specific": true,
+      "is_giveaway": true,
+      "is_spoiler": false,
+      "sources": [
+        "reddit.com",
+        "fandom.com",
+        "vanilla-underground.com",
+        "collider.com",
+        "screencrant.com",
+        "etsy.com"
+      ]
+    },
+    {
+      "detail": "wearing pink on wednesday",
+      "tag": "wearing pink",
+      "salience": 5,
+      "obliqueness": 3,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "reddit.com",
+        "collider.com",
+        "vanilla-underground.com",
+        "screencrant.com"
+      ]
+    },
+    {
+      "detail": "holiday talent show",
+      "tag": "talent show",
+      "salience": 5,
+      "obliqueness": 4,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "reddit.com",
+        "vanilla-underground.com"
+      ]
+    },
+    {
+      "detail": "candy cane grams",
+      "tag": "candy cane grams",
+      "salience": 5,
+      "obliqueness": 5,
+      "accessibility": 4,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "reddit.com",
+        "collider.com",
+        "screencrant.com"
+      ]
+    },
+    {
+      "detail": "hit by a bus",
+      "tag": "hit by bus",
+      "salience": 4,
+      "obliqueness": 2,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": true,
+      "sources": [
+        "vanilla-underground.com",
+        "reddit.com",
+        "collider.com"
+      ]
+    },
+    {
+      "detail": "cafeteria map",
+      "tag": "cafeteria map",
+      "salience": 4,
+      "obliqueness": 4,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "reddit.com",
+        "vanilla-underground.com",
+        "pluggedin.com"
+      ]
+    },
+    {
+      "detail": "math competition",
+      "tag": "math competition",
+      "salience": 4,
+      "obliqueness": 5,
+      "accessibility": 3,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "reddit.com",
+        "collider.com",
+        "depauw.edu",
+        "act-1.org"
+      ]
+    },
+    {
+      "detail": "cheese fries",
+      "tag": "cheese fries",
+      "salience": 4,
+      "obliqueness": 5,
+      "accessibility": 4,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "reddit.com",
+        "theodysseyonline.com",
+        "etsy.com"
+      ]
+    },
+    {
+      "detail": "three-way call",
+      "tag": "three-way call",
+      "salience": 3,
+      "obliqueness": 3,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "reddit.com"
+      ]
+    },
+    {
+      "detail": "scary halloween costume",
+      "tag": "halloween costume",
+      "salience": 3,
+      "obliqueness": 3,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "collider.com",
+        "reddit.com"
+      ]
+    },
+    {
+      "detail": "pink sweatsuit",
+      "tag": "pink sweatsuit",
+      "salience": 3,
+      "obliqueness": 4,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "reddit.com",
+        "collider.com"
+      ]
+    },
+    {
+      "detail": "toaster pastry",
+      "tag": "toaster pastry",
+      "salience": 3,
+      "obliqueness": 5,
+      "accessibility": 3,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "screencrant.com",
+        "youtube.com",
+        "reddit.com"
+      ]
+    },
+    {
+      "detail": "broken tiara",
+      "tag": "broken tiara",
+      "salience": 2,
+      "obliqueness": 2,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": true,
+      "sources": [
+        "reddit.com",
+        "ccwomen.co"
+      ]
+    },
+    {
+      "detail": "weight gain bars",
+      "tag": "protein bars",
+      "salience": 2,
+      "obliqueness": 5,
+      "accessibility": 2,
+      "is_film_specific": true,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "reddit.com"
+      ]
+    },
+    {
+      "detail": "foot cream on face",
+      "tag": "foot cream",
+      "salience": 1,
+      "obliqueness": 5,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "reddit.com"
+      ]
+    }
+  ],
+  "sources": [
+    "reddit.com",
+    "fandom.com",
+    "vanilla-underground.com",
+    "collider.com",
+    "screencrant.com",
+    "etsy.com",
+    "pluggedin.com",
+    "depauw.edu",
+    "act-1.org",
+    "theodysseyonline.com",
+    "youtube.com",
+    "ccwomen.co"
+  ]
+}

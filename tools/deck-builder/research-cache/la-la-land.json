@@ -1,0 +1,286 @@
+{
+  "title": "La La Land",
+  "recognizability": 4,
+  "genre": "Musical",
+  "oscar_winner": true,
+  "details": [
+    {
+      "detail": "freeway traffic jam",
+      "tag": "traffic jam",
+      "salience": 5,
+      "obliqueness": 3,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "reddit.com/r/movies",
+        "youtube.com",
+        "tvtropes.org",
+        "wikipedia.org",
+        "forbes.com"
+      ]
+    },
+    {
+      "detail": "planetarium dance",
+      "tag": "planetarium",
+      "salience": 5,
+      "obliqueness": 4,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "reddit.com/r/movies",
+        "forbes.com",
+        "tvtropes.org",
+        "screenrant.com",
+        "gradesaver.com"
+      ]
+    },
+    {
+      "detail": "alternate reality",
+      "tag": "alternate reality",
+      "salience": 5,
+      "obliqueness": 4,
+      "accessibility": 4,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": true,
+      "sources": [
+        "reddit.com/r/movies",
+        "reddit.com/r/flicks",
+        "reddit.com/r/Frisson",
+        "youtube.com",
+        "tvtropes.org"
+      ]
+    },
+    {
+      "detail": "jazz club",
+      "tag": "jazz club",
+      "salience": 5,
+      "obliqueness": 2,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": true,
+      "sources": [
+        "reddit.com/r/movies",
+        "wikipedia.org",
+        "youtube.com",
+        "forbes.com"
+      ]
+    },
+    {
+      "detail": "city of stars",
+      "tag": "city of stars",
+      "salience": 5,
+      "obliqueness": 1,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": true,
+      "is_spoiler": false,
+      "sources": [
+        "wikipedia.org",
+        "forbes.com",
+        "reddit.com/r/movies",
+        "youtube.com"
+      ]
+    },
+    {
+      "detail": "tapped horn",
+      "tag": "horn melody",
+      "salience": 5,
+      "obliqueness": 5,
+      "accessibility": 3,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "reddit.com/r/movies",
+        "youtube.com",
+        "tvtropes.org"
+      ]
+    },
+    {
+      "detail": "yellow dress",
+      "tag": "yellow dress",
+      "salience": 4,
+      "obliqueness": 3,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "reddit.com/r/movies",
+        "tvtropes.org",
+        "screenrant.com",
+        "forbes.com"
+      ]
+    },
+    {
+      "detail": "80s cover band",
+      "tag": "cover band",
+      "salience": 4,
+      "obliqueness": 4,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "tvtropes.org",
+        "reddit.com/r/movies",
+        "gradesaver.com",
+        "triviacreator.com"
+      ]
+    },
+    {
+      "detail": "pool party",
+      "tag": "pool party",
+      "salience": 4,
+      "obliqueness": 3,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "tvtropes.org",
+        "reddit.com/r/movies",
+        "youtube.com",
+        "screenrant.com"
+      ]
+    },
+    {
+      "detail": "napkin logo",
+      "tag": "napkin logo",
+      "salience": 4,
+      "obliqueness": 5,
+      "accessibility": 4,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": true,
+      "sources": [
+        "reddit.com/r/movies",
+        "youtube.com",
+        "gradesaver.com"
+      ]
+    },
+    {
+      "detail": "seb's",
+      "tag": "seb's",
+      "salience": 4,
+      "obliqueness": 2,
+      "accessibility": 5,
+      "is_film_specific": true,
+      "is_giveaway": true,
+      "is_spoiler": true,
+      "sources": [
+        "reddit.com/r/movies",
+        "youtube.com",
+        "tvtropes.org"
+      ]
+    },
+    {
+      "detail": "one-woman show",
+      "tag": "one-woman show",
+      "salience": 3,
+      "obliqueness": 4,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "reddit.com/r/movies",
+        "bluetowelproductions.com",
+        "gradesaver.com"
+      ]
+    },
+    {
+      "detail": "street lamps",
+      "tag": "street lamps",
+      "salience": 3,
+      "obliqueness": 4,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "reddit.com/r/movies",
+        "forbes.com",
+        "screenrant.com"
+      ]
+    },
+    {
+      "detail": "barista job",
+      "tag": "barista",
+      "salience": 3,
+      "obliqueness": 2,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "forbes.com",
+        "triviacreator.com",
+        "wikipedia.org"
+      ]
+    },
+    {
+      "detail": "two-tone shoes",
+      "tag": "two-tone shoes",
+      "salience": 3,
+      "obliqueness": 4,
+      "accessibility": 4,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "screenrant.com",
+        "reddit.com/r/movies",
+        "filmandfurniture.com"
+      ]
+    },
+    {
+      "detail": "movie projector",
+      "tag": "projector",
+      "salience": 3,
+      "obliqueness": 3,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "forbes.com",
+        "reddit.com/r/movies",
+        "screenrant.com"
+      ]
+    },
+    {
+      "detail": "car horn",
+      "tag": "car horn",
+      "salience": 3,
+      "obliqueness": 4,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "wikipedia.org",
+        "reddit.com/r/movies",
+        "youtube.com"
+      ]
+    }
+  ],
+  "sources": [
+    "reddit.com",
+    "youtube.com",
+    "tvtropes.org",
+    "wikipedia.org",
+    "forbes.com",
+    "screenrant.com",
+    "gradesaver.com",
+    "triviacreator.com",
+    "bluetowelproductions.com",
+    "filmandfurniture.com"
+  ]
+}

@@ -1,0 +1,270 @@
+{
+  "title": "Jumanji",
+  "recognizability": 4,
+  "genre": "Fantasy Movie",
+  "oscar_winner": false,
+  "details": [
+    {
+      "detail": "board game",
+      "tag": "board game",
+      "salience": 5,
+      "obliqueness": 1,
+      "accessibility": 5,
+      "is_film_specific": true,
+      "is_giveaway": true,
+      "is_spoiler": false,
+      "sources": [
+        "jumanji.fandom.com",
+        "reddit.com",
+        "youtube.com",
+        "tvtropes.org",
+        "wikipedia.org"
+      ]
+    },
+    {
+      "detail": "animal stampede",
+      "tag": "stampede",
+      "salience": 5,
+      "obliqueness": 2,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "youtube.com",
+        "reddit.com",
+        "tvtropes.org",
+        "imdb.com",
+        "complex.com"
+      ]
+    },
+    {
+      "detail": "kitchen monkeys",
+      "tag": "monkeys",
+      "salience": 5,
+      "obliqueness": 3,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "reddit.com",
+        "tvtropes.org",
+        "youtube.com",
+        "imdb.com",
+        "ranker.com"
+      ]
+    },
+    {
+      "detail": "big game hunter",
+      "tag": "hunter",
+      "salience": 5,
+      "obliqueness": 2,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "tvtropes.org",
+        "jumanji.fandom.com",
+        "reddit.com",
+        "imdb.com",
+        "youtube.com"
+      ]
+    },
+    {
+      "detail": "giant mosquitoes",
+      "tag": "giant insects",
+      "salience": 4,
+      "obliqueness": 3,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "tvtropes.org",
+        "youtube.com",
+        "jumanji.fandom.com",
+        "reddit.com"
+      ]
+    },
+    {
+      "detail": "house monsoon",
+      "tag": "monsoon",
+      "salience": 4,
+      "obliqueness": 4,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "youtube.com",
+        "tvtropes.org",
+        "jumanji.fandom.com",
+        "reddit.com"
+      ]
+    },
+    {
+      "detail": "man-eating plant",
+      "tag": "man-eating plant",
+      "salience": 4,
+      "obliqueness": 3,
+      "accessibility": 4,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "youtube.com",
+        "tvtropes.org",
+        "jumanji.fandom.com",
+        "imdb.com"
+      ]
+    },
+    {
+      "detail": "boy with a tail",
+      "tag": "tail",
+      "salience": 3,
+      "obliqueness": 4,
+      "accessibility": 4,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": true,
+      "sources": [
+        "tvtropes.org",
+        "ranker.com",
+        "jumanji.fandom.com"
+      ]
+    },
+    {
+      "detail": "sinking floor",
+      "tag": "quicksand",
+      "salience": 3,
+      "obliqueness": 5,
+      "accessibility": 4,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "youtube.com",
+        "tvtropes.org",
+        "jumanji.fandom.com"
+      ]
+    },
+    {
+      "detail": "giant spiders",
+      "tag": "giant spiders",
+      "salience": 3,
+      "obliqueness": 3,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "youtube.com",
+        "tvtropes.org",
+        "ebay.com"
+      ]
+    },
+    {
+      "detail": "police car",
+      "tag": "police car",
+      "salience": 3,
+      "obliqueness": 5,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "tvtropes.org",
+        "reddit.com",
+        "jumanji.fandom.com"
+      ]
+    },
+    {
+      "detail": "drumming sound",
+      "tag": "jungle drums",
+      "salience": 3,
+      "obliqueness": 4,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "tvtropes.org",
+        "jumanji.fandom.com",
+        "imdb.com"
+      ]
+    },
+    {
+      "detail": "attic bats",
+      "tag": "bats",
+      "salience": 3,
+      "obliqueness": 4,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "tvtropes.org",
+        "imdb.com",
+        "jumanji.fandom.com"
+      ]
+    },
+    {
+      "detail": "crocodile",
+      "tag": "crocodile",
+      "salience": 3,
+      "obliqueness": 4,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "tvtropes.org",
+        "youtube.com",
+        "jumanji.fandom.com"
+      ]
+    },
+    {
+      "detail": "game tokens",
+      "tag": "game pieces",
+      "salience": 3,
+      "obliqueness": 4,
+      "accessibility": 4,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "jumanji.fandom.com",
+        "youtube.com",
+        "ha.com"
+      ]
+    },
+    {
+      "detail": "shoe factory",
+      "tag": "shoe factory",
+      "salience": 2,
+      "obliqueness": 5,
+      "accessibility": 3,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "tvtropes.org",
+        "jumanji.fandom.com"
+      ]
+    }
+  ],
+  "sources": [
+    "jumanji.fandom.com",
+    "reddit.com",
+    "youtube.com",
+    "tvtropes.org",
+    "wikipedia.org",
+    "imdb.com",
+    "complex.com",
+    "ranker.com",
+    "ebay.com",
+    "ha.com"
+  ]
+}

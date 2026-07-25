@@ -1,0 +1,248 @@
+{
+  "title": "Mrs. Doubtfire",
+  "recognizability": 5,
+  "genre": "Comedy",
+  "oscar_winner": true,
+  "details": [
+    {
+      "detail": "face in cake",
+      "tag": "face cake",
+      "salience": 5,
+      "obliqueness": 4,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "reddit.com",
+        "youtube.com",
+        "findingmyyellow.com",
+        "tvtropes.org"
+      ]
+    },
+    {
+      "detail": "petting zoo",
+      "tag": "petting zoo",
+      "salience": 5,
+      "obliqueness": 4,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "reddit.com",
+        "fanfare.pub",
+        "imdb.com",
+        "youtube.com"
+      ]
+    },
+    {
+      "detail": "prosthetic mask",
+      "tag": "prosthetic mask",
+      "salience": 5,
+      "obliqueness": 2,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": true,
+      "is_spoiler": true,
+      "sources": [
+        "tomspinadesigns.com",
+        "reddit.com",
+        "youtube.com",
+        "fanfare.pub"
+      ]
+    },
+    {
+      "detail": "restaurant reveal",
+      "tag": "restaurant reveal",
+      "salience": 5,
+      "obliqueness": 2,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": true,
+      "is_spoiler": true,
+      "sources": [
+        "fanfare.pub",
+        "youtube.com",
+        "reddit.com"
+      ]
+    },
+    {
+      "detail": "makeup transformation",
+      "tag": "makeup transformation",
+      "salience": 5,
+      "obliqueness": 2,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "youtube.com",
+        "christies.com",
+        "wikipedia.org",
+        "tomspinadesigns.com"
+      ]
+    },
+    {
+      "detail": "burning shirt",
+      "tag": "burning shirt",
+      "salience": 4,
+      "obliqueness": 4,
+      "accessibility": 4,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "propstore.com",
+        "youtube.com",
+        "reddit.com"
+      ]
+    },
+    {
+      "detail": "voice actor",
+      "tag": "voice actor",
+      "salience": 4,
+      "obliqueness": 3,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "fandom.com",
+        "wikipedia.org",
+        "reddit.com"
+      ]
+    },
+    {
+      "detail": "cooking fire",
+      "tag": "cooking fire",
+      "salience": 4,
+      "obliqueness": 3,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "propstore.com",
+        "youtube.com",
+        "reddit.com"
+      ]
+    },
+    {
+      "detail": "courtroom hearing",
+      "tag": "courtroom hearing",
+      "salience": 4,
+      "obliqueness": 3,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "fandom.com",
+        "youtube.com",
+        "wikipedia.org"
+      ]
+    },
+    {
+      "detail": "fruit attack",
+      "tag": "fruit attack",
+      "salience": 3,
+      "obliqueness": 5,
+      "accessibility": 4,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "youtube.com",
+        "reddit.com"
+      ]
+    },
+    {
+      "detail": "pepper shaker",
+      "tag": "pepper shaker",
+      "salience": 3,
+      "obliqueness": 5,
+      "accessibility": 4,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "youtube.com",
+        "reddit.com",
+        "fanfare.pub"
+      ]
+    },
+    {
+      "detail": "run-over mask",
+      "tag": "run-over mask",
+      "salience": 3,
+      "obliqueness": 4,
+      "accessibility": 4,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "reddit.com",
+        "imdb.com"
+      ]
+    },
+    {
+      "detail": "pool scene",
+      "tag": "pool scene",
+      "salience": 3,
+      "obliqueness": 4,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "youtube.com",
+        "reddit.com"
+      ]
+    },
+    {
+      "detail": "cartoon parrot",
+      "tag": "cartoon parrot",
+      "salience": 3,
+      "obliqueness": 5,
+      "accessibility": 4,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "huffpost.com",
+        "imdb.com",
+        "doyouremember.com"
+      ]
+    },
+    {
+      "detail": "dented car hood",
+      "tag": "dented car hood",
+      "salience": 2,
+      "obliqueness": 5,
+      "accessibility": 4,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "tvtropes.org",
+        "youtube.com"
+      ]
+    }
+  ],
+  "sources": [
+    "reddit.com",
+    "youtube.com",
+    "findingmyyellow.com",
+    "tvtropes.org",
+    "fanfare.pub",
+    "imdb.com",
+    "propstore.com",
+    "tomspinadesigns.com",
+    "fandom.com",
+    "wikipedia.org",
+    "christies.com",
+    "huffpost.com",
+    "doyouremember.com"
+  ]
+}

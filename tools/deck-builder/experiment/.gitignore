@@ -1,0 +1,7 @@
+node_modules/
+.env
+puzzles.json
+ratings.json
+research-cache/
+rounds/**/puzzles.json
+rounds/**/ratings.json

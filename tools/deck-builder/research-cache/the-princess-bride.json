@@ -1,0 +1,264 @@
+{
+  "title": "The Princess Bride",
+  "recognizability": 5,
+  "genre": "Fantasy Movie",
+  "oscar_winner": false,
+  "details": [
+    {
+      "detail": "battle of wits",
+      "tag": "battle of wits",
+      "salience": 5,
+      "obliqueness": 4,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "reddit.com",
+        "hatrack.com",
+        "christiananswers.net",
+        "screenrant.com",
+        "imdb.com"
+      ]
+    },
+    {
+      "detail": "poisoned wine",
+      "tag": "poisoned wine",
+      "salience": 5,
+      "obliqueness": 3,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "reddit.com",
+        "hatrack.com",
+        "imdb.com",
+        "screenrant.com",
+        "insider.com"
+      ]
+    },
+    {
+      "detail": "six-fingered sword",
+      "tag": "six-fingered sword",
+      "salience": 5,
+      "obliqueness": 2,
+      "accessibility": 4,
+      "is_film_specific": false,
+      "is_giveaway": true,
+      "is_spoiler": false,
+      "sources": [
+        "reddit.com",
+        "imdb.com",
+        "forbes.com",
+        "screenrant.com",
+        "thetongvatimes.com"
+      ]
+    },
+    {
+      "detail": "cliffs of insanity",
+      "tag": "cliffs",
+      "salience": 4,
+      "obliqueness": 3,
+      "accessibility": 4,
+      "is_film_specific": true,
+      "is_giveaway": true,
+      "is_spoiler": false,
+      "sources": [
+        "christiananswers.net",
+        "imdb.com",
+        "screenrant.com",
+        "reddit.com"
+      ]
+    },
+    {
+      "detail": "giant rats",
+      "tag": "giant rats",
+      "salience": 4,
+      "obliqueness": 4,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "reddit.com",
+        "imdb.com",
+        "christiananswers.net",
+        "screenrant.com"
+      ]
+    },
+    {
+      "detail": "bedridden grandson",
+      "tag": "bedridden grandson",
+      "salience": 4,
+      "obliqueness": 4,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "wikipedia.org",
+        "yourclassical.org",
+        "britannica.com",
+        "reddit.com"
+      ]
+    },
+    {
+      "detail": "miracle pill",
+      "tag": "miracle pill",
+      "salience": 3,
+      "obliqueness": 4,
+      "accessibility": 4,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": true,
+      "sources": [
+        "hatrack.com",
+        "christiananswers.net",
+        "reddit.com"
+      ]
+    },
+    {
+      "detail": "ambidextrous swordfight",
+      "tag": "swordfight",
+      "salience": 5,
+      "obliqueness": 3,
+      "accessibility": 3,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "reddit.com",
+        "yourclassical.org",
+        "imdb.com",
+        "screenrant.com",
+        "thetongvatimes.com"
+      ]
+    },
+    {
+      "detail": "black mask",
+      "tag": "black mask",
+      "salience": 4,
+      "obliqueness": 2,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "forbes.com",
+        "reddit.com",
+        "imdb.com",
+        "wikipedia.org"
+      ]
+    },
+    {
+      "detail": "screaming eels",
+      "tag": "eels",
+      "salience": 3,
+      "obliqueness": 5,
+      "accessibility": 4,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "imdb.com",
+        "screenrant.com",
+        "reddit.com"
+      ]
+    },
+    {
+      "detail": "gentle giant",
+      "tag": "giant",
+      "salience": 5,
+      "obliqueness": 2,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "thetongvatimes.com",
+        "christiananswers.net",
+        "reddit.com",
+        "imdb.com"
+      ]
+    },
+    {
+      "detail": "storybook",
+      "tag": "storybook",
+      "salience": 4,
+      "obliqueness": 2,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "wikipedia.org",
+        "yourclassical.org",
+        "britannica.com",
+        "reddit.com"
+      ]
+    },
+    {
+      "detail": "fire swamp",
+      "tag": "swamp",
+      "salience": 4,
+      "obliqueness": 3,
+      "accessibility": 4,
+      "is_film_specific": true,
+      "is_giveaway": true,
+      "is_spoiler": false,
+      "sources": [
+        "reddit.com",
+        "imdb.com",
+        "christiananswers.net",
+        "screenrant.com"
+      ]
+    },
+    {
+      "detail": "torture machine",
+      "tag": "torture machine",
+      "salience": 3,
+      "obliqueness": 4,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": true,
+      "sources": [
+        "christiananswers.net",
+        "imdb.com",
+        "reddit.com"
+      ]
+    },
+    {
+      "detail": "iocane powder",
+      "tag": "poison",
+      "salience": 4,
+      "obliqueness": 3,
+      "accessibility": 3,
+      "is_film_specific": true,
+      "is_giveaway": true,
+      "is_spoiler": false,
+      "sources": [
+        "reddit.com",
+        "imdb.com",
+        "fandom.com",
+        "screenrant.com"
+      ]
+    }
+  ],
+  "sources": [
+    "reddit.com",
+    "hatrack.com",
+    "christiananswers.net",
+    "screenrant.com",
+    "imdb.com",
+    "insider.com",
+    "forbes.com",
+    "thetongvatimes.com",
+    "wikipedia.org",
+    "yourclassical.org",
+    "britannica.com",
+    "themarysue.com",
+    "fandom.com"
+  ]
+}

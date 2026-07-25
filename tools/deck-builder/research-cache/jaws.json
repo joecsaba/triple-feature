@@ -1,0 +1,272 @@
+{
+  "title": "Jaws",
+  "recognizability": 5,
+  "genre": "Thriller",
+  "oscar_winner": true,
+  "details": [
+    {
+      "detail": "yellow barrels",
+      "tag": "yellow barrels",
+      "salience": 5,
+      "obliqueness": 3,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "reddit.com",
+        "thedailyjaws.com",
+        "youtube.com",
+        "tvtropes.org"
+      ]
+    },
+    {
+      "detail": "a bigger boat",
+      "tag": "bigger boat",
+      "salience": 5,
+      "obliqueness": 2,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": true,
+      "is_spoiler": false,
+      "sources": [
+        "reddit.com",
+        "aarp.org",
+        "mentalfloss.com",
+        "tcm.com",
+        "youtube.com"
+      ]
+    },
+    {
+      "detail": "exploding scuba tank",
+      "tag": "scuba tank",
+      "salience": 5,
+      "obliqueness": 4,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": true,
+      "sources": [
+        "reddit.com",
+        "tvtropes.org",
+        "screenrant.com",
+        "youtube.com"
+      ]
+    },
+    {
+      "detail": "war story scars",
+      "tag": "war story",
+      "salience": 5,
+      "obliqueness": 3,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": true,
+      "is_spoiler": false,
+      "sources": [
+        "reddit.com",
+        "mentalfloss.com",
+        "sbs.com.au",
+        "tvtropes.org",
+        "youtube.com"
+      ]
+    },
+    {
+      "detail": "severed head",
+      "tag": "severed head",
+      "salience": 4,
+      "obliqueness": 4,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "reddit.com",
+        "tvtropes.org",
+        "youtube.com",
+        "screenrant.com"
+      ]
+    },
+    {
+      "detail": "chalkboard screech",
+      "tag": "chalkboard",
+      "salience": 4,
+      "obliqueness": 4,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "reddit.com",
+        "youtube.com",
+        "screenrant.com",
+        "sbs.com.au"
+      ]
+    },
+    {
+      "detail": "shark cage",
+      "tag": "shark cage",
+      "salience": 4,
+      "obliqueness": 3,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "reddit.com",
+        "tvtropes.org",
+        "youtube.com",
+        "mentalfloss.com"
+      ]
+    },
+    {
+      "detail": "dinner table mimicry",
+      "tag": "dinner table",
+      "salience": 4,
+      "obliqueness": 5,
+      "accessibility": 4,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "reddit.com",
+        "screenrant.com",
+        "youtube.com"
+      ]
+    },
+    {
+      "detail": "crushed beer can",
+      "tag": "beer can",
+      "salience": 3,
+      "obliqueness": 5,
+      "accessibility": 4,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "reddit.com",
+        "youtube.com",
+        "screenrant.com"
+      ]
+    },
+    {
+      "detail": "license plate",
+      "tag": "license plate",
+      "salience": 3,
+      "obliqueness": 5,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "whatculture.com",
+        "youtube.com",
+        "reddit.com"
+      ]
+    },
+    {
+      "detail": "pier fishing",
+      "tag": "fishing pier",
+      "salience": 3,
+      "obliqueness": 4,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "reddit.com",
+        "youtube.com",
+        "screenrant.com"
+      ]
+    },
+    {
+      "detail": "slapped face",
+      "tag": "slap",
+      "salience": 3,
+      "obliqueness": 4,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "reddit.com",
+        "quora.com",
+        "screenrant.com"
+      ]
+    },
+    {
+      "detail": "severed leg",
+      "tag": "severed leg",
+      "salience": 3,
+      "obliqueness": 4,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "reddit.com",
+        "movietrivia.com",
+        "youtube.com"
+      ]
+    },
+    {
+      "detail": "amity island",
+      "tag": "amity island",
+      "salience": 5,
+      "obliqueness": 1,
+      "accessibility": 5,
+      "is_film_specific": true,
+      "is_giveaway": true,
+      "is_spoiler": false,
+      "sources": [
+        "reddit.com",
+        "mentalfloss.com",
+        "sbs.com.au",
+        "aarp.org"
+      ]
+    },
+    {
+      "detail": "the orca",
+      "tag": "the orca",
+      "salience": 4,
+      "obliqueness": 2,
+      "accessibility": 5,
+      "is_film_specific": true,
+      "is_giveaway": true,
+      "is_spoiler": false,
+      "sources": [
+        "reddit.com",
+        "youtube.com",
+        "tcm.com",
+        "mentalfloss.com"
+      ]
+    },
+    {
+      "detail": "holiday roast",
+      "tag": "roast",
+      "salience": 2,
+      "obliqueness": 5,
+      "accessibility": 4,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "reddit.com",
+        "screenrant.com"
+      ]
+    }
+  ],
+  "sources": [
+    "reddit.com",
+    "thedailyjaws.com",
+    "youtube.com",
+    "tvtropes.org",
+    "aarp.org",
+    "mentalfloss.com",
+    "tcm.com",
+    "sbs.com.au",
+    "screenrant.com",
+    "whatculture.com",
+    "quora.com",
+    "movietrivia.com"
+  ]
+}

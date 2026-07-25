@@ -1,0 +1,258 @@
+{
+  "title": "The Dark Knight",
+  "recognizability": 5,
+  "genre": "Superhero Movie",
+  "oscar_winner": true,
+  "details": [
+    {
+      "detail": "pencil trick",
+      "tag": "pencil trick",
+      "salience": 5,
+      "obliqueness": 4,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "reddit.com",
+        "cinemablend.com",
+        "movie-warden.com",
+        "shanlianonbatman.com",
+        "whatculture.com"
+      ]
+    },
+    {
+      "detail": "two-faced coin",
+      "tag": "coin",
+      "salience": 5,
+      "obliqueness": 2,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": true,
+      "sources": [
+        "reddit.com",
+        "cinemablend.com",
+        "movie-warden.com",
+        "shanlianonbatman.com",
+        "dcmovies.fandom.com"
+      ]
+    },
+    {
+      "detail": "flipped semi-truck",
+      "tag": "semi-truck",
+      "salience": 5,
+      "obliqueness": 4,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "reddit.com",
+        "cinemablend.com",
+        "shanlianonbatman.com",
+        "whatculture.com",
+        "movie-warden.com"
+      ]
+    },
+    {
+      "detail": "police interrogation",
+      "tag": "interrogation",
+      "salience": 5,
+      "obliqueness": 3,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "reddit.com",
+        "cinemablend.com",
+        "shanlianonbatman.com",
+        "movie-warden.com",
+        "medium.com"
+      ]
+    },
+    {
+      "detail": "two ferries",
+      "tag": "ferry",
+      "salience": 4,
+      "obliqueness": 4,
+      "accessibility": 4,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": true,
+      "sources": [
+        "reddit.com",
+        "movie-warden.com",
+        "whatculture.com",
+        "medium.com"
+      ]
+    },
+    {
+      "detail": "pile of money",
+      "tag": "money",
+      "salience": 4,
+      "obliqueness": 4,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "reddit.com",
+        "shanlianonbatman.com",
+        "whatculture.com",
+        "dcmovies.fandom.com"
+      ]
+    },
+    {
+      "detail": "motorcycle-pod",
+      "tag": "motorcycle",
+      "salience": 4,
+      "obliqueness": 3,
+      "accessibility": 4,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "reddit.com",
+        "whatculture.com",
+        "shanlianonbatman.com",
+        "screenrant.com"
+      ]
+    },
+    {
+      "detail": "clown mask",
+      "tag": "clown mask",
+      "salience": 4,
+      "obliqueness": 2,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "reddit.com",
+        "alltherightmovies.com",
+        "ranker.com",
+        "dcmovies.fandom.com"
+      ]
+    },
+    {
+      "detail": "nurse uniform",
+      "tag": "nurse uniform",
+      "salience": 3,
+      "obliqueness": 4,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": true,
+      "sources": [
+        "reddit.com",
+        "dcmovies.fandom.com",
+        "shanlianonbatman.com"
+      ]
+    },
+    {
+      "detail": "sonar vision",
+      "tag": "sonar",
+      "salience": 3,
+      "obliqueness": 4,
+      "accessibility": 3,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "reddit.com",
+        "whatculture.com",
+        "movie-warden.com"
+      ]
+    },
+    {
+      "detail": "party crash",
+      "tag": "party",
+      "salience": 3,
+      "obliqueness": 3,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "reddit.com",
+        "cinemablend.com",
+        "shanlianonbatman.com"
+      ]
+    },
+    {
+      "detail": "smeared makeup",
+      "tag": "makeup",
+      "salience": 3,
+      "obliqueness": 2,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": true,
+      "is_spoiler": false,
+      "sources": [
+        "dcmovies.fandom.com",
+        "ranker.com",
+        "alltherightmovies.com"
+      ]
+    },
+    {
+      "detail": "calling card",
+      "tag": "calling card",
+      "salience": 3,
+      "obliqueness": 2,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": true,
+      "is_spoiler": false,
+      "sources": [
+        "shanlianonbatman.com",
+        "whatculture.com",
+        "comicvine.gamespot.com"
+      ]
+    },
+    {
+      "detail": "lamborghini",
+      "tag": "lamborghini",
+      "salience": 2,
+      "obliqueness": 5,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "reddit.com",
+        "dcmovies.fandom.com"
+      ]
+    },
+    {
+      "detail": "exploding phone",
+      "tag": "phone",
+      "salience": 2,
+      "obliqueness": 5,
+      "accessibility": 4,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "reddit.com",
+        "movie-warden.com"
+      ]
+    }
+  ],
+  "sources": [
+    "reddit.com",
+    "cinemablend.com",
+    "shanlianonbatman.com",
+    "whatculture.com",
+    "movie-warden.com",
+    "dcmovies.fandom.com",
+    "screenrant.com",
+    "medium.com",
+    "alltherightmovies.com",
+    "ranker.com",
+    "comicvine.gamespot.com",
+    "wikipedia.org",
+    "imdb.com"
+  ]
+}

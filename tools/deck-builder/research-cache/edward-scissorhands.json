@@ -1,0 +1,250 @@
+{
+  "title": "Edward Scissorhands",
+  "recognizability": 4,
+  "genre": "Fantasy Movie",
+  "oscar_winner": false,
+  "details": [
+    {
+      "detail": "An angel ice sculpture being carved, creating snow.",
+      "tag": "ice sculpture",
+      "salience": 5,
+      "obliqueness": 4,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "reddit.com",
+        "ranker.com",
+        "tvtropes.org",
+        "screenrant.com"
+      ]
+    },
+    {
+      "detail": "Elaborate hedge sculptures in a suburban garden.",
+      "tag": "topiary garden",
+      "salience": 5,
+      "obliqueness": 3,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "reddit.com",
+        "screenrant.com",
+        "youtube.com",
+        "tvtropes.org"
+      ]
+    },
+    {
+      "detail": "A neighborhood of identical, brightly-colored pastel houses.",
+      "tag": "pastel houses",
+      "salience": 5,
+      "obliqueness": 4,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "ranker.com",
+        "youtube.com",
+        "zannaland.com",
+        "screenrant.com"
+      ]
+    },
+    {
+      "detail": "Accidentally puncturing and destroying a waterbed.",
+      "tag": "waterbed",
+      "salience": 4,
+      "obliqueness": 5,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "businessinsider.com",
+        "tvtropes.org",
+        "youtube.com"
+      ]
+    },
+    {
+      "detail": "Giving neighborhood dogs elaborate, stylish haircuts.",
+      "tag": "dog grooming",
+      "salience": 4,
+      "obliqueness": 4,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "tvtropes.org",
+        "youtube.com",
+        "reddit.com"
+      ]
+    },
+    {
+      "detail": "A kitchen filled with avocado-green appliances.",
+      "tag": "avocado green",
+      "salience": 3,
+      "obliqueness": 5,
+      "accessibility": 4,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "reddit.com",
+        "imdb.com"
+      ]
+    },
+    {
+      "detail": "An unfinished machine-man given heart-shaped cookies.",
+      "tag": "heart cookie",
+      "salience": 4,
+      "obliqueness": 4,
+      "accessibility": 4,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "ranker.com",
+        "reddit.com",
+        "tvtropes.org"
+      ]
+    },
+    {
+      "detail": "Using sharp fingers to perfectly prepare shish kebabs.",
+      "tag": "shish kebab",
+      "salience": 3,
+      "obliqueness": 5,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "tvtropes.org",
+        "youtube.com",
+        "imdb.com"
+      ]
+    },
+    {
+      "detail": "A door-to-door saleswoman applying concealing cream to facial scars.",
+      "tag": "concealing cream",
+      "salience": 3,
+      "obliqueness": 5,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "reddit.com",
+        "youtube.com",
+        "tvtropes.org"
+      ]
+    },
+    {
+      "detail": "A character wearing a very obvious, ill-fitting blonde wig.",
+      "tag": "blonde wig",
+      "salience": 3,
+      "obliqueness": 4,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "screenrant.com",
+        "youtube.com",
+        "imdb.com"
+      ]
+    },
+    {
+      "detail": "A dark, looming gothic mansion at the end of a suburban street.",
+      "tag": "gothic mansion",
+      "salience": 5,
+      "obliqueness": 2,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "ranker.com",
+        "tvtropes.org",
+        "youtube.com",
+        "reddit.com"
+      ]
+    },
+    {
+      "detail": "An elderly inventor who dies before finishing his creation.",
+      "tag": "inventor",
+      "salience": 4,
+      "obliqueness": 3,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": true,
+      "sources": [
+        "tvtropes.org",
+        "ranker.com",
+        "imdb.com"
+      ]
+    },
+    {
+      "detail": "An explanation for why it snows in a particular town.",
+      "tag": "it's snowing",
+      "salience": 4,
+      "obliqueness": 4,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": true,
+      "sources": [
+        "ranker.com",
+        "tvtropes.org",
+        "reddit.com"
+      ]
+    },
+    {
+      "detail": "A man dressed head-to-toe in a black leather suit with buckles.",
+      "tag": "leather suit",
+      "salience": 4,
+      "obliqueness": 2,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "youtube.com",
+        "screenrant.com",
+        "imdb.com"
+      ]
+    },
+    {
+      "detail": "A man who has large, sharp scissors for hands.",
+      "tag": "scissor hands",
+      "salience": 5,
+      "obliqueness": 1,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": true,
+      "is_spoiler": false,
+      "sources": [
+        "wikipedia.org",
+        "imdb.com",
+        "tvtropes.org",
+        "stanwinstonschool.com",
+        "reddit.com"
+      ]
+    }
+  ],
+  "sources": [
+    "reddit.com",
+    "ranker.com",
+    "tvtropes.org",
+    "screenrant.com",
+    "youtube.com",
+    "zannaland.com",
+    "businessinsider.com",
+    "imdb.com",
+    "wikipedia.org",
+    "stanwinstonschool.com"
+  ]
+}

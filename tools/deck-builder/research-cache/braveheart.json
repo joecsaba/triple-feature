@@ -1,0 +1,238 @@
+{
+  "title": "Braveheart",
+  "recognizability": 5,
+  "genre": "War Movie",
+  "oscar_winner": true,
+  "details": [
+    {
+      "detail": "blue face paint",
+      "tag": "blue face paint",
+      "salience": 5,
+      "obliqueness": 2,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": true,
+      "is_spoiler": false,
+      "sources": [
+        "reddit.com",
+        "tvtropes.org",
+        "bulletproofaction.com",
+        "mentalfloss.com"
+      ]
+    },
+    {
+      "detail": "long pikes",
+      "tag": "long pikes",
+      "salience": 5,
+      "obliqueness": 4,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "reddit.com",
+        "tvtropes.org",
+        "historyvscreative.com",
+        "youtube.com"
+      ]
+    },
+    {
+      "detail": "mooning the enemy",
+      "tag": "mooning",
+      "salience": 4,
+      "obliqueness": 4,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "theoscarbuzz.com",
+        "tvtropes.org",
+        "reddit.com",
+        "imdb.com"
+      ]
+    },
+    {
+      "detail": "a purple thistle",
+      "tag": "purple thistle",
+      "salience": 4,
+      "obliqueness": 5,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "tvtropes.org",
+        "reddit.com",
+        "youtube.com",
+        "imdb.com"
+      ]
+    },
+    {
+      "detail": "final word",
+      "tag": "final word",
+      "salience": 5,
+      "obliqueness": 2,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": true,
+      "is_spoiler": true,
+      "sources": [
+        "reddit.com",
+        "tvtropes.org",
+        "youtube.com",
+        "imdb.com"
+      ]
+    },
+    {
+      "detail": "a claymore",
+      "tag": "claymore",
+      "salience": 4,
+      "obliqueness": 2,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "reddit.com",
+        "tvtropes.org",
+        "yourprops.com"
+      ]
+    },
+    {
+      "detail": "charging horses",
+      "tag": "charging horses",
+      "salience": 5,
+      "obliqueness": 2,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "tvtropes.org",
+        "reddit.com",
+        "youtube.com",
+        "historyvscreative.com"
+      ]
+    },
+    {
+      "detail": "thrown sword",
+      "tag": "thrown sword",
+      "salience": 4,
+      "obliqueness": 4,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": true,
+      "sources": [
+        "reddit.com",
+        "tvtropes.org",
+        "youtube.com"
+      ]
+    },
+    {
+      "detail": "thrown from window",
+      "tag": "thrown from window",
+      "salience": 4,
+      "obliqueness": 4,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "reddit.com",
+        "tvtropes.org",
+        "youtube.com"
+      ]
+    },
+    {
+      "detail": "hanged negotiators",
+      "tag": "hanged negotiators",
+      "salience": 3,
+      "obliqueness": 5,
+      "accessibility": 4,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "reddit.com",
+        "erepublik.com",
+        "tvtropes.org"
+      ]
+    },
+    {
+      "detail": "secret wedding",
+      "tag": "secret wedding",
+      "salience": 3,
+      "obliqueness": 3,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "tvtropes.org",
+        "imdb.com",
+        "britannica.com"
+      ]
+    },
+    {
+      "detail": "leperous nobleman",
+      "tag": "leper",
+      "salience": 3,
+      "obliqueness": 4,
+      "accessibility": 4,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "reddit.com",
+        "tvtropes.org",
+        "bulletproofaction.com"
+      ]
+    },
+    {
+      "detail": "prima nocta",
+      "tag": "prima nocta",
+      "salience": 3,
+      "obliqueness": 4,
+      "accessibility": 3,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "tvtropes.org",
+        "bulletproofaction.com",
+        "reddit.com"
+      ]
+    },
+    {
+      "detail": "a war hammer",
+      "tag": "war hammer",
+      "salience": 3,
+      "obliqueness": 3,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "nate-d-sanders.com",
+        "tvtropes.org",
+        "reddit.com"
+      ]
+    }
+  ],
+  "sources": [
+    "reddit.com",
+    "tvtropes.org",
+    "bulletproofaction.com",
+    "mentalfloss.com",
+    "historyvscreative.com",
+    "youtube.com",
+    "theoscarbuzz.com",
+    "imdb.com",
+    "britannica.com",
+    "erepublik.com",
+    "yourprops.com",
+    "nate-d-sanders.com"
+  ]
+}

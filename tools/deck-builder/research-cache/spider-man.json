@@ -1,0 +1,273 @@
+{
+  "title": "Spider-Man",
+  "recognizability": 5,
+  "genre": "Superhero Movie",
+  "oscar_winner": false,
+  "details": [
+    {
+      "detail": "an upside-down kiss in the rain",
+      "tag": "upside-down kiss",
+      "salience": 5,
+      "obliqueness": 4,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "comicbook.com",
+        "youtube.com",
+        "reddit.com",
+        "killingtime.com",
+        "gamespot.com"
+      ]
+    },
+    {
+      "detail": "catching all the food on a cafeteria tray",
+      "tag": "cafeteria tray",
+      "salience": 5,
+      "obliqueness": 4,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "reddit.com",
+        "medium.com",
+        "fandom.com",
+        "gamespot.com",
+        "youtube.com"
+      ]
+    },
+    {
+      "detail": "a grenade shaped like a halloween pumpkin",
+      "tag": "pumpkin bomb",
+      "salience": 4,
+      "obliqueness": 3,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "yourprops.com",
+        "reddit.com",
+        "propstore.com",
+        "fandom.com"
+      ]
+    },
+    {
+      "detail": "a fight inside a wrestling cage",
+      "tag": "wrestling cage",
+      "salience": 4,
+      "obliqueness": 4,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "youtube.com",
+        "reddit.com",
+        "gamespot.com",
+        "tvtropes.org"
+      ]
+    },
+    {
+      "detail": "citizens throwing things from a bridge",
+      "tag": "helpful citizens",
+      "salience": 4,
+      "obliqueness": 5,
+      "accessibility": 4,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "reddit.com",
+        "quora.com",
+        "youtube.com",
+        "gamespot.com"
+      ]
+    },
+    {
+      "detail": "a villain's armored flying glider",
+      "tag": "armored glider",
+      "salience": 4,
+      "obliqueness": 3,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": true,
+      "sources": [
+        "tvtropes.org",
+        "gamespot.com",
+        "reddit.com",
+        "youtube.com"
+      ]
+    },
+    {
+      "detail": "webs that shoot organically from the wrist",
+      "tag": "organic webs",
+      "salience": 4,
+      "obliqueness": 2,
+      "accessibility": 4,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "reddit.com",
+        "fandom.com",
+        "gamespot.com",
+        "youtube.com"
+      ]
+    },
+    {
+      "detail": "sketching costume designs in a notebook",
+      "tag": "costume sketches",
+      "salience": 3,
+      "obliqueness": 4,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "gamespot.com",
+        "youtube.com",
+        "reddit.com"
+      ]
+    },
+    {
+      "detail": "an extremely tense thanksgiving dinner",
+      "tag": "thanksgiving dinner",
+      "salience": 3,
+      "obliqueness": 5,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "fandom.com",
+        "reddit.com",
+        "tvtropes.org"
+      ]
+    },
+    {
+      "detail": "a bite from a genetically-altered spider",
+      "tag": "genetically-altered spider",
+      "salience": 3,
+      "obliqueness": 2,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "wikipedia.org",
+        "fandom.com",
+        "tvtropes.org"
+      ]
+    },
+    {
+      "detail": "a final battle in an abandoned hospital",
+      "tag": "abandoned hospital",
+      "salience": 3,
+      "obliqueness": 5,
+      "accessibility": 4,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": true,
+      "sources": [
+        "tvtropes.org",
+        "reddit.com",
+        "fandom.com"
+      ]
+    },
+    {
+      "detail": "a choice between saving a love interest or a cable car",
+      "tag": "cable car",
+      "salience": 3,
+      "obliqueness": 4,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "gamespot.com",
+        "quora.com",
+        "youtube.com"
+      ]
+    },
+    {
+      "detail": "the villain's menacing green helmet",
+      "tag": "green helmet",
+      "salience": 2,
+      "obliqueness": 2,
+      "accessibility": 5,
+      "is_film_specific": false,
+      "is_giveaway": false,
+      "is_spoiler": false,
+      "sources": [
+        "propstore.com",
+        "youtube.com"
+      ]
+    },
+    {
+      "detail": "the Green Goblin, a high-tech villain",
+      "tag": "green goblin",
+      "salience": 5,
+      "obliqueness": 1,
+      "accessibility": 5,
+      "is_film_specific": true,
+      "is_giveaway": true,
+      "is_spoiler": false,
+      "sources": [
+        "wikipedia.org",
+        "tvtropes.org",
+        "gamespot.com",
+        "reddit.com",
+        "fandom.com"
+      ]
+    },
+    {
+      "detail": "a technology corporation named Oscorp",
+      "tag": "oscorp",
+      "salience": 4,
+      "obliqueness": 1,
+      "accessibility": 5,
+      "is_film_specific": true,
+      "is_giveaway": true,
+      "is_spoiler": false,
+      "sources": [
+        "fandom.com",
+        "reddit.com",
+        "gamespot.com",
+        "wikipedia.org"
+      ]
+    },
+    {
+      "detail": "a cage wrestler named Bonesaw McGraw",
+      "tag": "bonesaw mcgraw",
+      "salience": 3,
+      "obliqueness": 1,
+      "accessibility": 4,
+      "is_film_specific": true,
+      "is_giveaway": true,
+      "is_spoiler": false,
+      "sources": [
+        "gamespot.com",
+        "youtube.com",
+        "reddit.com"
+      ]
+    }
+  ],
+  "sources": [
+    "comicbook.com",
+    "fandom.com",
+    "gamespot.com",
+    "killingtime.com",
+    "medium.com",
+    "propstore.com",
+    "quora.com",
+    "reddit.com",
+    "tvtropes.org",
+    "wikipedia.org",
+    "youtube.com",
+    "yourprops.com"
+  ]
+}
