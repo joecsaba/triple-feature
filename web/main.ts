@@ -165,10 +165,9 @@ function renderPlay() {
       </div>
       <div class="answer" id="answer">
         <div class="ln">
-          <input id="guess" list="titles" placeholder="Name the film" autocomplete="off" autofocus />
+          <input id="guess" placeholder="Name the film" autocomplete="off" autocapitalize="off" spellcheck="false" autofocus />
           <button class="go" id="go" aria-label="Guess">→</button>
         </div>
-        <datalist id="titles">${ALL_TITLES.map((t) => `<option value="${esc(t)}"></option>`).join("")}</datalist>
         <div class="fb" id="fb"></div>
         <div class="undercta">
           ${showThird ? "" : `<button class="unlock" id="unlock">Stuck? Reveal the third clue (caps at 50)</button>`}
@@ -183,10 +182,61 @@ function renderPlay() {
   const guess = document.querySelector<HTMLInputElement>("#guess")!;
   guess.focus();
   guess.addEventListener("keydown", (e) => { if (e.key === "Enter") onGuess(); });
+  wireTypeahead(guess);
   document.querySelector("#go")!.addEventListener("click", onGuess);
   document.querySelector("#unlock")?.addEventListener("click", () => { round = unlockThird(round); renderPlay(); });
   document.querySelector("#skip")!.addEventListener("click", () => endRound(giveUp(round)));
   document.querySelector("#back")!.addEventListener("click", confirmQuit);
+}
+
+// Inline typeahead: as you type, auto-complete to the first matching movie title
+// and select the added suffix, so hitting Enter accepts it and typing overwrites
+// it. Helps people who can't spell the title. Matches on prefix, ignoring a
+// leading "the/a/an" and punctuation so "tit" -> "Titanic", "lion" -> "The Lion King".
+const stripLead = (s: string) => s.toLowerCase().replace(/[^a-z0-9\s]/g, "").replace(/^(the|a|an)\s+/, "").trimStart();
+
+function firstTitleMatch(typed: string): string | null {
+  const t = stripLead(typed);
+  if (t.length < 1) return null;
+  for (const title of ALL_TITLES) {
+    // match against both the raw title and its article-stripped form
+    if (title.toLowerCase().startsWith(typed.toLowerCase()) || stripLead(title).startsWith(t)) {
+      return title;
+    }
+  }
+  return null;
+}
+
+function wireTypeahead(input: HTMLInputElement) {
+  let lastLen = 0;
+  input.addEventListener("input", () => {
+    const val = input.value;
+    const adding = val.length > lastLen; // only complete when typing forward, not deleting
+    lastLen = val.length;
+    if (!adding || !val.trim()) return;
+    // don't fight a selection the user is mid-overwrite of
+    if (input.selectionStart !== val.length) return;
+
+    const match = firstTitleMatch(val);
+    if (!match || match.toLowerCase() === val.toLowerCase()) return;
+
+    // Keep the user's exact typed characters, append the rest of the real title.
+    // If the title starts with an article the user didn't type, complete from where
+    // their text lines up inside the title.
+    let completion: string | null = null;
+    if (match.toLowerCase().startsWith(val.toLowerCase())) {
+      completion = val + match.slice(val.length);
+    } else {
+      // user typed past a leading article (e.g. "lion" for "The Lion King")
+      const idx = match.toLowerCase().indexOf(val.toLowerCase());
+      if (idx >= 0) completion = match; // show the full canonical title
+    }
+    if (!completion) return;
+
+    input.value = completion;
+    input.setSelectionRange(val.length, completion.length); // select the auto-added part
+    lastLen = completion.length;
+  });
 }
 
 function metaBar() {
